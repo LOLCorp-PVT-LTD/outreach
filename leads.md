@@ -18,7 +18,8 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - Contact page has no form, only phone numbers, an email link and a postal address.
   - No broken links found (6 internal pages checked).
 - Contact page: https://www.sdavidsonplumbing.co.uk/contact.htm (no form, email sdavidsonplumbing@gmail.com)
-- Status: preview built (previews/scott-davidson-plumbing/)
+- Preview: https://outreach.lolcorp.co.uk/previews/scott-davidson-plumbing/
+- Status: preview built, draft ready
 
 ### 2. Ignite Heating Services
 - Website: https://www.igniteheatingservice.co.uk/
@@ -28,7 +29,8 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - Phone number 01539 727864 is shown, but there's no tap-to-call link on the homepage.
   - Contact form is on the homepage and has a CAPTCHA.
 - Contact page: https://www.igniteheatingservice.co.uk/#contact
-- Status: —
+- Preview: https://outreach.lolcorp.co.uk/previews/ignite-heating-services/
+- Status: preview built, draft ready
 
 ### 3. Grant Bond Plumbing & Heating
 - Website: https://www.lake-district-plumber.co.uk/
@@ -38,17 +40,19 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - Phone 07507461500 is shown, but there's no tap-to-call link on the homepage.
   - Contact page has no contact form, only an email link (grantbondplumbing@outlook.com).
 - Contact page: https://www.lake-district-plumber.co.uk/contact-grant-bond-plumbing-lake-district-plumber
-- Status: —
+- Preview: https://outreach.lolcorp.co.uk/previews/grant-bond-plumbing/
+- Status: preview built, draft ready
 
 ### 4. JM Plumbing & Heating (Plumber Kendal)
 - Website: https://www.plumberkendal.com/
 - Found:
   - Loads on https and fits a phone screen.
-  - Copyright line has no year ("Copyright © Plumber Kendal").
+  - Plumbing & Heating page (/plumbing-heating-kendal/) shows "Text coming soon…" and template placeholder text ("Your content goes here. Edit or remove this text inline…").
   - Phone 07776 208068 is shown, but there's no tap-to-call link on the homepage.
-  - Contact form has a CAPTCHA.
+  - Contact form has an anti-spam maths question.
 - Contact page: https://www.plumberkendal.com/contact-us/
-- Status: —
+- Preview: https://outreach.lolcorp.co.uk/previews/jm-plumbing-heating/
+- Status: preview built, draft ready
 
 ### 5. ADW Plumbing & Heating
 - Website: https://adwplumbingandheating.co.uk/
@@ -59,4 +63,5 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - No copyright year shown.
   - Contact page has a form and no CAPTCHA was detected.
 - Contact page: https://adwplumbingandheating.co.uk/contact-us/
-- Status: —
+- Preview: https://outreach.lolcorp.co.uk/previews/adw-plumbing-heating/
+- Status: preview built, draft ready
