@@ -64,4 +64,4 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - Contact page has a form and no CAPTCHA was detected.
 - Contact page: https://adwplumbingandheating.co.uk/contact-us/
 - Preview: https://outreach.lolcorp.co.uk/previews/adw-plumbing-heating/
-- Status: preview built, draft ready
+- Status: sent 2026-12-03 (contact form, confirmation: "Thanks for contacting us! We will be in touch with you shortly.")
