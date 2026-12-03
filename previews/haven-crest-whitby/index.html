@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Haven Crest Guest House, Whitby | Concept preview</title>
+<meta name="description" content="A concept preview for Haven Crest, a four star, adults-only guest house on Upgang Lane, Whitby, with free parking.">
+<meta name="theme-color" content="#f6efe8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Route · genre: editorial · theme: custom (dawn shell, North Sea slate, sunrise apricot) · job: book direct · draw: manual
+ * hero: text on shell left, the whalebones at sunrise bled to the right edge · nav: shell bar · footer: slate mark · imagery: photographs (Pixabay stand-ins) · signature: a walk from the door, the sticky photograph changing as each stop scrolls past
+ * axes: light/text-serif/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, sixteen facilities; set as a marquee and one short list, not a grid of icons */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-shell: #f6efe8; --color-shell-2: #ece2d6; --color-ink: #22313f; --color-ink-2: #43505c; --color-muted: #6c7680; --color-rule: #d8cbbb;
+  --color-slate: #22313f; --color-slate-ink: #f6efe8; --color-apricot: #f08a5d; --color-apricot-ink: #22313f; --color-focus: #c4552a;
+  --font-display: "Literata", ui-serif, Georgia, serif; --font-body: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --container: 1360px; --gutter: clamp(18px, 4vw, 60px);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-shell); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3, p, ul, dl, dd, figure, ol { margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; font-optical-sizing: auto; color: var(--color-ink); line-height: 1; letter-spacing: -0.03em; overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.banner { background: var(--color-slate); color: var(--color-slate-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { font-size: 0.75rem; color: var(--color-muted); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); border-radius: 6px; background: var(--color-apricot); color: var(--color-apricot-ink); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn--line { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1.5px currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--color-slate); color: var(--color-slate-ink); }
+  .btn--line:hover { background: var(--color-slate); color: var(--color-slate-ink); box-shadow: none; }
+  a:not(.btn):hover { color: var(--color-focus); }
+}
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); min-height: calc(100svh - 34px); }
+.hero .text { display: flex; flex-direction: column; padding: 0 var(--space-2xl) var(--space-2xl) max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 84px; }
+.logo { font-family: var(--font-display); font-size: 1.375rem; text-decoration: none; color: var(--color-ink); white-space: nowrap; }
+.top nav { display: flex; gap: var(--space-lg); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.hero-body { margin-block: auto; padding-top: var(--space-xl); }
+.hero h1 { font-size: clamp(3rem, 6.6vw, 7.25rem); max-width: 9ch; }
+@media (max-width: 1200px) { .top nav { display: none; } }
+.hero p.lede { font-size: 1.1875rem; max-width: 32ch; margin-top: var(--space-xl); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.hero .ph { position: relative; overflow: clip; }
+.hero .ph img { width: 100%; height: 100%; object-fit: cover; }
+.hero .ph .cap { position: absolute; left: var(--space-md); bottom: var(--space-md); color: var(--color-slate-ink); }
+.hero .stars { position: absolute; top: var(--space-xl); right: var(--space-xl); background: var(--color-shell); color: var(--color-ink); padding: var(--space-md) var(--space-lg); font-family: var(--font-display); font-size: 1.25rem; line-height: 1.15; }
+
+.facil { background: var(--color-slate); color: var(--color-slate-ink); padding-block: var(--space-md); font-family: var(--font-display); font-size: clamp(1.375rem, 2.6vw, 2.25rem); }
+.facil span { padding-inline: var(--space-xl); white-space: nowrap; }
+.facil span:nth-child(3n) { color: var(--color-apricot); }
+
+.home { padding-block: var(--space-4xl) var(--space-3xl); }
+.home p.big { font-family: var(--font-display); font-size: clamp(2rem, 4.2vw, 4.25rem); line-height: 1.08; color: var(--color-ink); max-width: 22ch; }
+.home .sig { margin-top: var(--space-xl); font-family: var(--font-display); font-size: 1.375rem; color: var(--color-ink); }
+
+.route { padding-block: var(--space-2xl) var(--space-3xl); }
+.route .container { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-3xl); }
+.route .frame { position: sticky; top: 10svh; height: 80svh; overflow: clip; background: var(--color-shell-2); }
+.route .frame figure { position: absolute; inset: 0; }
+.js .route .frame figure { opacity: 0; transform: scale(1.06); transition: opacity 600ms var(--ease-out), transform 900ms var(--ease-out); }
+.route .frame figure.on { opacity: 1; transform: none; }
+.route .frame img { width: 100%; height: 100%; object-fit: cover; }
+.route .frame .cap { position: absolute; left: var(--space-md); bottom: var(--space-md); color: var(--color-slate-ink); }
+.stops { list-style: none; padding: 0; }
+.stop { min-height: 70svh; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--color-rule); padding-block: var(--space-2xl); }
+.stop .t { font-family: var(--font-display); font-size: clamp(3rem, 6vw, 6rem); line-height: 0.9; color: var(--color-rule); transition: color 400ms var(--ease-out); }
+.stop.on .t { color: var(--color-focus); }
+.stop h3 { font-size: clamp(1.75rem, 2.8vw, 2.5rem); margin-top: var(--space-lg); }
+.stop p { margin-top: var(--space-md); max-width: 34ch; }
+.stop .m { display: none; }
+.m-off .stop .t, html:not(.js) .stop .t { color: var(--color-focus); }
+
+.rooms { background: var(--color-shell-2); padding-block: var(--space-4xl) var(--space-3xl); }
+.rooms .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; }
+.rooms figure { overflow: clip; aspect-ratio: 5 / 4; }
+.rooms figure img { width: 100%; height: 100%; object-fit: cover; }
+.rooms h2 { font-size: clamp(2.5rem, 4.6vw, 4.5rem); }
+.rooms ol { list-style: none; padding: 0; margin-top: var(--space-xl); counter-reset: r; }
+.rooms li { counter-increment: r; display: grid; grid-template-columns: 3rem minmax(0, 1fr); padding-block: var(--space-lg); border-top: 1px solid var(--color-rule); font-family: var(--font-display); font-size: clamp(1.375rem, 2.2vw, 2rem); color: var(--color-ink); }
+.rooms li::before { content: "0" counter(r); font-family: var(--font-body); font-size: 0.875rem; color: var(--color-muted); padding-top: var(--space-xs); }
+
+.score { background: var(--color-apricot); color: var(--color-apricot-ink); padding-block: var(--space-3xl); }
+.score .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: end; }
+.score .n { font-family: var(--font-display); font-size: clamp(6rem, 18vw, 17rem); line-height: 0.8; letter-spacing: -0.05em; }
+.score h2 { color: var(--color-apricot-ink); font-size: clamp(2rem, 3.6vw, 3.25rem); max-width: 16ch; }
+.score p { margin-top: var(--space-md); max-width: 34ch; }
+
+.contact { padding-block: var(--space-3xl); }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); border-top: 1px solid var(--color-ink); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { color: var(--color-muted); font-size: 0.9375rem; }
+.contact dd { color: var(--color-ink); overflow-wrap: anywhere; }
+
+footer { background: var(--color-slate); color: color-mix(in srgb, var(--color-slate-ink) 72%, transparent); padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { font-family: var(--font-display); color: var(--color-slate-ink); font-size: clamp(3rem, 12.4vw, 12.5rem); letter-spacing: -0.05em; line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+footer a:focus-visible { outline-color: var(--color-apricot); }
+[data-intro] { --intro-bg: var(--color-shell); --intro-ink: var(--color-ink); }
+.intro-word { font-family: var(--font-display); font-size: clamp(2.5rem, 8vw, 7rem); letter-spacing: -0.04em; }
+body { --cursor: var(--color-shell); --progress: var(--color-apricot); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) {
+  .top nav { display: none; }
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero .text { padding: 0 var(--gutter) var(--space-2xl); }
+  .hero .ph { aspect-ratio: 4 / 5; }
+  .route .container, .rooms .container, .score .container, .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); }
+  .route .frame { display: none; }
+  .stop { min-height: 0; }
+  .stop .m { display: block; margin-top: var(--space-lg); aspect-ratio: 4 / 3; overflow: clip; }
+  .stop .m img { width: 100%; height: 100%; object-fit: cover; }
+  .stop .t { color: var(--color-focus); }
+  .home, .rooms { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .hero .stars { top: var(--space-md); right: var(--space-md); font-size: 1rem; padding: var(--space-sm) var(--space-md); }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; font-size: 19vw; }
+}
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Haven Crest</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Haven Crest Guest House.</div>
+
+<main id="top">
+<section class="hero">
+  <div class="text">
+    <header class="top">
+      <a class="logo" href="#top">Haven Crest</a>
+      <nav aria-label="Sections"><a href="#walk">The walk</a><a href="#rooms">Rooms</a><a href="#contact">Contact</a></nav>
+      <a class="btn" href="tel:+441947605187">Call<span class="hide-s">&nbsp;to book</span></a>
+    </header>
+    <div class="hero-body" data-hero>
+      <h1 data-split="lines">Our home by the sea</h1>
+      <p class="lede" data-reveal="up">Four star, adults-only rooms on Whitby’s West Side, with free parking whatever the time of day.</p>
+      <div class="actions" data-reveal="up" data-stagger>
+        <a class="btn" data-magnetic href="#contact">Book direct</a>
+        <a class="btn btn--line" href="#walk">See the walk</a>
+      </div>
+    </div>
+  </div>
+  <div class="ph" data-reveal="clip-left">
+    <img data-parallax="5" src="img/p0.jpg" alt="Whitby’s whalebone arch at sunrise, the abbey across the harbour" width="1280" height="853" fetchpriority="high">
+    <p class="stars">Four star<br>accommodation</p>
+    <span class="cap">Stock photograph</span>
+  </div>
+</section>
+
+<div class="facil" data-marquee="44" aria-label="Facilities"><p><span>Free parking</span><span>Adults only</span><span>Sea view rooms</span><span>Breakfast included</span><span>Vegan options</span><span>Bicycle storage</span><span>Free wifi</span><span>Walking holidays</span><span>Romantic breaks</span></p></div>
+
+<section class="home"><div class="container">
+  <p class="big" data-split="words" data-scrub>Haven Crest sits on a raised corner, so most rooms have a partial sea view.</p>
+  <p class="sig" data-reveal="up">Chris and Fay</p>
+</div></section>
+
+<section class="route" id="walk"><div class="container">
+  <div class="frame" aria-hidden="true">
+    <figure class="on" data-f="0"><img src="img/p5.jpg" alt="" width="1280" height="714" loading="lazy"><span class="cap">Stock photograph</span></figure>
+    <figure data-f="1"><img src="img/p6.jpg" alt="" width="1280" height="853" loading="lazy"><span class="cap">Stock photograph</span></figure>
+    <figure data-f="2"><img src="img/p1.jpg" alt="" width="1280" height="853" loading="lazy"><span class="cap">Stock photograph</span></figure>
+    <figure data-f="3"><img src="img/p3.jpg" alt="" width="1280" height="853" loading="lazy"><span class="cap">Stock photograph</span></figure>
+  </div>
+  <ol class="stops">
+    <li class="stop" data-s="0"><span class="t">Our door</span><h3>137 Upgang Lane</h3><p>A parking place waits for you, so you can explore on foot or by car.</p><div class="m"><img src="img/p5.jpg" alt="A calm bedroom with a big window onto the sea" width="1280" height="714" loading="lazy"></div></li>
+    <li class="stop" data-s="1"><span class="t">5 minutes</span><h3>The beach</h3><p>A short walk takes you down to the sand.</p><div class="m"><img src="img/p6.jpg" alt="Two people walking along the shoreline at sunset" width="1280" height="853" loading="lazy"></div></li>
+    <li class="stop" data-s="2"><span class="t">15 to 20 minutes</span><h3>The whalebones</h3><p>Along the sea front path, with breathtaking views to Whitby Abbey on the East Side.</p><div class="m"><img src="img/p1.jpg" alt="Whitby Abbey ruins on the headland" width="1280" height="853" loading="lazy"></div></li>
+    <li class="stop" data-s="3"><span class="t">A short drive</span><h3>The moors</h3><p>The wild North York Moors, filled with walking trails and pretty villages.</p><div class="m"><img src="img/p3.jpg" alt="Mist over a green field on the North York Moors" width="1280" height="853" loading="lazy"></div></li>
+  </ol>
+</div></section>
+
+<section class="rooms" id="rooms"><div class="container">
+  <figure data-reveal="clip"><img data-parallax="4" src="img/p5.jpg" alt="A calm bedroom with a big window onto the sea" width="1280" height="714" loading="lazy"></figure>
+  <div>
+    <h2 data-split="lines">Three rooms</h2>
+    <ol data-reveal="up" data-stagger>
+      <li>Double room with sea view</li><li>Double room</li><li>Twin room</li>
+    </ol>
+    <p class="cap" style="margin-top: var(--space-md)">Stock photograph, not a Haven Crest room.</p>
+  </div>
+</div></section>
+
+<section class="score"><div class="container">
+  <p class="n" data-reveal="up">4.9</p>
+  <div>
+    <h2 data-split="lines">Rated excellent by our guests</h2>
+    <p>From 115 reviews, as shown on the current Haven Crest website.</p>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">We look forward to welcoming you</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Address</dt><dd>137 Upgang Lane, Whitby, North Yorkshire YO21 3JW</dd>
+      <dt>Phone</dt><dd><a href="tel:+441947605187">01947 605187</a></dd>
+      <dt>Mobile</dt><dd><a href="tel:+447842798561">07842 798561</a></dd>
+      <dt>Email</dt><dd><a href="mailto:enquiries@havencrest.co.uk">enquiries@havencrest.co.uk</a></dd>
+    </dl>
+    <div class="actions">
+      <a class="btn" data-magnetic href="tel:+441947605187">Call to book</a>
+      <a class="btn btn--line" href="mailto:enquiries@havencrest.co.uk">Email us</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Haven Crest</p>
+  <div class="cols">
+    <p>Haven Crest Guest House, 137 Upgang Lane, Whitby.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Haven Crest; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not of Haven Crest: <a href="https://pixabay.com/photos/whale-bones-whitby-harbour-sunrise-3790651/">TimHill</a>, <a href="https://pixabay.com/photos/bedroom-interior-luxury-ocean-view-10507401/">DAVECTOR</a>, <a href="https://pixabay.com/photos/happy-valentines-day-couple-1822585/">sasint</a>, <a href="https://pixabay.com/photos/whitby-abbey-dracula-bram-stoker-2805489/">TimHill</a>, <a href="https://pixabay.com/photos/fog-north-york-moors-meadow-trees-4690843/">Sweetaholic</a>.</p>
+    </div>
+  </div>
+</div></footer>
+
+<script>
+(() => {
+  const stops = document.querySelectorAll('.stop'), figs = document.querySelectorAll('.frame figure');
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    stops.forEach(s => s.classList.toggle('on', s === e.target));
+    figs.forEach(f => f.classList.toggle('on', f.dataset.f === e.target.dataset.s));
+  }), { rootMargin: '-45% 0px -45% 0px' });
+  stops.forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

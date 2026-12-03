@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Abbotsleigh of Whitby | Concept preview</title>
+<meta name="description" content="A concept preview for Abbotsleigh of Whitby, a five-room guest house on Argyle Road, West Cliff.">
+<meta name="theme-color" content="#10232a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Collection · genre: editorial · theme: custom (deep sea ink, wet sand, shell coral) · job: check availability and book direct · draw: manual
+ * hero: full-bleed ammonite spiral, high-contrast serif low left · nav: transparent bar · footer: sand mark · imagery: photographs (Pixabay stand-ins) · signature: the five rooms, each named for a shore find, run sideways as pinned plates
+ * axes: dark-light/high-contrast-serif/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, the room names carry the page; plates alternate photo and colour field so the run does not repeat */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-sea: #10232a; --color-sea-2: #1a3540; --color-sea-ink: #efe6d8;
+  --color-sand: #efe6d8; --color-sand-2: #e3d6c1; --color-ink: #10232a; --color-ink-2: #34484f; --color-muted: #66746f; --color-rule: #cdbfa8;
+  --color-coral: #e07a5f; --color-coral-ink: #10232a; --color-focus: #e07a5f;
+  --font-display: "Gloock", ui-serif, Georgia, serif; --font-body: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --container: 1360px; --gutter: clamp(18px, 4vw, 64px);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-sand); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-ink); line-height: 0.96; letter-spacing: -0.02em; overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.banner { background: var(--color-coral); color: var(--color-coral-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { font-size: 0.75rem; color: var(--color-muted); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); background: var(--color-coral); color: var(--color-coral-ink); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn--line { background: transparent; color: currentColor; box-shadow: inset 0 0 0 1.5px currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--color-sand); color: var(--color-ink); }
+  .btn--line:hover { background: var(--color-coral); color: var(--color-coral-ink); box-shadow: none; }
+  a:not(.btn):hover { color: var(--color-coral); }
+}
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+
+.hero { position: relative; min-height: 100svh; background: var(--color-sea); color: var(--color-sea-ink); display: flex; flex-direction: column; overflow: clip; isolation: isolate; }
+.hero-img { position: absolute; inset: 0; z-index: -2; overflow: clip; }
+.hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, color-mix(in srgb, var(--color-sea) 88%, transparent) 0%, color-mix(in srgb, var(--color-sea) 55%, transparent) 50%, color-mix(in srgb, var(--color-sea) 10%, transparent)); }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 84px; }
+.logo { font-family: var(--font-display); font-size: 1.375rem; text-decoration: none; white-space: nowrap; color: var(--color-sea-ink); }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.hero-body { margin-top: auto; padding-bottom: var(--space-2xl); }
+.hero h1 { color: var(--color-sea-ink); font-size: clamp(3rem, 8vw, 8.5rem); max-width: 11ch; }
+.hero p.lede { font-size: 1.1875rem; max-width: 34ch; margin-top: var(--space-lg); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.hero .cap { position: absolute; right: var(--gutter); bottom: var(--space-lg); color: color-mix(in srgb, var(--color-sea-ink) 70%, transparent); }
+
+.intro { padding-block: var(--space-4xl) var(--space-3xl); }
+.intro p.big { font-family: var(--font-display); font-size: clamp(2rem, 4.4vw, 4.5rem); line-height: 1.06; color: var(--color-ink); max-width: 22ch; }
+.marks { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-3xl); }
+.marks li { border-top: 2px solid var(--color-ink); padding-top: var(--space-md); }
+.marks b { display: block; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 2.4vw, 2.25rem); color: var(--color-ink); line-height: 1.05; margin-bottom: var(--space-sm); }
+
+.rooms { background: var(--color-sea); color: var(--color-sea-ink); overflow: clip; }
+.track { display: flex; gap: var(--space-lg); padding: var(--space-3xl) var(--gutter); align-items: stretch; }
+.plate { flex: 0 0 auto; width: min(80vw, 460px); min-height: 600px; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-lg); padding: var(--space-xl); background: var(--color-sea-2); position: relative; overflow: clip; }
+.plate .n { font-size: 0.9375rem; }
+.plate h3 { color: inherit; font-size: clamp(3rem, 5vw, 5rem); }
+.plate p { max-width: 30ch; }
+.plate.photo { padding: 0; color: var(--color-sea-ink); }
+.plate.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.plate.photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, color-mix(in srgb, var(--color-sea) 85%, transparent)); }
+.plate.photo .t { position: relative; z-index: 1; margin-top: auto; padding: var(--space-xl); }
+.plate.coral { background: var(--color-coral); color: var(--color-coral-ink); }
+.plate.sand { background: var(--color-sand); color: var(--color-ink); }
+.plate.head { background: transparent; padding-left: 0; justify-content: center; width: min(80vw, 480px); }
+.plate.head h2 { color: var(--color-sea-ink); font-size: clamp(3rem, 6vw, 6rem); }
+.plate.head p { margin-top: var(--space-lg); }
+
+.rest { padding-block: var(--space-4xl) var(--space-3xl); }
+.rest .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: end; }
+.rest figure { overflow: clip; aspect-ratio: 5 / 4; }
+.rest figure img { width: 100%; height: 100%; object-fit: cover; }
+.rest h2 { font-size: clamp(2.5rem, 4.6vw, 4.5rem); }
+.rest ul { list-style: none; padding: 0; margin-top: var(--space-xl); }
+.rest li { padding-block: var(--space-md); border-top: 1px solid var(--color-rule); color: var(--color-ink); font-size: 1.125rem; }
+
+.bfast { background: var(--color-coral); color: var(--color-coral-ink); padding-block: var(--space-3xl); }
+.bfast .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: end; }
+.bfast h2 { color: var(--color-coral-ink); font-size: clamp(2rem, 3.6vw, 3.25rem); max-width: 14ch; }
+.bfast p { margin-top: var(--space-md); max-width: 32ch; }
+.bfast .time small { font-size: 0.32em; letter-spacing: 0; }
+.bfast .time { font-family: var(--font-display); font-size: clamp(3rem, 11vw, 11rem); line-height: 0.88; letter-spacing: -0.03em; white-space: nowrap; }
+
+.access { padding-block: var(--space-3xl); }
+.access p.big { font-family: var(--font-display); font-size: clamp(1.75rem, 3.4vw, 3.25rem); line-height: 1.1; color: var(--color-ink); max-width: 26ch; }
+
+.contact { background: var(--color-sand-2); padding-block: var(--space-3xl); }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); border-top: 1px solid var(--color-ink); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { color: var(--color-muted); font-size: 0.9375rem; }
+.contact dd { color: var(--color-ink); overflow-wrap: anywhere; }
+.contact .btn { background: var(--color-ink); color: var(--color-sand); }
+.contact .btn--line { background: transparent; color: var(--color-ink); }
+
+footer { background: var(--color-sea); color: color-mix(in srgb, var(--color-sea-ink) 72%, transparent); padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { font-family: var(--font-display); color: var(--color-sea-ink); font-size: clamp(3rem, 12.4vw, 12.5rem); letter-spacing: -0.035em; line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+[data-intro] { --intro-bg: var(--color-sea); --intro-ink: var(--color-sand); }
+.intro-word { font-family: var(--font-display); font-size: clamp(2.5rem, 8vw, 7rem); }
+body { --cursor: var(--color-sand); --progress: var(--color-coral); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) {
+  .top nav { display: none; }
+  .rest .container, .bfast .container, .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); }
+  .track { flex-direction: column; padding-block: var(--space-2xl); }
+  .plate, .plate.head { width: 100%; min-height: 0; }
+  .plate.photo { aspect-ratio: 4 / 5; }
+  .plate.head { padding: 0 0 var(--space-md); }
+  .intro, .rest { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) {
+  .marks { grid-template-columns: minmax(0, 1fr); }
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .hero h1 { font-size: clamp(2.75rem, 13vw, 3.75rem); }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  .bfast .time { font-size: 16vw; }
+  footer .bigmark { white-space: normal; font-size: 17vw; }
+}
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Abbotsleigh</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Abbotsleigh of Whitby.</div>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-img"><img data-parallax="6" src="img/p0.jpg" alt="Close-up of a polished ammonite spiral" width="1280" height="960" fetchpriority="high"></div>
+  <header class="top"><div class="container">
+    <a class="logo" href="#top">Abbotsleigh</a>
+    <nav aria-label="Sections"><a href="#rooms">Rooms</a><a href="#breakfast">Breakfast</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="tel:+441947601118">Call<span class="hide-s">&nbsp;01947 601118</span></a>
+  </div></header>
+  <div class="container hero-body" data-hero>
+    <h1 data-split="lines">Five rooms, a short walk from the sea</h1>
+    <p class="lede" data-reveal="up">A Victorian guest house on Whitby’s West Cliff, with luxurious beds and breakfast cooked to order.</p>
+    <div class="actions" data-reveal="up" data-stagger>
+      <a class="btn" data-magnetic href="#contact">Check availability</a>
+      <a class="btn btn--line" href="#rooms">See the rooms</a>
+    </div>
+  </div>
+  <span class="cap">Stock photograph</span>
+</section>
+
+<section class="intro"><div class="container">
+  <p class="big" data-split="words" data-scrub>Traditional Victorian features, with bright, luxurious rooms for a welcoming and very comfortable stay.</p>
+  <ul class="marks" data-reveal="up" data-stagger>
+    <li><b>Wet-rooms</b>Every room has a private, travertine-tiled wet-room with a deluge shower.</li>
+    <li><b>Your own coffee</b>A coffee machine and a hostess tray with sweet treats.</li>
+    <li><b>Feather &amp; Black</b>Luxury beds with quality bedding and mattresses.</li>
+  </ul>
+</div></section>
+
+<section class="rooms" id="rooms" data-horizontal>
+  <div class="track" data-track>
+    <div class="plate head">
+      <h2 data-split="lines">Each room named for a shore find</h2>
+      <p>All five are different. Book direct here for the best prices.</p>
+    </div>
+    <article class="plate coral"><span class="n">Room one</span><h3>Ammonite</h3><p>Named for the fossil this coast is famous for.</p></article>
+    <article class="plate photo"><img src="img/p1.jpg" alt="Fish seen through a round porthole window" width="1280" height="1787" loading="lazy"><div class="t"><span class="n">Room two</span><h3>Kelp</h3></div></article>
+    <article class="plate sand"><span class="n">Room three</span><h3>Periwinkle</h3><p>The ground floor twin, ideal for guests with limited mobility.</p></article>
+    <article class="plate photo"><img src="img/p3.jpg" alt="A sea urchin held in two hands" width="1280" height="853" loading="lazy"><div class="t"><span class="n">Room four</span><h3>Sea Biscuit</h3></div></article>
+    <article class="plate photo"><img src="img/p4.jpg" alt="A starfish and shells on rippled sand" width="1280" height="853" loading="lazy"><div class="t"><span class="n">Room five</span><h3>Starfish</h3></div></article>
+  </div>
+</section>
+
+<section class="rest"><div class="container">
+  <figure data-reveal="clip"><img data-parallax="4" src="img/p7.jpg" alt="A calm bedroom with a wide bed and soft lighting" width="1280" height="853" loading="lazy"></figure>
+  <div>
+    <h2 data-split="lines">In every room</h2>
+    <ul data-reveal="up" data-stagger>
+      <li>White fluffy towels</li><li>Sea Kelp toiletries</li><li>En suite wet-room</li><li>Stylish quality furniture</li>
+    </ul>
+    <p class="cap" style="margin-top: var(--space-md)">Stock photograph, not an Abbotsleigh room.</p>
+  </div>
+</div></section>
+
+<section class="bfast" id="breakfast"><div class="container">
+  <div>
+    <h2 data-split="lines">Award-winning breakfast</h2>
+    <p>All cooked to order in the dining room. Eat as much or as little as you like.</p>
+  </div>
+  <p class="time" data-reveal="up">8.00<small> till 9.30</small></p>
+</div></section>
+
+<section class="access"><div class="container">
+  <p class="big" data-split="lines">Periwinkle is on the ground floor, and we can place a ramp at the front door for easier access.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Come and stay with us</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Address</dt><dd>5 Argyle Road, Whitby, North Yorkshire YO21 3HS</dd>
+      <dt>Phone</dt><dd><a href="tel:+441947601118">01947 601118</a></dd>
+      <dt>Mobile</dt><dd><a href="tel:+447800625506">07800 625506</a></dd>
+      <dt>Email</dt><dd><a href="mailto:bookings@abbotsleighofwhitby.co.uk">bookings@abbotsleighofwhitby.co.uk</a></dd>
+    </dl>
+    <div class="actions">
+      <a class="btn" data-magnetic href="tel:+441947601118">Call to book</a>
+      <a class="btn btn--line" href="mailto:bookings@abbotsleighofwhitby.co.uk">Email us</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Abbotsleigh</p>
+  <div class="cols">
+    <p>Abbotsleigh of Whitby, 5 Argyle Road, West Cliff.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Abbotsleigh of Whitby; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not of Abbotsleigh: <a href="https://pixabay.com/photos/fossil-ammonite-petrification-snail-111498/">Makro_Wayland</a>, <a href="https://pixabay.com/photos/portal-fish-aquarium-2163759/">Martinjosh</a>, <a href="https://pixabay.com/photos/sea-urchin-sea-travel-island-8263832/">itman93</a>, <a href="https://pixabay.com/photos/seashells-sand-beach-sea-coast-1337565/">croisy</a>, <a href="https://pixabay.com/photos/bedroom-bed-apartment-room-416062/">keresi72</a>.</p>
+    </div>
+  </div>
+</div></footer>
+</body>
+</html>

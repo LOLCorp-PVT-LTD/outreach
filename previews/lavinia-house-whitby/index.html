@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Lavinia House, Whitby | Concept preview</title>
+<meta name="description" content="A concept preview for Lavinia House, an 1850s guest house at the top of the Khyber Pass in Whitby.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Night Walk · genre: atmospheric · theme: custom (Whitby jet, bone, oxblood) · job: book a room-only stay · draw: manual
+ * hero: the abbey under a full moon, old-face serif centred low · nav: jet bar · footer: bone mark · imagery: photographs (Pixabay stand-ins) · signature: a pinned walk through the town, each scene wiping up over the last as the story is told
+ * axes: dark/old-style-serif/cold · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · weakest: E, the rooms are listed thinly on their site; the page leads with the house and the town */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: dark;
+  --color-jet: #0b0b0d; --color-jet-2: #16161a; --color-bone: #e9e2d3; --color-bone-2: #b9b2a4; --color-muted: #8f897d; --color-rule: #2c2b2f;
+  --color-blood: #8a2a2f; --color-blood-ink: #f3ece0; --color-focus: #e9e2d3;
+  --font-display: "IM Fell English", ui-serif, Georgia, serif; --font-body: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --container: 1320px; --gutter: clamp(18px, 4vw, 60px);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-jet); color: var(--color-bone-2); font: 400 1.0625rem/1.65 var(--font-body); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-bone); line-height: 1; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.banner { background: var(--color-blood); color: var(--color-blood-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { font-size: 0.75rem; color: var(--color-muted); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); background: var(--color-bone); color: var(--color-jet); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn--line { background: transparent; color: var(--color-bone); box-shadow: inset 0 0 0 1.5px currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--color-blood); color: var(--color-blood-ink); }
+  .btn--line:hover { background: var(--color-bone); color: var(--color-jet); box-shadow: none; }
+  a:not(.btn):hover { color: var(--color-bone); }
+}
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; transition: none; }
+
+.hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; overflow: clip; isolation: isolate; text-align: center; }
+.hero-img { position: absolute; inset: 0; z-index: -2; overflow: clip; }
+.hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, color-mix(in srgb, var(--color-jet) 60%, transparent), transparent 30%, transparent 45%, var(--color-jet) 92%); }
+.top { text-align: left; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 84px; }
+.logo { font-family: var(--font-display); font-size: 1.5rem; text-decoration: none; white-space: nowrap; color: var(--color-bone); }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.hero-body { margin-top: auto; padding-bottom: var(--space-2xl); }
+.hero h1 { font-size: clamp(3rem, 8.4vw, 9rem); max-width: 12ch; margin-inline: auto; }
+.hero p.lede { font-size: 1.1875rem; max-width: 36ch; margin: var(--space-lg) auto 0; color: var(--color-bone); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.hero .actions { justify-content: center; }
+.hero .cap { position: absolute; right: var(--gutter); top: 96px; }
+
+.since { padding-block: var(--space-4xl) var(--space-3xl); }
+.since .container { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: var(--space-2xl); align-items: start; }
+.since .yr { font-family: var(--font-display); font-size: clamp(4rem, 9vw, 9rem); line-height: 0.85; color: var(--color-blood-ink); }
+.since p.big { font-family: var(--font-display); font-size: clamp(1.875rem, 3.8vw, 3.75rem); line-height: 1.12; color: var(--color-bone); max-width: 24ch; }
+
+.walk .inner { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); align-items: center; padding: var(--space-3xl) var(--gutter); max-width: var(--container); margin-inline: auto; }
+.walk h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.walk .side p { margin-top: var(--space-lg); max-width: 30ch; }
+.scenes { position: relative; aspect-ratio: 4 / 3; }
+.scene { position: absolute; inset: 0; overflow: clip; background: var(--color-jet-2); }
+.scene img { width: 100%; height: 100%; object-fit: cover; }
+.scene figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: var(--space-xl) var(--space-lg) var(--space-lg); background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--color-jet) 88%, transparent)); font-family: var(--font-display); font-size: clamp(1.25rem, 2vw, 1.75rem); line-height: 1.2; color: var(--color-bone); }
+.scene figcaption small { display: block; font-family: var(--font-body); font-size: 0.75rem; color: var(--color-bone-2); margin-top: var(--space-xs); }
+
+.roomonly { background: var(--color-bone); color: var(--color-jet); padding-block: var(--space-3xl); }
+.roomonly .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: end; }
+.roomonly h2 { color: var(--color-jet); font-size: clamp(2.75rem, 6vw, 6.25rem); max-width: 11ch; }
+.roomonly p { font-size: 1.125rem; max-width: 34ch; color: var(--color-jet); }
+
+.room { padding-block: var(--space-4xl) var(--space-3xl); }
+.room .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.room h2 { font-size: clamp(2.5rem, 4.6vw, 4.5rem); }
+.room .side p { margin-top: var(--space-lg); max-width: 32ch; }
+.kit { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--color-bone-2); }
+.kit li { padding: var(--space-lg) var(--space-md) var(--space-lg) 0; border-bottom: 1px solid var(--color-rule); font-family: var(--font-display); font-size: clamp(1.25rem, 2vw, 1.75rem); color: var(--color-bone); }
+
+.park { padding-block: 0 var(--space-3xl); }
+.park p { max-width: 60ch; border-left: 2px solid var(--color-blood); padding-left: var(--space-lg); }
+
+.contact { background: var(--color-jet-2); padding-block: var(--space-3xl); }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); border-top: 1px solid var(--color-bone-2); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { color: var(--color-muted); font-size: 0.9375rem; }
+.contact dd { color: var(--color-bone); overflow-wrap: anywhere; }
+
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; color: var(--color-muted); }
+footer .bigmark { font-family: var(--font-display); color: var(--color-bone); font-size: clamp(3rem, 14.4vw, 14.5rem); line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+[data-intro] { --intro-bg: var(--color-jet); --intro-ink: var(--color-bone); }
+.intro-word { font-family: var(--font-display); font-size: clamp(2.5rem, 8vw, 7rem); }
+body { --cursor: var(--color-bone); --progress: var(--color-blood); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) {
+  .top nav { display: none; }
+  .since .container, .walk .inner, .roomonly .container, .room .container, .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); }
+  .walk .inner { min-height: 0; padding-block: var(--space-2xl); }
+  .scenes { aspect-ratio: auto; display: grid; gap: var(--space-md); }
+  .scene { position: relative; aspect-ratio: 4 / 3; }
+  .since, .room { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .kit { grid-template-columns: minmax(0, 1fr); }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; font-size: 21vw; }
+}
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Lavinia House</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Lavinia House.</div>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-img"><img data-parallax="6" src="img/p0.jpg" alt="Whitby Abbey ruins under a huge full moon" width="1280" height="853" fetchpriority="high"></div>
+  <header class="top"><div class="container">
+    <a class="logo" href="#top">Lavinia House</a>
+    <nav aria-label="Sections"><a href="#town">The town</a><a href="#rooms">Rooms</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="tel:+441947602945">Call<span class="hide-s">&nbsp;01947 602945</span></a>
+  </div></header>
+  <div class="container hero-body" data-hero>
+    <h1 data-split="lines">Sleep at the top of the Khyber Pass</h1>
+    <p class="lede" data-reveal="up">An 1850s guest house in Whitby, with views of the sea and the old town below.</p>
+    <div class="actions" data-reveal="up" data-stagger>
+      <a class="btn" data-magnetic href="#contact">Book a room</a>
+      <a class="btn btn--line" href="#town">Walk the town</a>
+    </div>
+  </div>
+  <span class="cap">Stock photograph</span>
+</section>
+
+<section class="since"><div class="container">
+  <p class="yr" data-reveal="up">1850s</p>
+  <p class="big" data-split="words" data-scrub>Lavinia House keeps the character and features of the original house, with the comfort of a well modernised guest house.</p>
+</div></section>
+
+<section class="walk" id="town" data-stack>
+  <div class="inner">
+    <div class="side">
+      <h2 data-split="lines">Out of the door, into Whitby</h2>
+      <p>An ideal base for the coast, the North Yorkshire Moors and the narrow streets of this historic town.</p>
+    </div>
+    <div class="scenes">
+      <figure class="scene" data-stack-item><img src="img/p2.jpg" alt="Whitby Abbey in black and white under a dark sky" width="1280" height="853" loading="lazy"><figcaption>The ruins of St Hilda’s Abbey dominate the skyline, high on the East Cliff.<small>Stock photograph</small></figcaption></figure>
+      <figure class="scene" data-stack-item><img src="img/p3.jpg" alt="A narrow cobbled street in Whitby’s old town" width="1280" height="1920" loading="lazy"><figcaption>Below, a maze of alleyways and narrow streets runs down to the quayside.<small>Stock photograph</small></figcaption></figure>
+      <figure class="scene" data-stack-item><img src="img/p1.jpg" alt="Whitby Abbey ruins on a grassy headland" width="1280" height="853" loading="lazy"><figcaption>199 steps climb to St Mary’s churchyard, where Bram Stoker found Dracula.<small>Stock photograph</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="roomonly"><div class="container">
+  <h2 data-split="lines">Room only, so you can lie in</h2>
+  <p data-reveal="up">Have a lie-in, then try Whitby’s vast array of cafés and restaurants, at your own leisure.</p>
+</div></section>
+
+<section class="room" id="rooms"><div class="container">
+  <div class="side">
+    <h2 data-split="lines">Room 1, on the ground floor</h2>
+    <p>A king size bed and an en suite shower room with soft white towels.</p>
+  </div>
+  <ul class="kit" data-reveal="up" data-stagger>
+    <li>Free wifi</li><li>Blackout curtains</li><li>Flat screen TV</li><li>Silent mini fridge</li><li>Tea and coffee tray</li><li>Linen and towels</li>
+  </ul>
+</div></section>
+
+<section class="park"><div class="container">
+  <p data-reveal="up">Parking: guests can park in Whitby’s “W” zones, out front and down the Khyber Pass, with a permit from us for a small fee. There is no allocated parking.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Stay with us</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Where</dt><dd>Top of the Khyber Pass, Whitby</dd>
+      <dt>Phone</dt><dd><a href="tel:+441947602945">01947 602945</a></dd>
+      <dt>Email</dt><dd><a href="mailto:info@laviniahouse.co.uk">info@laviniahouse.co.uk</a></dd>
+    </dl>
+    <div class="actions">
+      <a class="btn" data-magnetic href="tel:+441947602945">Call to book</a>
+      <a class="btn btn--line" href="mailto:info@laviniahouse.co.uk">Email us</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Lavinia</p>
+  <div class="cols">
+    <p>Lavinia House, Whitby.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Lavinia House; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not of Lavinia House: <a href="https://pixabay.com/photos/cosmos-dark-darkness-desolation-315180/">PublicDomainPictures</a>, <a href="https://pixabay.com/photos/whitby-abbey-goth-gothic-199-steps-2451624/">TimHill</a>, <a href="https://pixabay.com/photos/whitby-kippers-cobbles-old-2451590/">TimHill</a>, <a href="https://pixabay.com/photos/whitby-abbey-dracula-bram-stoker-2805489/">TimHill</a>.</p>
+    </div>
+  </div>
+</div></footer>
+</body>
+</html>

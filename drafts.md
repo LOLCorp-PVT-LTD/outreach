@@ -55,3 +55,32 @@ Subject: A free website concept for Juliet Chilton
 Hi Juliet, I'm with LOLCorp, a small web studio. I noticed your old Weebly site, julietchilton.weebly.com, is still online with its own contact form, so some messages may land in the wrong place. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/juliet-chilton/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 3 drafts (Whitby guest houses)
+
+## Argyle House (email bill@argyle-house.co.uk)
+Subject: A free website concept for Argyle House
+
+Hi Bill, I'm with LOLCorp, a small web studio. I noticed several links on your site, including Rooms and the booking page, now show "page not found". I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/argyle-house-whitby/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Abbotsleigh of Whitby (email bookings@abbotsleighofwhitby.co.uk)
+Subject: A free website concept for Abbotsleigh
+
+Hello, I'm with LOLCorp, a small web studio. I loved that your five rooms are named after shore finds, from Ammonite to Starfish. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/abbotsleigh-whitby/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Riviera Guesthouse (form has CAPTCHA, so for you to send; or email info@rivierawhitby.com)
+Subject: A free website concept for the Riviera
+
+Hi Emma and Zed, I'm with LOLCorp, a small web studio. I saw the Riviera has 15 en suite rooms, most looking out over the North Sea. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/riviera-whitby/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Lavinia House (email info@laviniahouse.co.uk)
+Subject: A free website concept for Lavinia House
+
+Hello, I'm with LOLCorp, a small web studio. I read that Lavinia House was built in the 1850s, right at the top of the Khyber Pass. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/lavinia-house-whitby/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Haven Crest (email enquiries@havencrest.co.uk)
+Subject: A free website concept for Haven Crest
+
+Hi Chris and Fay, I'm with LOLCorp, a small web studio. I noticed your menu spells "Terms and Conditons", which visitors may spot. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/haven-crest-whitby/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
