@@ -30,3 +30,28 @@ LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
 Hi, I'm with LOLCorp, a small web studio. I noticed your winter brochure is only available as a PDF, which can be awkward to read on a phone. I made a free concept of a simple one-page version, with help from AI, using only details from your site: https://outreach.lolcorp.co.uk/previews/adw-plumbing-heating/ You owe us nothing, and I'll take it down if you're not interested. If you'd like to take it further, you can reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 2: Shrewsbury florists (2026-12-03)
+
+## Botanique (no form or email: phone 07719 062331 or Instagram, so for you to send)
+Hi Will, I'm with LOLCorp, a small web studio. I noticed botaniqueshrewsbury.com still shows a holding page saying "Exciting changes coming soon". I made a free concept of what the finished site could look like, with help from AI, using only details you've shared: https://outreach.lolcorp.co.uk/previews/botanique-shrewsbury/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Teasel & Bloom (form has CAPTCHA, so for you to send; or email teaselandbloom@gmail.com)
+Subject: A free website concept for Teasel & Bloom
+
+Hi Lucy, I'm with LOLCorp, a small web studio. I noticed your Weddings page lists 07470 607203, while the rest of the site says 07479 607203, so a couple might ring the wrong number. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/teasel-and-bloom/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Julie Nicholas Florist (form on https://julienicholasflorist.co.uk/contact/, no CAPTCHA: I can fill it on your go-ahead)
+Hi Julie, I'm with LOLCorp, a small web studio. I noticed the phone numbers on your website aren't tap-to-call, so customers on a mobile have to copy them out by hand. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/julie-nicholas-florist/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## The Florist, Spring Gardens (form has CAPTCHA, so for you to send; or email sandra.bateman1@icloud.com)
+Subject: A free website concept for The Florist
+
+Hi Sandra, I'm with LOLCorp, a small web studio. I noticed your contact page lists Thursday's opening hours as "10.00pm - 4.00pm". I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/the-florist-shrewsbury/ (I've shown Thursday as 10am to 4pm; tell me if that's wrong). You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Juliet Chilton (form has CAPTCHA, so for you to send; or email juliet@julietchilton.co.uk)
+Subject: A free website concept for Juliet Chilton
+
+Hi Juliet, I'm with LOLCorp, a small web studio. I noticed your old Weebly site, julietchilton.weebly.com, is still online with its own contact form, so some messages may land in the wrong place. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/juliet-chilton/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031

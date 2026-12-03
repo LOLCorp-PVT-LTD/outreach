@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Florist, Spring Gardens, Shrewsbury | Concept preview</title>
+<meta name="description" content="A concept preview for The Florist, a family-owned florist on Spring Gardens, Shrewsbury.">
+<meta name="theme-color" content="#f8f7f3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Poster Sequence · genre: editorial · theme: Grid (deal 2/3, manual pick for a family shop with a real price list) · job: buy or call · draw: manual
+ * hero: Poster · nav: edge-aligned wordmark and one action · footer: red field sheet · imagery: photographs (Pixabay stand-ins, ultramarine duotone) · signature: an occasion picker that resets the poster head to the chosen occasion and opens that page of the shop
+ * axes: light/grotesk/cool · posture: full-palette · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V4 · weakest: E, the price list is dense; it hangs from three column lines with white held around it */
+/* waive theme-motion: the client brief requires motion; the field slides in once, the picker swaps its head, all transform/opacity/clip-path and instant under reduced motion */
+@import url("./tokens.css");
+@import url("./base.css");
+
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+body { font-size: 1.0625rem; line-height: 1.5; color: var(--color-ink-2); }
+h1, h2, h3, .wordmark, .poster-word { font-family: var(--font-display); font-weight: 700; letter-spacing: var(--tracking-display); color: var(--color-ink); line-height: 1; overflow-wrap: break-word; min-width: 0; }
+a, button { touch-action: manipulation; }
+a { color: inherit; text-underline-offset: 0.2em; }
+
+.banner { background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); text-align: center; padding: var(--space-xs) var(--gutter); }
+
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 76px; }
+.wordmark { font-size: var(--text-xl); text-decoration: none; white-space: nowrap; }
+.top nav { display: flex; gap: var(--space-xl); font-weight: 500; font-size: var(--text-sm); }
+.top nav a { text-decoration: none; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 var(--space-lg); background: var(--color-ink); color: var(--color-paper); font: 500 var(--text-md)/1 var(--font-body); text-decoration: none; white-space: nowrap; border: 0; cursor: pointer; user-select: none; -webkit-user-select: none; transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn--line { background: transparent; color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
+.btn:disabled, .tab:disabled { opacity: 0.5; cursor: not-allowed; }
+.top .btn { min-height: 44px; font-size: var(--text-sm); }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--color-mark); color: var(--color-mark-ink); }
+  .btn--line:hover { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+  a:not(.btn):hover { color: var(--color-mark); }
+  .field a:not(.btn):hover, .redsheet a:not(.btn):hover { color: inherit; text-decoration-thickness: 2px; }
+}
+
+/* Poster hero: head on paper, field from column 7 to the bleed */
+.poster { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: calc(100svh - 112px); }
+.poster-text { padding: var(--space-2xl) var(--space-2xl) var(--space-2xl) max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))); display: flex; flex-direction: column; justify-content: center; }
+.poster h1 { font-size: clamp(3rem, 6.2vw, 6.25rem); line-height: 0.92; max-width: 10ch; }
+.poster .lead { font-size: var(--text-lead); max-width: 30ch; margin-top: var(--space-lg); color: var(--color-ink); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.field { background: var(--color-field); color: var(--color-field-ink); }
+.poster-field { position: relative; overflow: clip; }
+.duo { position: absolute; inset: 0; background: var(--color-field); }
+.duo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.12); mix-blend-mode: multiply; opacity: 0.92; }
+.poster-field .cap { position: absolute; left: var(--space-lg); bottom: var(--space-md); }
+.cap { font-size: var(--text-xs); }
+.field .cap { color: var(--color-field-ink); }
+
+/* Picker */
+.picker { padding-block: var(--section-gap-s); }
+.picker .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); align-items: start; }
+.picker h2 { font-size: var(--text-section); }
+.tabs { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-top: var(--space-xl); }
+.tab { min-height: 44px; padding: 0 var(--space-md); border: 0; background: var(--color-paper-2); color: var(--color-ink); font: 500 var(--text-sm)/1 var(--font-body); cursor: pointer; user-select: none; -webkit-user-select: none; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.tab:active { transform: scale(0.97); }
+.tab[aria-selected="true"] { background: var(--color-mark); color: var(--color-mark-ink); }
+@media (hover: hover) and (pointer: fine) { .tab:not([aria-selected="true"]):hover { background: var(--color-paper-3); } }
+.stage { padding: var(--space-2xl); min-height: 420px; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-xl); container-type: inline-size; }
+.poster-word { color: var(--color-field-ink); font-size: clamp(3rem, 15cqi, 10rem); line-height: 0.9; overflow: clip; padding-bottom: 0.08em; }
+.poster-word span { display: block; }
+.stage p { max-width: 40ch; font-size: var(--text-lead); }
+
+/* Prices */
+.prices { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
+.prices .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); }
+.prices h2 { font-size: var(--text-section); }
+.prices .note { margin-top: var(--space-md); max-width: 28ch; }
+.prices .duo-s { margin-top: var(--space-xl); background: var(--color-field); aspect-ratio: 4 / 3; }
+.prices .duo-s img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.12); mix-blend-mode: multiply; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); align-content: start; }
+.list li { display: grid; gap: var(--space-2xs); }
+.list b { font-family: var(--font-display); font-weight: 700; font-size: var(--text-title); letter-spacing: var(--tracking-display); color: var(--color-ink); line-height: 1.1; }
+.list span { font-variant-numeric: tabular-nums; color: var(--color-ink); }
+
+/* Statement */
+.statement { padding-block: var(--section-gap); }
+.statement p { font-family: var(--font-display); font-weight: 700; letter-spacing: var(--tracking-display); color: var(--color-ink); font-size: clamp(2.5rem, 6vw, 6rem); line-height: 0.95; max-width: 14ch; }
+.statement p em { font-style: normal; color: var(--color-mark); }
+
+/* Hours + visit */
+.visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.hours { padding: var(--space-3xl) var(--space-2xl) var(--space-3xl) max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))); }
+.hours h2, .redsheet h2 { font-size: var(--text-section); margin-bottom: var(--space-xl); }
+.hours table { width: 100%; max-width: 520px; border-collapse: collapse; font-size: var(--text-lg); }
+.hours td { padding: var(--space-xs) 0; color: var(--color-ink); }
+.hours td + td { text-align: right; font-variant-numeric: tabular-nums; }
+.hours tr.today td { color: var(--color-mark); font-weight: 500; }
+.hours .note { margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); max-width: 40ch; }
+.redsheet { background: var(--color-mark); color: var(--color-mark-ink); padding: var(--space-3xl) max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))) var(--space-3xl) var(--space-2xl); }
+.redsheet h2 { color: var(--color-mark-ink); }
+.redsheet address { font-style: normal; font-size: var(--text-lg); line-height: 1.45; }
+.redsheet address + p { margin-top: var(--space-lg); }
+
+.foot { padding-block: var(--section-gap-s) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: var(--text-sm); }
+.foot .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); }
+.foot p + p { margin-top: var(--space-sm); }
+.foot .credits { color: var(--color-muted); }
+
+a:focus-visible, .btn:focus-visible, .tab:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.field a:focus-visible, .redsheet a:focus-visible { outline-color: var(--color-field-ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .js .poster-field { clip-path: inset(0 0 0 100%); animation: open 1000ms var(--ease-in-out) 120ms forwards; }
+  .js .duo img { transform: scale(1.08); animation: settle 1600ms var(--ease-out) 300ms forwards; }
+  .js .poster h1, .js .poster .lead, .js .poster .actions { opacity: 0; transform: translateY(16px); animation: up 800ms var(--ease-out) forwards; }
+  .js .poster .lead { animation-delay: 120ms; } .js .poster .actions { animation-delay: 200ms; }
+  .js .list li { opacity: 0; transform: translateY(12px); transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); transition-delay: calc(var(--i, 0) * 40ms); }
+  .js .list.in li { opacity: 1; transform: none; }
+  .js .statement p { clip-path: inset(0 100% 0 0); transition: clip-path 1100ms var(--ease-in-out); }
+  .js .statement.in p { clip-path: inset(0 0 0 0); }
+}
+@keyframes open { to { clip-path: inset(0 0 0 0); } }
+@keyframes settle { to { transform: scale(1); } }
+@keyframes up { to { opacity: 1; transform: none; } }
+
+@media (max-width: 960px) {
+  :root { --gutter: 24px; --section-gap-s: 88px; --section-gap: 104px; }
+  .top nav { display: none; }
+  .poster, .visit { grid-template-columns: minmax(0, 1fr); }
+  .poster { min-height: 0; }
+  .poster-text { padding: var(--space-xl) var(--gutter) var(--space-2xl); }
+  .poster-field { aspect-ratio: 4 / 3; }
+  .picker .container, .prices .container, .foot .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stage { padding: var(--space-xl) var(--space-lg); min-height: 340px; }
+  .hours, .redsheet { padding: var(--space-2xl) var(--gutter); }
+}
+@media (max-width: 480px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { padding: 0 var(--space-md); }
+  .poster-word { font-size: clamp(2.5rem, 17cqi, 4rem); }
+}
+</style>
+</head>
+<body>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of The Florist.</div>
+
+<header class="top"><div class="container">
+  <a class="wordmark" href="#top">The Florist</a>
+  <nav aria-label="Sections"><a href="#occasions">Occasions</a><a href="#bouquets">Bouquets</a><a href="#hours">Opening hours</a></nav>
+  <a class="btn" href="tel:+441743241133">Call 01743 241133</a>
+</div></header>
+
+<main id="top">
+<section class="poster">
+  <div class="poster-text">
+    <h1>Fresh flowers from Spring Gardens</h1>
+    <p class="lead">Same-day delivery, Monday to Saturday, on orders placed before 2pm.</p>
+    <div class="actions">
+      <a class="btn" href="https://theshrewsburyflorist.co.uk/shop">Shop bouquets</a>
+      <a class="btn btn--line" href="tel:+441743241133">Call the shop</a>
+    </div>
+  </div>
+  <div class="poster-field field">
+    <div class="duo"><img src="img/p0.jpg" alt="A basket of red roses" width="1280" height="854" fetchpriority="high"></div>
+    <p class="cap">Stock photograph, not The Florist’s work.</p>
+  </div>
+</section>
+
+<section class="picker" id="occasions"><div class="container">
+  <div>
+    <h2>What is it for?</h2>
+    <div class="tabs" role="tablist" aria-label="Occasions">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="stage" data-w="Birthday" data-u="by-occasion/birthday">Birthday</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="stage" data-w="Anniversary" data-u="by-occasion/anniversary">Anniversary</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="stage" data-w="New baby" data-u="by-occasion/new-baby">New baby</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="stage" data-w="Romantic" data-u="by-sentiment/romantic">Romantic</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="stage" data-w="Well done" data-u="by-sentiment/congratulations">Congratulations</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="stage" data-w="Thank you" data-u="by-sentiment/thank-you">Thank you</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="stage" data-w="Sympathy" data-u="funeral-flowers">Funeral flowers</button>
+    </div>
+  </div>
+  <div class="stage field" id="stage" role="tabpanel" aria-live="polite">
+    <div class="poster-word"><span id="word">Birthday</span></div>
+    <div>
+      <p>Every arrangement is made in the shop by hand.</p>
+      <div class="actions"><a class="btn btn--line" id="go" href="https://theshrewsburyflorist.co.uk/category/by-occasion/birthday">See these flowers</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="prices" id="bouquets"><div class="container">
+  <div>
+    <h2>Bouquets</h2>
+    <p class="note">A few from the shop, at the shop’s own prices.</p>
+    <div class="duo-s"><img src="img/p5.jpg" alt="White tulips" width="1280" height="853" loading="lazy"></div>
+    <p class="cap" style="margin-top:var(--space-xs)">Stock photograph, not The Florist’s work.</p>
+  </div>
+  <ul class="list">
+    <li style="--i:0"><b>Sweet Romance</b><span>£65.00</span></li>
+    <li style="--i:1"><b>Pretty Perfect</b><span>£49.50</span></li>
+    <li style="--i:2"><b>Secret Whispers</b><span>£46.50</span></li>
+    <li style="--i:3"><b>Star Gaze</b><span>£45.00</span></li>
+    <li style="--i:4"><b>Perfect in Pink</b><span>£44.50</span></li>
+    <li style="--i:5"><b>Basket Collection</b><span>£40.00</span></li>
+    <li style="--i:6"><b>Cotton Candy</b><span>£39.50</span></li>
+    <li style="--i:7"><b>A Little Something</b><span>£39.50</span></li>
+    <li style="--i:8"><b>Lemon &amp; Lime</b><span>£39.50</span></li>
+    <li style="--i:9"><b>Lemon Drops</b><span>£36.50</span></li>
+    <li style="--i:10"><b>Raspberry Ripple</b><span>£36.50</span></li>
+    <li style="--i:11"><b>Orchid Plant</b><span>£29.50</span></li>
+  </ul>
+</div></section>
+
+<section class="statement"><div class="container">
+  <p>No two bouquets are ever <em>the same.</em></p>
+</div></section>
+
+<section class="visit" id="hours">
+  <div class="hours">
+    <h2>Opening hours</h2>
+    <table>
+      <tbody>
+        <tr data-d="1"><td>Monday</td><td>10am to 4pm</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>10am to 4pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>10am to 4pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>10am to 4pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>10am to 4pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Family-owned and run by Sandra Bateman.</p>
+  </div>
+  <div class="redsheet">
+    <h2>Find the shop</h2>
+    <address>The Florist<br>Spring Gardens<br>Shrewsbury SY1 2TF</address>
+    <p>Next door to Frank Painters Funeral Directors.</p>
+    <div class="actions">
+      <a class="btn" href="tel:+441743241133">Call 01743 241133</a>
+      <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=The+Florist+Spring+Gardens+Shrewsbury+SY1+2TF">Get directions</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="container">
+  <p class="wordmark">The Florist</p>
+  <div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of The Florist; names, prices and hours are taken from the shop’s own site.</p>
+    <p class="credits">Photos from Pixabay and not of the shop’s work: <a href="https://pixabay.com/photos/valentines-day-background-roses-1566792/">castleguard</a>, <a href="https://pixabay.com/photos/tulips-flowers-white-tulips-4112431/">Bellahu123</a>.</p>
+  </div>
+</div></footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const word = document.getElementById('word'), go = document.getElementById('go');
+  const tabs = [...document.querySelectorAll('.tab')];
+  let anim;
+  const pick = t => {
+    tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; });
+    go.href = 'https://theshrewsburyflorist.co.uk/category/' + t.dataset.u;
+    if (reduce) { word.textContent = t.dataset.w; return; }
+    anim && anim.cancel();
+    anim = word.animate([{ transform: 'translateY(0)', opacity: 1 }, { transform: 'translateY(-40%)', opacity: 0 }], { duration: 160, easing: 'cubic-bezier(0.7, 0, 0.84, 0)' });
+    anim.onfinish = () => {
+      word.textContent = t.dataset.w;
+      anim = word.animate([{ transform: 'translateY(60%)', opacity: 0 }, { transform: 'translateY(0)', opacity: 1 }], { duration: 420, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' });
+    };
+  };
+  tabs.forEach((t, i) => {
+    t.tabIndex = i ? -1 : 0;
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => {
+      const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (!d) return; e.preventDefault();
+      const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); pick(n);
+    });
+  });
+  // today's row in red, by the shop's own clock
+  const wd = new Intl.DateTimeFormat('en-GB', { weekday: 'short', timeZone: 'Europe/London' }).format(new Date());
+  const row = document.querySelector(`.hours tr[data-d="${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(wd)}"]`);
+  row && row.classList.add('today');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.list, .statement').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
