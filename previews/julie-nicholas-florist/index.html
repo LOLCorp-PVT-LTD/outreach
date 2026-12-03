@@ -9,7 +9,13 @@
 <meta name="theme-color" content="#f7f5f0">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
 <style>
 /* Hallmark · shape: Feature Issue · genre: editorial · theme: Editorial (deal 1/3, manual pick for a magazine florist) · job: call or visit · draw: manual
  * hero: Stage · nav: masthead with one action · footer: colophon · imagery: photographs (Pixabay stand-ins, natural, wiped in) · signature: the list of funeral tributes set as a feature spread that inks in word by word as you read
@@ -43,16 +49,15 @@ a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1p
   a:not(.btn):hover { color: var(--color-accent); }
 }
 
-/* Hero */
-.hero { padding-block: var(--space-xl); min-height: calc(100svh - 112px); display: grid; align-items: center; }
-.hero .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-xl); align-items: center; }
-.hero h1 { font-size: clamp(3.25rem, 6.4vw, 6.25rem); line-height: 0.92; max-width: none; font-size: clamp(3.25rem, 7.2vw, 7rem); }
-.hero h1 .ln { display: block; overflow: clip; padding-bottom: 0.04em; }
-.hero h1 .ln span { display: block; }
-.stand { font-size: var(--text-lead); color: var(--color-ink); max-width: 30ch; margin-top: var(--space-lg); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-ink); }
+/* Hero: a magazine cover, the head across the full measure */
+.hero { padding-block: var(--space-xl) var(--space-2xl); }
+.hero h1 { font-size: clamp(3.25rem, 14.2vw, 14rem); line-height: 0.88; max-width: none; letter-spacing: -0.02em; }
+.cover-row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xl); margin-top: var(--space-xl); align-items: start; border-top: var(--rule-heavy) solid var(--color-ink); padding-top: var(--space-lg); }
+.stand { font-size: var(--text-lead); color: var(--color-ink); max-width: 30ch; }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
 .plate { margin: 0; }
-.plate img { width: 100%; aspect-ratio: 5 / 4; max-height: 64svh; object-fit: cover; filter: saturate(0.9) contrast(1.04); }
+.plate-frame { overflow: clip; }
+.plate img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; filter: saturate(0.9) contrast(1.04); display: block; }
 .plate figcaption, .cap { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-xs); }
 
 /* Section rhythm */
@@ -85,7 +90,7 @@ a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1p
 .band blockquote { margin: 0; font-size: var(--text-xl); line-height: 1.35; font-style: italic; max-width: 26ch; }
 
 /* Weddings */
-.wed .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; }
+.wed .container { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: var(--space-3xl); align-items: end; }
 .wed img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; filter: saturate(0.9); }
 .wed h2 { font-size: var(--text-display-s); }
 .wed p:not(.cap) { font-size: var(--text-lead); margin-top: var(--space-lg); max-width: 32ch; }
@@ -108,34 +113,34 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 
 /* Motion: only with scripting and when motion is welcome */
 @media (prefers-reduced-motion: no-preference) {
-  .js .hero h1 .ln span { transform: translateY(105%); animation: rise 900ms var(--ease-out) forwards; }
-  .js .hero h1 .ln:nth-child(2) span { animation-delay: 80ms; }
-  .js .hero h1 .ln:nth-child(3) span { animation-delay: 160ms; }
-  .js .stand, .js .hero .actions { opacity: 0; transform: translateY(12px); animation: up 700ms var(--ease-out) 380ms forwards; }
-  .js .hero .actions { animation-delay: 460ms; }
-  .js .plate img { clip-path: inset(0 0 100% 0); animation: wipe 1100ms var(--ease-in-out) 200ms forwards; }
-  .js .tributes .w { opacity: 0.18; }
-  .js .tributes .w.on { opacity: 1; }
-  .js .contents li { opacity: 0; transform: translateY(14px); transition: opacity 600ms var(--ease-out), transform 600ms var(--ease-out); transition-delay: calc(var(--i, 0) * 50ms); }
-  .js .contents.in li { opacity: 1; transform: none; }
-  .js .figure { clip-path: inset(0 100% 0 0); transition: clip-path 900ms var(--ease-in-out); }
-  .js .figure:nth-child(2) { transition-delay: 120ms; }
-  .js .band.in .figure { clip-path: inset(0 0 0 0); }
+  .js:not(.m-off) .tributes .w { opacity: 0.16; }
+  .js:not(.m-off) .tributes .w.on { opacity: 1; }
 }
-@keyframes rise { to { transform: translateY(0); } }
-@keyframes up { to { opacity: 1; transform: none; } }
-@keyframes wipe { to { clip-path: inset(0 0 0 0); } }
+/* intro, marquee, hover rows, giant colophon mark */
+[data-intro] { --intro-bg: var(--color-ink); --intro-ink: var(--color-paper); }
+.intro-word { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: clamp(3rem, 10vw, 9rem); letter-spacing: var(--tracking-display); line-height: 1; }
+.ticker { border-block: var(--rule-hair) solid var(--color-ink); padding-block: var(--space-lg); }
+.ticker ul { list-style: none; margin: 0; padding: 0; gap: var(--space-2xl); padding-right: var(--space-2xl); }
+.ticker li { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: clamp(2.5rem, 6vw, 5.5rem); line-height: 1; color: var(--color-ink); white-space: nowrap; letter-spacing: var(--tracking-display); }
+.ticker li:nth-child(even) { color: transparent; -webkit-text-stroke: 1.5px var(--color-ink); }
+.contents li[data-hover-img] { cursor: default; transition: padding-left var(--dur-short) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .contents li[data-hover-img]:hover h3 { color: var(--color-accent); } }
+.grow-wrap { margin-top: var(--space-2xl); overflow: clip; }
+.grow-wrap img { width: 100%; height: min(78svh, 760px); object-fit: cover; }
+.bigmark { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 96; font-size: clamp(3.5rem, 12.5vw, 15rem); line-height: 0.82; letter-spacing: -0.03em; color: var(--color-ink); margin-top: var(--space-2xl); overflow-wrap: normal; white-space: nowrap; }
+body { --cursor: var(--color-paper); }
 
 @media (max-width: 960px) {
   :root { --gutter: 24px; --section-gap-s: 88px; }
   .mast nav { display: none; }
-  .hero { padding-block: var(--space-xl) var(--space-2xl); }
-  .hero .container, .spread .container, .wed .container, .spec, .sec-head, .colophon .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .cover-row { grid-template-columns: minmax(0, 1fr); }
+  .spread .container, .wed .container, .spec, .sec-head, .colophon .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
   .contents { grid-template-columns: minmax(0, 1fr); }
   .band .container { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .band blockquote { grid-column: 1 / -1; }
   .spread aside { position: static; }
   .plate img { aspect-ratio: 4 / 3; }
+  .hero h1 { font-size: clamp(2.75rem, 14vw, 6.5rem); }
 }
 @media (max-width: 480px) {
   .wordmark { font-size: var(--text-xl); }
@@ -147,7 +152,9 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 }
 </style>
 </head>
-<body>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Julie Nicholas</span></div>
 <div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Julie Nicholas Florist.</div>
 
 <header class="mast"><div class="container">
@@ -157,67 +164,73 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="container">
-  <div>
-    <h1><span class="ln"><span>Same-day</span></span><span class="ln"><span>flowers across</span></span><span class="ln"><span>Shrewsbury</span></span></h1>
-    <p class="stand">Bespoke bouquets, funeral tributes and wedding flowers, made to order.</p>
-    <div class="actions">
-      <a class="btn" href="tel:+441743624001">Call 01743 624001</a>
-      <a class="btn btn--line" href="#visit">Find the shop</a>
+<section class="hero"><div class="container" data-hero>
+  <h1 data-split="lines">Same-day flowers<br>across Shrewsbury</h1>
+  <div class="cover-row">
+    <div class="cover-text">
+      <p class="stand" data-reveal="up">Bespoke bouquets, funeral tributes and wedding flowers, made to order.</p>
+      <div class="actions" data-reveal="up" data-stagger>
+        <a class="btn" data-magnetic href="tel:+441743624001">Call 01743 624001</a>
+        <a class="btn btn--line" href="#visit">Find the shop</a>
+      </div>
     </div>
+    <figure class="plate" data-reveal="clip">
+      <div class="plate-frame"><img data-parallax="10" src="img/p5.jpg" alt="Tulips wrapped in brown paper" width="1280" height="854" fetchpriority="high"></div>
+      <figcaption>Stock photograph, not Julie Nicholas’s work.</figcaption>
+    </figure>
   </div>
-  <figure class="plate">
-    <img src="img/p5.jpg" alt="Tulips wrapped in brown paper" width="1280" height="854" fetchpriority="high">
-    <figcaption>Stock photograph, not Julie Nicholas’s work.</figcaption>
-  </figure>
 </div></section>
 
+<div class="ticker" data-marquee="34" aria-hidden="true"><ul><li>Birthdays</li><li>Anniversaries</li><li>New arrivals</li><li>Get well soon</li><li>Weddings</li><li>Funerals</li><li>Christmas</li></ul></div>
+
 <section class="sec" id="occasions"><div class="container">
-  <div class="sec-head"><h2>For every occasion</h2><p>Delivered the same day throughout Shrewsbury.</p></div>
-  <ul class="contents">
-    <li style="--i:0"><h3>Birthday</h3><span>bouquets</span></li>
-    <li style="--i:1"><h3>Anniversary</h3><span>bouquets</span></li>
-    <li style="--i:2"><h3>New arrival</h3><span>bouquets</span></li>
-    <li style="--i:3"><h3>Get well soon</h3><span>bouquets</span></li>
-    <li style="--i:4"><h3>Valentine’s</h3><span>seasonal</span></li>
-    <li style="--i:5"><h3>Mother’s Day</h3><span>seasonal</span></li>
-    <li style="--i:6"><h3>Christmas</h3><span>seasonal</span></li>
-    <li style="--i:7"><h3>Weddings</h3><span>bespoke</span></li>
-    <li style="--i:8"><h3>Funerals</h3><span>bespoke</span></li>
+  <div class="sec-head"><h2 data-split="lines">For every occasion</h2><p>Delivered the same day throughout Shrewsbury.</p></div>
+  <ul class="contents" data-reveal="up" data-stagger>
+    <li data-hover-img="img/p5.jpg"><h3>Birthday</h3><span>bouquets</span></li>
+    <li data-hover-img="img/p2.jpg"><h3>Anniversary</h3><span>bouquets</span></li>
+    <li data-hover-img="img/p6.jpg"><h3>New arrival</h3><span>bouquets</span></li>
+    <li data-hover-img="img/p5.jpg"><h3>Get well soon</h3><span>bouquets</span></li>
+    <li data-hover-img="img/p2.jpg"><h3>Valentine’s</h3><span>seasonal</span></li>
+    <li data-hover-img="img/p6.jpg"><h3>Mother’s Day</h3><span>seasonal</span></li>
+    <li data-hover-img="img/p5.jpg"><h3>Christmas</h3><span>seasonal</span></li>
+    <li data-hover-img="img/p2.jpg"><h3>Weddings</h3><span>bespoke</span></li>
+    <li data-hover-img="img/p6.jpg"><h3>Funerals</h3><span>bespoke</span></li>
   </ul>
 </div></section>
 
 <section class="sec spread" id="tributes"><div class="container">
   <div>
-    <div class="sec-head" style="grid-template-columns:minmax(0,1fr)"><h2>Funeral tributes</h2></div>
+    <div class="sec-head" style="grid-template-columns:minmax(0,1fr)"><h2 data-split="lines">Funeral tributes</h2></div>
     <p class="tributes" data-ink>Sprays, 3D letters, hearts, posies, baskets, wreaths, crosses, cushions, pillows and bespoke tributes.</p>
   </div>
   <aside>
-    <img src="img/p6.jpg" alt="Funeral flowers beside a grieving woman" width="1280" height="827" loading="lazy">
+    <div style="overflow:clip"><img data-parallax="10" src="img/p6.jpg" alt="Funeral flowers beside a grieving woman" width="1280" height="827" loading="lazy"></div>
     <p class="cap">Stock photograph, not Julie Nicholas’s work.</p>
     <p>Each tribute is made by hand for the person it remembers. Call the shop to talk it through.</p>
   </aside>
 </div></section>
 
 <section class="band"><div class="container">
-  <div class="figure"><b>2010</b><span>Trading in Shrewsbury since</span></div>
-  <div class="figure"><b>20+</b><span>Years of experience</span></div>
-  <blockquote>A bespoke florist, not set items.</blockquote>
+  <div class="figure" data-reveal="clip-left"><b data-split="chars">2010</b><span>Trading in Shrewsbury since</span></div>
+  <div class="figure" data-reveal="clip-left"><b data-split="chars">20+</b><span>Years of experience</span></div>
+  <blockquote data-split="lines">A bespoke florist, not set items.</blockquote>
 </div></section>
 
 <section class="sec wed" id="weddings"><div class="container">
   <div>
-    <img src="img/p2.jpg" alt="A white lily in bloom" width="1280" height="853" loading="lazy">
-    <p class="cap">Stock photograph, not Julie Nicholas’s work.</p>
+    <h2 data-split="lines">Wedding flowers, designed with you</h2>
   </div>
   <div>
-    <h2>Wedding flowers, designed with you</h2>
-    <p>From the bouquet to the tables, every piece is planned around your day.</p>
+    <p data-reveal="up">From the bouquet to the tables, every piece is planned around your day.</p>
+  </div>
+  <div class="grow-wrap" style="grid-column:1/-1">
+    <img data-grow src="img/p2.jpg" alt="A white lily in bloom" width="1280" height="853" loading="lazy">
+    <p class="cap">Stock photograph, not Julie Nicholas’s work.</p>
   </div>
 </div></section>
 
 <section class="sec" id="visit"><div class="container spec">
-  <div class="sec-head" style="grid-template-columns:minmax(0,1fr);margin:0"><h2>Visit the shop</h2></div>
+  <div class="sec-head" style="grid-template-columns:minmax(0,1fr);margin:0"><h2 data-split="lines">Visit the shop</h2></div>
   <div>
     <dl>
       <dt>Shop</dt><dd>The Market Place, Battlefield Road, Shrewsbury SY1 4AN</dd>
@@ -227,7 +240,7 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
       <dt>Delivery</dt><dd>Same day, throughout Shrewsbury</dd>
     </dl>
     <div class="actions">
-      <a class="btn" href="tel:+441743624001">Call 01743 624001</a>
+      <a class="btn" data-magnetic href="tel:+441743624001">Call 01743 624001</a>
       <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=The+Market+Place+Battlefield+Road+Shrewsbury+SY1+4AN">Get directions</a>
     </div>
   </div>
@@ -235,6 +248,7 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 </main>
 
 <footer class="colophon"><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true" style="grid-column:1/-1">Julie Nicholas</p>
   <div><span class="wordmark">Julie Nicholas</span><p>Florist, Shrewsbury.</p></div>
   <div>
     <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Julie Nicholas Florist; details are taken from the shop’s own site.</p>
@@ -247,6 +261,7 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // split tributes into words; the bespoke line takes the green
   const p = document.querySelector('[data-ink]');
+  if (document.documentElement.classList.contains('m-off')) return;
   const words = p.textContent.split(' ');
   p.innerHTML = words.map((w, i) => `<span class="w${i >= words.length - 2 ? ' g' : ''}">${w}</span>`).join(' ');
   const ws = [...p.querySelectorAll('.w')];

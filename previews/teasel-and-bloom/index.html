@@ -9,7 +9,13 @@
 <meta name="theme-color" content="#e6dfcc">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Bevan&family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
 <style>
 /* Hallmark · shape: Marquee Hero bill · genre: editorial · theme: Broadside (deal 3/3, seed teasel-bloom-shropshire-wedding-5833·d6575dd7·2026-12-03·r0) · job: book · draw: manual
  * hero: Settled · nav: slab · footer: colophon block · imagery: photographs (Pixabay stand-ins, printed in the ink) · signature: the florist's own tagline set as a hand-fitted wood-type bill that prints line by line · broadside: bill
@@ -123,15 +129,25 @@ a, button { touch-action: manipulation; }
 
 /* Motion: the bill prints line by line; rules draw once */
 @media (prefers-reduced-motion: no-preference) {
-  .js .hero .fit { animation: print 760ms var(--ease-out) both; animation-delay: calc(120ms + var(--i, 0) * 90ms); }
-  .js .hero .bill-small, .js .hero .frame { animation: lift 700ms var(--ease-out) both; animation-delay: 520ms; }
-  .js [data-reveal] .rule-bar, .js [data-reveal].cols { transform: scaleX(0); transition: transform 900ms var(--ease-out); }
-  .js [data-reveal].cols { transform: none; clip-path: inset(0 100% 0 0); transition: clip-path 1100ms var(--ease-out); }
-  .js [data-reveal].in .rule-bar { transform: scaleX(1); }
-  .js [data-reveal].in.cols { clip-path: inset(0 0 0 0); }
+  .m-hero .hero .fit { animation: print 760ms var(--ease-out) both; animation-delay: calc(120ms + var(--i, 0) * 90ms); }
+  .m-hero .hero .bill-small, .m-hero .hero .frame { animation: lift 700ms var(--ease-out) both; animation-delay: 520ms; }
+  .js [data-ink] .rule-bar, .js [data-ink].cols { transform: scaleX(0); transition: transform 900ms var(--ease-out); }
+  .js [data-ink].cols { transform: none; clip-path: inset(0 100% 0 0); transition: clip-path 1100ms var(--ease-out); }
+  .js [data-ink].in .rule-bar { transform: scaleX(1); }
+  .js [data-ink].in.cols { clip-path: inset(0 0 0 0); }
 }
 @keyframes print { from { transform: translateY(105%); } to { transform: none; } }
 @keyframes lift { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+[data-intro] { --intro-bg: var(--color-accent); --intro-ink: var(--color-accent-ink); }
+.intro-word { font-family: var(--font-display); text-transform: uppercase; font-size: clamp(5rem, 22vw, 20rem); line-height: 0.9; letter-spacing: var(--tracking-display); }
+.ticker { background: var(--color-ink); padding-block: var(--space-md); }
+.ticker p { margin: 0; }
+.ticker span { font-family: var(--font-display); text-transform: uppercase; font-size: clamp(3.5rem, 8vw, 7.5rem); line-height: 1; color: var(--color-paper); white-space: nowrap; padding-right: var(--space-2xl); letter-spacing: var(--tracking-display); }
+.ticker span:nth-child(even) { color: var(--color-accent); }
+.frame .pz { overflow: clip; }
+.colophon .bigmark { font-family: var(--font-display); text-transform: uppercase; font-size: clamp(5rem, 22vw, 21rem); line-height: 0.82; letter-spacing: var(--tracking-display); color: var(--color-accent); white-space: nowrap; margin-bottom: var(--space-xl); max-width: none; }
+body { --cursor: var(--color-paper); --progress: var(--color-accent); }
 
 @media (max-width: 60rem) {
   .hero .container, .particulars .container, .workshops-head, .lucy .container, .contact .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
@@ -151,7 +167,9 @@ a, button { touch-action: manipulation; }
 @media (max-width: 360px) { .slab .wordmark { font-size: var(--text-md); } .slab .container { gap: var(--space-xs); } .slab .btn { padding: 0 var(--space-sm); } }
 </style>
 </head>
-<body>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Teasel &amp; Bloom</span></div>
 <div class="banner">Concept preview made by <a href="https://lolcorp.co.uk/">LOLCorp PVT LTD</a>. Not the official website of Teasel &amp; Bloom.</div>
 
 <header class="slab grained"><div class="container">
@@ -171,38 +189,40 @@ a, button { touch-action: manipulation; }
         <div class="bill-small">
           <p>Wedding flowers, farewell flowers and workshops from a Shropshire florist.</p>
           <div class="actions">
-            <a class="btn" href="#contact">Start your wedding florals</a>
+            <a class="btn" data-magnetic href="#contact">Start your wedding florals</a>
             <a class="btn btn--frame" href="tel:07479607203">Call 07479 607203</a>
           </div>
         </div>
       </div>
-      <figure class="frame"><img src="img/p2.jpg" alt="A bride holding a bouquet of pale roses" fetchpriority="high"><figcaption>Stock photograph, not Teasel &amp; Bloom’s work</figcaption></figure>
+      <figure class="frame"><div class="pz"><img data-parallax="7" src="img/p2.jpg" alt="A bride holding a bouquet of pale roses" fetchpriority="high"></div><figcaption>Stock photograph, not Teasel &amp; Bloom’s work</figcaption></figure>
     </div>
   </section>
 
   <section class="particulars" id="flowers" aria-labelledby="flowers-title">
     <div class="container">
-      <h2 id="flowers-title">What Teasel &amp; Bloom makes</h2>
-      <div data-reveal>
+      <h2 id="flowers-title" data-split="lines">What Teasel &amp; Bloom makes</h2>
+      <div data-ink>
         <span class="rule-bar" aria-hidden="true"></span>
-        <ul class="rows">
-          <li><h3>Weddings</h3><p>Bouquets to buttonholes, deconstructed arches, table centres, staircases and suspended arrangements.</p></li>
-          <li><h3>Style</h3><p>Modern, classic, country and everything in between.</p></li>
-          <li><h3>Farewell flowers</h3><p class="unknown">Ask Lucy for details</p></li>
-          <li><h3>Wreaths</h3><p class="unknown">Ask Lucy for details</p></li>
-          <li><h3>Hydrangea hairpieces</h3><p class="unknown">Ask Lucy for details</p></li>
+        <ul class="rows" data-reveal="up" data-stagger>
+          <li data-hover-img="img/p2.jpg"><h3>Weddings</h3><p>Bouquets to buttonholes, deconstructed arches, table centres, staircases and suspended arrangements.</p></li>
+          <li data-hover-img="img/p1.jpg"><h3>Style</h3><p>Modern, classic, country and everything in between.</p></li>
+          <li data-hover-img="img/p3.jpg"><h3>Farewell flowers</h3><p class="unknown">Ask Lucy for details</p></li>
+          <li data-hover-img="img/p3.jpg"><h3>Wreaths</h3><p class="unknown">Ask Lucy for details</p></li>
+          <li data-hover-img="img/p1.jpg"><h3>Hydrangea hairpieces</h3><p class="unknown">Ask Lucy for details</p></li>
         </ul>
       </div>
     </div>
   </section>
 
+  <div class="ticker" data-marquee="30" aria-hidden="true"><p><span>Bouquets</span><span>Buttonholes</span><span>Arches</span><span>Table centres</span><span>Wreaths</span><span>Hairpieces</span></p></div>
+
   <section class="workshops grained" id="workshops" aria-labelledby="workshops-title">
     <div class="container">
       <div class="workshops-head">
-        <h2 id="workshops-title">Flower parties and workshops</h2>
+        <h2 id="workshops-title" data-split="lines">Flower parties and workshops</h2>
         <div class="figure-bill"><span class="fit">Up to 30</span><p>Guests at a festive wreath workshop, from a couple of friends upward.</p></div>
       </div>
-      <div class="cols" data-reveal>
+      <div class="cols" data-ink>
         <div class="col">
           <h3>Festive wreath workshop</h3>
           <p>At your home, with fresh foliage, cinnamon and homemade dried oranges. Everything is provided.</p>
@@ -212,16 +232,16 @@ a, button { touch-action: manipulation; }
           <h3>Dried flower bouquet workshop</h3>
           <p>Pick your own dried blooms, learn a hand-tied bouquet and take it home.</p>
         </div>
-        <figure class="frame"><img src="img/p3.jpg" alt="A Christmas wreath of fresh foliage" loading="lazy"><figcaption>Stock photograph</figcaption></figure>
+        <figure class="frame"><div class="pz"><img data-parallax="8" src="img/p3.jpg" alt="A Christmas wreath of fresh foliage" loading="lazy"></div><figcaption>Stock photograph</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="lucy" id="lucy" aria-labelledby="lucy-title">
     <div class="container">
-      <figure class="frame"><img src="img/p1.jpg" alt="A wedding bouquet resting on stone steps" loading="lazy"><figcaption>Stock photograph, not Lucy’s work</figcaption></figure>
+      <figure class="frame"><div class="pz"><img data-parallax="8" src="img/p1.jpg" alt="A wedding bouquet resting on stone steps" loading="lazy"></div><figcaption>Stock photograph, not Lucy’s work</figcaption></figure>
       <div class="lucy-copy">
-        <h2 id="lucy-title">The face behind it all</h2>
+        <h2 id="lucy-title" data-split="lines">The face behind it all</h2>
         <p>Lucy is the owner, floral designer and stylist. She grew up on a dairy farm in Shropshire, mad for the outdoors, and found floristry through a love of creativity and art.</p>
         <blockquote>“Nothing quite matches the feeling of a bride’s face on the morning of a wedding.”</blockquote>
       </div>
@@ -238,7 +258,7 @@ a, button { touch-action: manipulation; }
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="container">
       <div>
-        <h2 id="contact-title">Start your wedding florals</h2>
+        <h2 id="contact-title" data-split="lines">Start your wedding florals</h2>
         <p>Bring a Pinterest board, or not know a dahlia from a dandelion. Either way, Lucy will guide you to the big day.</p>
       </div>
       <div>
@@ -257,6 +277,7 @@ a, button { touch-action: manipulation; }
 </main>
 
 <footer class="colophon"><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Teasel &amp; Bloom</p>
   <p>Teasel &amp; Bloom, Shrewsbury. Concept preview only, with every detail taken from teaselandbloom.com. Photographs are royalty-free stock from Pixabay, printed in one ink, and don’t show Teasel &amp; Bloom’s work: <a href="https://pixabay.com/users/congerdesign/">congerdesign</a>, <a href="https://pixabay.com/users/mysticsartdesign/">Mysticsartdesign</a>, <a href="https://pixabay.com/users/olessya/">Olessya</a>.</p>
 </div></footer>
 
@@ -272,7 +293,7 @@ a, button { touch-action: manipulation; }
   let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(fitAll, 120); }, { passive: true });
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
-  document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+  document.querySelectorAll('[data-ink]').forEach((el) => io.observe(el));
 })();
 </script>
 </body>

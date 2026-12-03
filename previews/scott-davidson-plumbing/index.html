@@ -1,102 +1,267 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Scott Davidson Plumbing and Heating | Concept preview</title>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Scott Davidson Plumbing and Heating, Kendal and Ulverston | Concept preview</title>
+<meta name="description" content="A concept preview for Scott Davidson Plumbing and Heating, covering Kendal, Ulverston and the South Lakes.">
+<meta name="theme-color" content="#0d1a2a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,700;112..125,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
 <style>
-@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
-:root{--a:#0b5c7a;--b:#d97a1e;--ink:#0d1117;--paper:#f7f6f2;--muted:#5b6470;--line:rgba(13,17,23,.08);--ease:cubic-bezier(.22,1,.36,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
-h1,h2,h3,.brand{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em}
-.banner{position:relative;z-index:20;background:#000;color:#ddd;font-size:12.5px;text-align:center;padding:7px 16px}.banner a{color:#fff}
-header{position:sticky;top:0;z-index:15;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(10,12,16,.6);border-bottom:1px solid rgba(255,255,255,.08)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
-.brand{color:#fff;font-weight:700;font-size:19px;line-height:1.1}.brand small{display:block;font:500 12px Inter,sans-serif;opacity:.7;letter-spacing:.04em;text-transform:uppercase}
-.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;text-align:center;transition:transform .3s var(--ease)}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
-.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.6s var(--ease) infinite}
-@keyframes shine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
-.btn-a{background:var(--a);color:#fff;box-shadow:0 10px 30px -10px var(--a)}.btn-b{background:var(--b);color:#fff;box-shadow:0 10px 30px -10px var(--b)}.btn-g{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
-header .btn{min-height:40px;padding:0 16px;font-size:14px}
-.hero{position:relative;isolation:isolate;overflow:hidden;background:#0a0c10;color:#fff;min-height:calc(100svh - 100px);display:flex;align-items:center;padding:72px 0 96px}
-.hero-img{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;opacity:.38;transform:scale(1.15);animation:kb 24s ease-out forwards}
-@keyframes kb{to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(10,12,16,.35),rgba(10,12,16,.9))}
-.blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform;pointer-events:none}
-.b1{width:520px;height:520px;background:var(--a);top:-180px;left:-160px;animation:drift1 16s ease-in-out infinite alternate}
-.b2{width:440px;height:440px;background:var(--b);bottom:-200px;right:-160px;animation:drift2 19s ease-in-out infinite alternate}
-@keyframes drift1{to{transform:translate(120px,90px) scale(1.15)}}@keyframes drift2{to{transform:translate(-140px,-60px) scale(1.2)}}
-.lines{position:absolute;inset:0;z-index:-1;width:100%;height:100%;opacity:.55}
-.lines path{fill:none;stroke:url(#lg);stroke-width:1.4;stroke-dasharray:6 14;animation:flow 6s linear infinite}
-.lines path:nth-child(3){animation-duration:9s;opacity:.6}.lines path:nth-child(4){animation-duration:12s;opacity:.4}
-@keyframes flow{to{stroke-dashoffset:-400}}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.8);padding:6px 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px;margin-bottom:22px;opacity:0;animation:up .8s var(--ease) .1s forwards;background:rgba(0,0,0,.25)}
-.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;animation:ping 2s infinite}
-@keyframes ping{0%{box-shadow:0 0 0 0 rgba(61,220,132,.7)}70%,100%{box-shadow:0 0 0 10px rgba(61,220,132,0)}}
-.hero h1{font-size:clamp(36px,8vw,76px);line-height:1.02;margin:0 0 22px;max-width:15ch}
-.w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);filter:blur(8px);animation:wordin .9s var(--ease) forwards;animation-delay:calc(.25s + var(--i)*.07s)}
-@keyframes wordin{to{opacity:1;transform:none;filter:none}}
-.lede{font-size:clamp(17px,2.4vw,20px);color:rgba(255,255,255,.82);max-width:56ch;margin:0 0 32px;opacity:0;animation:up .9s var(--ease) .8s forwards}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;opacity:0;animation:up .9s var(--ease) 1s forwards}
-@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.scroll{position:absolute;left:50%;bottom:22px;width:24px;height:38px;border:2px solid rgba(255,255,255,.4);border-radius:14px;transform:translateX(-50%)}
-.scroll::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.8s var(--ease) infinite}
-@keyframes wheel{to{transform:translateY(12px);opacity:0}}
-.marquee{background:var(--a);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font:600 18px "Space Grotesk",sans-serif}
-.track{display:inline-flex;gap:28px;animation:marq 40s linear infinite}.track i{font-style:normal;opacity:.6}
-@keyframes marq{to{transform:translateX(-50%)}}
-section{padding:88px 0}
-.kicker{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--a);font-weight:600;margin:0 0 10px}
-h2{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0 0 36px;max-width:18ch}
-.split{display:grid;gap:22px;align-items:stretch}
-@media(min-width:860px){.split:has(.media){grid-template-columns:1fr 1.15fr}.split.flip .media{order:2}}
-.media{position:relative;margin:0;border-radius:24px;overflow:hidden;min-height:260px;clip-path:inset(0 0 100% 0 round 24px);transition:clip-path 1.2s var(--ease)}
-.in .media{clip-path:inset(0 0 0 0 round 24px)}
-.media img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 1.8s var(--ease)}.in .media img{transform:scale(1)}
-.media figcaption{position:absolute;right:10px;bottom:10px;font-size:11px;color:#fff;background:rgba(0,0,0,.5);padding:3px 8px;border-radius:6px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-content:start}
-.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease),box-shadow .5s var(--ease)}
-.in .card{opacity:1;transform:none}.in .card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(13,17,23,.35)}
-.card::before{content:"";position:absolute;inset:0 0 auto;height:4px;border-radius:22px 22px 0 0;background:linear-gradient(90deg,var(--a),var(--b));transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease) .4s}
-.in .card::before{transform:scaleX(1)}
-.card h3{margin:0 0 14px;font-size:21px}.card p{margin:0;color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.tags li{background:color-mix(in srgb,var(--a) 9%,#fff);color:color-mix(in srgb,var(--a) 80%,#000);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:500;opacity:0;transform:scale(.8);transition:opacity .5s var(--ease),transform .5s var(--ease)}
-.in .tags li{opacity:1;transform:none}
-.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}.reveal.in{opacity:1;transform:none}
-.dark{background:#0a0c10;color:#fff;position:relative;overflow:hidden;isolation:isolate}.dark .kicker{color:var(--b)}
-.areas{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0}
-.areas li{padding:12px 20px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);font:600 17px "Space Grotesk",sans-serif;opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.in .areas li{opacity:1;transform:none}
-.contact-card{border-radius:26px;padding:3px;background:conic-gradient(from var(--ang),var(--a),var(--b),#6d5efc,var(--a));animation:spin 6s linear infinite}
-@keyframes spin{to{--ang:360deg}}
-.contact-inner{background:#fff;border-radius:23px;padding:30px}
-dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 22px}dt{color:var(--muted)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}dd a{color:var(--a);text-decoration:none;border-bottom:2px solid color-mix(in srgb,var(--a) 30%,transparent)}
-footer{padding:30px 0 110px;color:var(--muted);font-size:13px}footer a{color:inherit}
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:10px;padding:8px;border-radius:999px;background:rgba(10,12,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(150%);transition:transform .6s var(--ease)}
-.sticky.show{transform:none}.sticky .btn{flex:1;min-height:46px}
-@media(min-width:760px){.sticky{display:none}footer{padding-bottom:40px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.w,.lede,.ctas,.eyebrow,.reveal,.card,.tags li,.areas li{opacity:1!important;transform:none!important;filter:none!important}.media{clip-path:none!important}.media img,.hero-img{transform:none!important}}
-</style></head><body>
-<div class="banner">Concept preview made by <a href="https://lolcorp.co.uk/">LOLCorp PVT LTD</a>. Not the official website of Scott Davidson Plumbing and Heating.</div>
-<header><div class="wrap"><div class="brand">Scott Davidson<small>Plumbing &amp; Heating</small></div><a class="btn btn-a" href="tel:01539241685">Call now</a></div></header>
-<main>
-<div class="hero"><img class="hero-img" src="img/0.jpg" alt=""><div class="blob b1"></div><div class="blob b2"></div>
-<svg class="lines" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#0b5c7a"/><stop offset="1" stop-color="#d97a1e"/></linearGradient></defs>
-<path d="M-20 520 C 250 420, 420 640, 700 500 S 1100 380, 1240 460"/><path d="M-20 600 C 300 520, 520 700, 820 580 S 1100 520, 1240 600"/><path d="M-20 200 C 260 120, 500 300, 760 180 S 1080 90, 1240 160"/></svg>
-<div class="wrap"><div class="eyebrow"><span class="dot"></span>Kendal, Ulverston, Barrow</div><h1><span class="w" style="--i:0">Plumbing</span> <span class="w" style="--i:1">and</span> <span class="w" style="--i:2">heating</span> <span class="w" style="--i:3">across</span> <span class="w" style="--i:4">Kendal,</span> <span class="w" style="--i:5">Ulverston</span> <span class="w" style="--i:6">and</span> <span class="w" style="--i:7">the</span> <span class="w" style="--i:8">South</span> <span class="w" style="--i:9">Lakes</span> </h1><p class="lede">Repairs, installations, emergency call-outs and free quotations, with bases in both Kendal and Ulverston.</p><div class="ctas"><a class="btn btn-a" href="tel:01539241685">Call Kendal office · 01539 241685</a><a class="btn btn-b" href="tel:07949170843">Emergency call-out · 07949 170843</a><a class="btn btn-g" href="#contact">Contact details</a></div></div>
-<div class="scroll" aria-hidden="true"></div></div>
-<div class="marquee" aria-hidden="true"><div class="track"><span>Bursts</span><i>✦</i><span>Leaks</span><i>✦</i><span>Blockages</span><i>✦</i><span>Drips</span><i>✦</i><span>Refits</span><i>✦</i><span>Energy efficiency advice</span><i>✦</i><span>Bathrooms</span><i>✦</i><span>Kitchens</span><i>✦</i><span>Washing machines</span><i>✦</i><span>Taps</span><i>✦</i><span>Toilets</span><i>✦</i><span>Baths</span><i>✦</i><span>Basins</span><i>✦</i><span>Pipes</span><i>✦</i><span>Emergency call-outs</span><i>✦</i><span>Free quotations</span><i>✦</i><span>Kitchens</span><i>✦</i><span>Bathrooms</span><i>✦</i><span>Underfloor heating</span><i>✦</i><span>Radiators</span><i>✦</i><span>Valves</span><i>✦</i><span>Cylinders</span><i>✦</i><span>Water tanks</span><i>✦</i><span>Pumps</span><i>✦</i><span>Showers</span><i>✦</i><span>City &amp; Guilds</span><i>✦</i><span>BPEC</span><i>✦</i><span>Water Regulations Advisory Scheme</span><i>✦</i><span>Logic certification</span><i>✦</i><span>Bursts</span><i>✦</i><span>Leaks</span><i>✦</i><span>Blockages</span><i>✦</i><span>Drips</span><i>✦</i><span>Refits</span><i>✦</i><span>Energy efficiency advice</span><i>✦</i><span>Bathrooms</span><i>✦</i><span>Kitchens</span><i>✦</i><span>Washing machines</span><i>✦</i><span>Taps</span><i>✦</i><span>Toilets</span><i>✦</i><span>Baths</span><i>✦</i><span>Basins</span><i>✦</i><span>Pipes</span><i>✦</i><span>Emergency call-outs</span><i>✦</i><span>Free quotations</span><i>✦</i><span>Kitchens</span><i>✦</i><span>Bathrooms</span><i>✦</i><span>Underfloor heating</span><i>✦</i><span>Radiators</span><i>✦</i><span>Valves</span><i>✦</i><span>Cylinders</span><i>✦</i><span>Water tanks</span><i>✦</i><span>Pumps</span><i>✦</i><span>Showers</span><i>✦</i><span>City &amp; Guilds</span><i>✦</i><span>BPEC</span><i>✦</i><span>Water Regulations Advisory Scheme</span><i>✦</i><span>Logic certification</span><i>✦</i></div></div>
-<section><div class="wrap reveal"><p class="kicker">Scott Davidson</p><h2>What we do</h2><div class="split"><figure class="media"><img src="img/1.jpg" alt="" loading="lazy"><figcaption>Stock photo</figcaption></figure><div class="grid"><div class="card"><h3>Services</h3><ul class="tags"><li>Bursts</li><li>Leaks</li><li>Blockages</li><li>Drips</li><li>Refits</li><li>Energy efficiency advice</li><li>Bathrooms</li><li>Kitchens</li><li>Washing machines</li><li>Taps</li><li>Toilets</li><li>Baths</li><li>Basins</li><li>Pipes</li><li>Emergency call-outs</li><li>Free quotations</li></ul></div><div class="card"><h3>Installations</h3><ul class="tags"><li>Kitchens</li><li>Bathrooms</li><li>Underfloor heating</li><li>Radiators</li><li>Valves</li><li>Cylinders</li><li>Water tanks</li><li>Pumps</li><li>Showers</li></ul></div></div></div></div></section><section><div class="wrap reveal"><p class="kicker">Scott Davidson</p><h2>About</h2><div class="split flip"><figure class="media"><img src="img/2.jpg" alt="" loading="lazy"><figcaption>Stock photo</figcaption></figure><div class="grid"><div class="card"><p>A professional plumbing company focused on customer service and quality of work: a smart, efficient service, keeping you up to date with everything being done on the job.</p></div><div class="card"><h3>Qualifications &amp; schemes</h3><ul class="tags"><li>City &amp; Guilds</li><li>BPEC</li><li>Water Regulations Advisory Scheme</li><li>Logic certification</li></ul></div></div></div></div></section>
-<section class="dark"><div class="blob b1"></div><div class="blob b2"></div><div class="wrap reveal"><p class="kicker">Where</p><h2>Areas covered</h2><ul class="areas"><li>Kendal</li><li>Ulverston</li><li>Barrow</li><li>Dalton</li><li>Grange-over-Sands</li><li>Ambleside</li><li>Windermere</li><li>Wider South Lakes &amp; Lake District</li></ul></div></section>
-<section id="contact"><div class="wrap reveal"><p class="kicker">Get in touch</p><h2>Talk to Scott Davidson</h2><div class="contact-card"><div class="contact-inner"><dl><dt>Office (Kendal)</dt><dd><a href="tel:01539241685">01539 241685</a></dd><dt>Mobile / emergency</dt><dd><a href="tel:07949170843">07949 170843</a></dd><dt>Email</dt><dd><a href="mailto:sdavidsonplumbing@gmail.com">sdavidsonplumbing@gmail.com</a></dd><dt>Post</dt><dd>137 Lingmoor Rise, Kendal, LA9 7PL</dd></dl></div></div></div></section>
+/* Hallmark · shape: Coverage Map · genre: modern-minimal · theme: custom (lake navy, mist, buoy orange) · job: call the office or the emergency line · draw: manual
+ * hero: full-bleed Windermere at dusk, wide grotesk head · nav: transparent bar · footer: navy mark · imagery: photographs (Pixabay stand-ins) · signature: the towns covered set as a tall list that lights each name as it crosses the middle of the screen
+ * axes: dark-light/wide-grotesk/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · weakest: E, twenty-five services; set as tags in two columns, not paragraphs */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-navy: #0d1a2a; --color-navy-2: #16283d; --color-navy-ink: #e8eef1;
+  --color-paper: #eef2f3; --color-paper-2: #dde5e8; --color-ink: #0d1a2a; --color-ink-2: #34465a; --color-muted: #5f6f7e; --color-rule: #c4d0d6;
+  --color-accent: #ff6a2b; --color-accent-ink: #0d1a2a; --color-focus: #ff6a2b;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif; --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --container: 1380px; --gutter: clamp(18px, 4vw, 64px);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3, .wide-type { font-family: var(--font-display); font-weight: 800; font-stretch: 125%; font-variation-settings: "wdth" 125; color: var(--color-ink); line-height: 0.92; letter-spacing: -0.035em; overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.banner { background: var(--color-accent); color: var(--color-accent-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 54px; padding: 0 var(--space-lg); background: var(--color-navy-ink); color: var(--color-navy); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; user-select: none; -webkit-user-select: none; transition: transform 140ms var(--ease-out), background-color 220ms var(--ease-out), color 220ms var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn--hot { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--line { background: transparent; color: currentColor; box-shadow: inset 0 0 0 1.5px currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--color-accent); color: var(--color-accent-ink); }
+  .btn--hot:hover { background: var(--color-navy-ink); color: var(--color-navy); }
+  .btn--line:hover { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+  a:not(.btn):hover { color: var(--color-accent); }
+}
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+
+/* hero */
+.hero { position: relative; min-height: 100svh; background: var(--color-navy); color: var(--color-navy-ink); display: flex; flex-direction: column; overflow: clip; isolation: isolate; }
+.hero-img { position: absolute; inset: 0; z-index: -2; overflow: clip; }
+.hero-img img { width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, color-mix(in srgb, var(--color-navy) 70%, transparent), color-mix(in srgb, var(--color-navy) 20%, transparent) 40%, color-mix(in srgb, var(--color-navy) 92%, transparent) 88%); }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 84px; }
+.logo { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 125; font-size: 1.125rem; letter-spacing: -0.02em; text-decoration: none; white-space: nowrap; color: var(--color-navy-ink); }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.hero-body { margin-top: auto; padding-bottom: var(--space-2xl); }
+.hero h1 { color: var(--color-navy-ink); font-size: clamp(2.75rem, 8.2vw, 9rem); max-width: 12ch; }
+.hero-row { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-xl); margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid color-mix(in srgb, var(--color-navy-ink) 30%, transparent); }
+.hero-row p { font-size: 1.1875rem; max-width: 36ch; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.cap { font-size: 0.75rem; color: var(--color-muted); }
+.hero .cap { position: absolute; right: var(--gutter); top: 96px; color: color-mix(in srgb, var(--color-navy-ink) 70%, transparent); }
+
+/* two bases */
+.bases { padding-block: var(--space-4xl) var(--space-3xl); }
+.bases .container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+.base { background: var(--color-navy); color: var(--color-navy-ink); padding: var(--space-xl); min-height: 360px; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-xl); }
+.base:nth-child(2) { background: var(--color-paper-2); color: var(--color-ink); }
+.base h2 { color: inherit; font-size: clamp(2.5rem, 5.6vw, 6rem); overflow-wrap: normal; }
+.base p { max-width: 32ch; }
+
+/* towns */
+.towns { padding-block: var(--space-3xl); }
+.towns .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xl); }
+.towns .side { position: sticky; top: 30svh; align-self: start; }
+.towns .side h2 { font-size: clamp(2rem, 3.2vw, 3rem); }
+.towns .side p { margin-top: var(--space-md); max-width: 28ch; }
+.townlist { list-style: none; padding: 0; }
+.townlist li { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 125; font-size: clamp(2.25rem, 6.4vw, 6.5rem); letter-spacing: -0.04em; line-height: 1.02; color: var(--color-rule); padding-block: var(--space-xs); transition: color 400ms var(--ease-out), transform 600ms var(--ease-out); transform-origin: left center; }
+.townlist li.on { color: var(--color-ink); transform: translateX(12px); }
+.townlist li.on:nth-child(odd) { color: var(--color-accent); }
+.m-off .townlist li, html:not(.js) .townlist li { color: var(--color-ink); }
+
+/* services */
+.svc { background: var(--color-navy); color: var(--color-navy-ink); padding-block: var(--space-4xl) var(--space-3xl); }
+.svc h2 { color: var(--color-navy-ink); font-size: clamp(2.5rem, 5.6vw, 5.75rem); max-width: 14ch; margin-bottom: var(--space-2xl); }
+.svc .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); }
+.svc h3 { color: var(--color-accent); font-size: 1.5rem; margin-bottom: var(--space-lg); }
+.chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.chips li { padding: var(--space-sm) var(--space-md); border: 1px solid color-mix(in srgb, var(--color-navy-ink) 28%, transparent); font-size: 1rem; transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .chips li:hover { background: var(--color-navy-ink); color: var(--color-navy); } }
+
+.wide { overflow: clip; background: var(--color-navy); }
+.wide img { width: 100%; height: min(84svh, 800px); object-fit: cover; }
+.wide .cap { padding: var(--space-xs) var(--gutter); color: color-mix(in srgb, var(--color-navy-ink) 70%, transparent); }
+
+.about { padding-block: var(--space-4xl) var(--space-3xl); }
+.about p.big { font-family: var(--font-display); font-weight: 700; font-variation-settings: "wdth" 112; color: var(--color-ink); font-size: clamp(2rem, 4.2vw, 4.25rem); line-height: 1.02; letter-spacing: -0.03em; max-width: 24ch; }
+.quals { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-md); margin-top: var(--space-3xl); }
+.quals li { border-top: 3px solid var(--color-ink); padding-top: var(--space-md); font-family: var(--font-display); font-weight: 700; font-variation-settings: "wdth" 112; font-size: clamp(1.25rem, 1.8vw, 1.625rem); color: var(--color-ink); line-height: 1.1; }
+
+.sos { background: var(--color-accent); color: var(--color-accent-ink); padding-block: var(--space-3xl); }
+.sos h2 { font-size: clamp(2rem, 3.6vw, 3.25rem); }
+.sos .num { display: inline-block; margin-top: var(--space-lg); font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 125; font-size: clamp(2.5rem, 9.6vw, 10rem); letter-spacing: -0.05em; line-height: 0.9; text-decoration: none; white-space: nowrap; }
+.sos a:focus-visible { outline-color: var(--color-navy); }
+
+.contact { padding-block: var(--space-3xl); }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); border-top: 1px solid var(--color-ink); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { color: var(--color-muted); font-size: 0.9375rem; }
+.contact dd { color: var(--color-ink); overflow-wrap: anywhere; }
+.contact .actions { margin-top: var(--space-xl); }
+.contact .btn { background: var(--color-ink); color: var(--color-paper); }
+
+footer { background: var(--color-navy); color: color-mix(in srgb, var(--color-navy-ink) 72%, transparent); padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 125; color: var(--color-navy-ink); font-size: clamp(3rem, 10.4vw, 10.5rem); letter-spacing: -0.05em; line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+[data-intro] { --intro-bg: var(--color-navy); --intro-ink: var(--color-accent); }
+.intro-word { font-family: var(--font-display); font-weight: 800; font-variation-settings: "wdth" 125; font-size: clamp(2.5rem, 8vw, 7.5rem); letter-spacing: -0.04em; line-height: 1; }
+body { --cursor: var(--color-paper); --progress: var(--color-accent); }
+
+@media (max-width: 960px) {
+  .top nav { display: none; }
+  .bases .container, .towns .container, .svc .cols, .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); }
+  .towns .side { position: static; }
+  .base { min-height: 0; }
+  .quals { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--space-md); }
+  .bases, .svc, .about { padding-block: var(--space-3xl); }
+}
+@media (max-width: 520px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { padding: 0 var(--space-md); min-height: 46px; }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  .sos .num { font-size: 10.4vw; }
+  footer .bigmark { white-space: normal; font-size: 15vw; }
+  .hero h1 { font-size: clamp(2.25rem, 11vw, 3.25rem); }
+}
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Scott Davidson</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Scott Davidson Plumbing and Heating.</div>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-img"><img data-parallax="6" src="img/p0.jpg" alt="Boats on Windermere at dusk" width="1280" height="854" fetchpriority="high"></div>
+  <header class="top"><div class="container">
+    <a class="logo" href="#top">Scott Davidson</a>
+    <nav aria-label="Sections"><a href="#areas">Areas</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn--hot" href="tel:+447949170843">Emergency<span class="hide-s">&nbsp;07949 170843</span></a>
+  </div></header>
+  <div class="container hero-body" data-hero>
+    <h1 data-split="lines">Plumbing and heating across the South Lakes</h1>
+    <div class="hero-row">
+      <p data-reveal="up">Repairs, installations and emergency call-outs, from bases in Kendal and Ulverston.</p>
+      <div class="actions" data-reveal="up" data-stagger>
+        <a class="btn" data-magnetic href="tel:+441539241685">Call the Kendal office</a>
+        <a class="btn btn--line" href="#contact">Ask for a free quote</a>
+      </div>
+    </div>
+  </div>
+  <span class="cap">Stock photograph</span>
+</section>
+
+<section class="bases" aria-label="Two bases"><div class="container" data-reveal="up" data-stagger>
+  <article class="base"><h2>Kendal</h2><p>The office, on 01539 241685, for repairs, installations and free quotations.</p></article>
+  <article class="base"><h2>Ulverston</h2><p>The second base, alongside Kendal, for jobs across the South Lakes.</p></article>
+</div></section>
+
+<section class="towns" id="areas"><div class="container">
+  <div class="side">
+    <h2 data-split="lines">Where Scott works</h2>
+    <p>Across the South Lakes and the wider Lake District.</p>
+  </div>
+  <ul class="townlist">
+    <li>Kendal</li><li>Ulverston</li><li>Barrow</li><li>Dalton</li><li>Grange-over-Sands</li><li>Ambleside</li><li>Windermere</li><li>The wider Lakes</li>
+  </ul>
+</div></section>
+
+<section class="svc" id="services"><div class="container">
+  <h2 data-split="lines">From a dripping tap to a new bathroom</h2>
+  <div class="cols">
+    <div>
+      <h3>Repairs and services</h3>
+      <ul class="chips" data-reveal="up" data-stagger>
+        <li>Bursts</li><li>Leaks</li><li>Blockages</li><li>Drips</li><li>Refits</li><li>Taps</li><li>Toilets</li><li>Baths</li><li>Basins</li><li>Pipes</li><li>Washing machines</li><li>Bathrooms</li><li>Kitchens</li><li>Energy efficiency advice</li><li>Emergency call-outs</li><li>Free quotations</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Installations</h3>
+      <ul class="chips" data-reveal="up" data-stagger>
+        <li>Kitchens</li><li>Bathrooms</li><li>Underfloor heating</li><li>Radiators</li><li>Valves</li><li>Cylinders</li><li>Water tanks</li><li>Pumps</li><li>Showers</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<figure class="wide"><img data-grow src="img/p3.jpg" alt="A black kitchen tap over a sink" width="1280" height="853" loading="lazy"><figcaption class="cap">Stock photograph, not Scott’s work.</figcaption></figure>
+
+<section class="about"><div class="container">
+  <p class="big" data-split="words" data-scrub>A smart, efficient service, with you kept up to date on everything being done on the job.</p>
+  <ul class="quals" data-reveal="up" data-stagger>
+    <li>City &amp; Guilds</li><li>BPEC</li><li>Water Regulations Advisory Scheme</li><li>Logic certification</li>
+  </ul>
+</div></section>
+
+<section class="sos"><div class="container">
+  <h2 data-split="lines">Burst pipe or a leak right now?</h2>
+  <a class="num" href="tel:+447949170843" data-reveal="up">07949 170843</a>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Get a free quotation</h2>
+  <div>
+    <dl>
+      <dt>Kendal office</dt><dd><a href="tel:+441539241685">01539 241685</a></dd>
+      <dt>Mobile and emergency</dt><dd><a href="tel:+447949170843">07949 170843</a></dd>
+      <dt>Email</dt><dd><a href="mailto:sdavidsonplumbing@gmail.com">sdavidsonplumbing@gmail.com</a></dd>
+      <dt>Post</dt><dd>137 Lingmoor Rise, Kendal LA9 7PL</dd>
+    </dl>
+    <div class="actions">
+      <a class="btn" data-magnetic href="tel:+441539241685">Call 01539 241685</a>
+      <a class="btn btn--line" href="mailto:sdavidsonplumbing@gmail.com">Email Scott</a>
+    </div>
+  </div>
+</div></section>
 </main>
-<footer><div class="wrap">Scott Davidson Plumbing and Heating · Concept preview only. Business details taken from sdavidsonplumbing.co.uk. Images are royalty-free stock photos and don't show this business or its work. <a href="https://pixabay.com/photos/plumbing-pipe-wrenches-plumber-840835/">Photo: stevepb / Pixabay</a> · <a href="https://pixabay.com/photos/plumber-p%C3%B6mpel-figure-sanitary-2547329/">Photo: Alexas_Fotos / Pixabay</a> · <a href="https://pixabay.com/photos/plumber-communication-pipe-water-4607912/">Photo: Sunriseforever / Pixabay</a></div></footer>
-<div class="sticky" id="sticky"><a class="btn btn-a" href="tel:01539241685">Call</a><a class="btn btn-b" href="tel:07949170843">Emergency</a></div>
+
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Scott Davidson</p>
+  <div class="cols">
+    <p>Scott Davidson Plumbing and Heating, Kendal and Ulverston.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Scott Davidson Plumbing and Heating; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not of Scott’s work: <a href="https://pixabay.com/photos/lake-windermere-boat-windermere-1596695/">bodsa</a>, <a href="https://pixabay.com/photos/tap-black-faucet-kitchen-sink-791172/">kaboompics</a>.</p>
+    </div>
+  </div>
+</div></footer>
+
 <script>
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>{io.observe(el);el.querySelectorAll('.tags li,.areas li').forEach((li,i)=>li.style.transitionDelay=(0.3+i*0.04)+'s');el.querySelectorAll('.card').forEach((c,i)=>c.style.transitionDelay=(0.15+i*0.12)+'s')});
-const st=document.getElementById('sticky');addEventListener('scroll',()=>st.classList.toggle('show',scrollY>innerHeight*.6),{passive:true});
-</script></body></html>
+(() => {
+  const rows = document.querySelectorAll('.townlist li');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { rows.forEach(r => r.classList.add('on')); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('on', e.isIntersecting)), { rootMargin: '-40% 0px -40% 0px' });
+  rows.forEach(r => io.observe(r));
+})();
+</script>
+</body>
+</html>

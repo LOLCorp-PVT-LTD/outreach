@@ -1,102 +1,261 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>JM Plumbing &amp; Heating | Concept preview</title>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>JM Plumbing &amp; Heating, Kendal | Concept preview</title>
+<meta name="description" content="A concept preview for JM Plumbing & Heating: plumbing, heating, bathrooms and wetrooms in Kendal, with 24/7 call-outs.">
+<meta name="theme-color" content="#0c3a3d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
 <style>
-@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
-:root{--a:#234e8c;--b:#c2410c;--ink:#0d1117;--paper:#f7f6f2;--muted:#5b6470;--line:rgba(13,17,23,.08);--ease:cubic-bezier(.22,1,.36,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
-h1,h2,h3,.brand{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em}
-.banner{position:relative;z-index:20;background:#000;color:#ddd;font-size:12.5px;text-align:center;padding:7px 16px}.banner a{color:#fff}
-header{position:sticky;top:0;z-index:15;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(10,12,16,.6);border-bottom:1px solid rgba(255,255,255,.08)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
-.brand{color:#fff;font-weight:700;font-size:19px;line-height:1.1}.brand small{display:block;font:500 12px Inter,sans-serif;opacity:.7;letter-spacing:.04em;text-transform:uppercase}
-.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;text-align:center;transition:transform .3s var(--ease)}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
-.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.6s var(--ease) infinite}
-@keyframes shine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
-.btn-a{background:var(--a);color:#fff;box-shadow:0 10px 30px -10px var(--a)}.btn-b{background:var(--b);color:#fff;box-shadow:0 10px 30px -10px var(--b)}.btn-g{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
-header .btn{min-height:40px;padding:0 16px;font-size:14px}
-.hero{position:relative;isolation:isolate;overflow:hidden;background:#0a0c10;color:#fff;min-height:calc(100svh - 100px);display:flex;align-items:center;padding:72px 0 96px}
-.hero-img{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;opacity:.38;transform:scale(1.15);animation:kb 24s ease-out forwards}
-@keyframes kb{to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(10,12,16,.35),rgba(10,12,16,.9))}
-.blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform;pointer-events:none}
-.b1{width:520px;height:520px;background:var(--a);top:-180px;left:-160px;animation:drift1 16s ease-in-out infinite alternate}
-.b2{width:440px;height:440px;background:var(--b);bottom:-200px;right:-160px;animation:drift2 19s ease-in-out infinite alternate}
-@keyframes drift1{to{transform:translate(120px,90px) scale(1.15)}}@keyframes drift2{to{transform:translate(-140px,-60px) scale(1.2)}}
-.lines{position:absolute;inset:0;z-index:-1;width:100%;height:100%;opacity:.55}
-.lines path{fill:none;stroke:url(#lg);stroke-width:1.4;stroke-dasharray:6 14;animation:flow 6s linear infinite}
-.lines path:nth-child(3){animation-duration:9s;opacity:.6}.lines path:nth-child(4){animation-duration:12s;opacity:.4}
-@keyframes flow{to{stroke-dashoffset:-400}}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.8);padding:6px 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px;margin-bottom:22px;opacity:0;animation:up .8s var(--ease) .1s forwards;background:rgba(0,0,0,.25)}
-.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;animation:ping 2s infinite}
-@keyframes ping{0%{box-shadow:0 0 0 0 rgba(61,220,132,.7)}70%,100%{box-shadow:0 0 0 10px rgba(61,220,132,0)}}
-.hero h1{font-size:clamp(36px,8vw,76px);line-height:1.02;margin:0 0 22px;max-width:15ch}
-.w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);filter:blur(8px);animation:wordin .9s var(--ease) forwards;animation-delay:calc(.25s + var(--i)*.07s)}
-@keyframes wordin{to{opacity:1;transform:none;filter:none}}
-.lede{font-size:clamp(17px,2.4vw,20px);color:rgba(255,255,255,.82);max-width:56ch;margin:0 0 32px;opacity:0;animation:up .9s var(--ease) .8s forwards}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;opacity:0;animation:up .9s var(--ease) 1s forwards}
-@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.scroll{position:absolute;left:50%;bottom:22px;width:24px;height:38px;border:2px solid rgba(255,255,255,.4);border-radius:14px;transform:translateX(-50%)}
-.scroll::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.8s var(--ease) infinite}
-@keyframes wheel{to{transform:translateY(12px);opacity:0}}
-.marquee{background:var(--a);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font:600 18px "Space Grotesk",sans-serif}
-.track{display:inline-flex;gap:28px;animation:marq 40s linear infinite}.track i{font-style:normal;opacity:.6}
-@keyframes marq{to{transform:translateX(-50%)}}
-section{padding:88px 0}
-.kicker{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--a);font-weight:600;margin:0 0 10px}
-h2{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0 0 36px;max-width:18ch}
-.split{display:grid;gap:22px;align-items:stretch}
-@media(min-width:860px){.split:has(.media){grid-template-columns:1fr 1.15fr}.split.flip .media{order:2}}
-.media{position:relative;margin:0;border-radius:24px;overflow:hidden;min-height:260px;clip-path:inset(0 0 100% 0 round 24px);transition:clip-path 1.2s var(--ease)}
-.in .media{clip-path:inset(0 0 0 0 round 24px)}
-.media img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 1.8s var(--ease)}.in .media img{transform:scale(1)}
-.media figcaption{position:absolute;right:10px;bottom:10px;font-size:11px;color:#fff;background:rgba(0,0,0,.5);padding:3px 8px;border-radius:6px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-content:start}
-.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease),box-shadow .5s var(--ease)}
-.in .card{opacity:1;transform:none}.in .card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(13,17,23,.35)}
-.card::before{content:"";position:absolute;inset:0 0 auto;height:4px;border-radius:22px 22px 0 0;background:linear-gradient(90deg,var(--a),var(--b));transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease) .4s}
-.in .card::before{transform:scaleX(1)}
-.card h3{margin:0 0 14px;font-size:21px}.card p{margin:0;color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.tags li{background:color-mix(in srgb,var(--a) 9%,#fff);color:color-mix(in srgb,var(--a) 80%,#000);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:500;opacity:0;transform:scale(.8);transition:opacity .5s var(--ease),transform .5s var(--ease)}
-.in .tags li{opacity:1;transform:none}
-.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}.reveal.in{opacity:1;transform:none}
-.dark{background:#0a0c10;color:#fff;position:relative;overflow:hidden;isolation:isolate}.dark .kicker{color:var(--b)}
-.areas{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0}
-.areas li{padding:12px 20px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);font:600 17px "Space Grotesk",sans-serif;opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.in .areas li{opacity:1;transform:none}
-.contact-card{border-radius:26px;padding:3px;background:conic-gradient(from var(--ang),var(--a),var(--b),#6d5efc,var(--a));animation:spin 6s linear infinite}
-@keyframes spin{to{--ang:360deg}}
-.contact-inner{background:#fff;border-radius:23px;padding:30px}
-dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 22px}dt{color:var(--muted)}dd{margin:0;font-weight:600;overflow-wrap:anywhere}dd a{color:var(--a);text-decoration:none;border-bottom:2px solid color-mix(in srgb,var(--a) 30%,transparent)}
-footer{padding:30px 0 110px;color:var(--muted);font-size:13px}footer a{color:inherit}
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:10px;padding:8px;border-radius:999px;background:rgba(10,12,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(150%);transition:transform .6s var(--ease)}
-.sticky.show{transform:none}.sticky .btn{flex:1;min-height:46px}
-@media(min-width:760px){.sticky{display:none}footer{padding-bottom:40px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.w,.lede,.ctas,.eyebrow,.reveal,.card,.tags li,.areas li{opacity:1!important;transform:none!important;filter:none!important}.media{clip-path:none!important}.media img,.hero-img{transform:none!important}}
-</style></head><body>
-<div class="banner">Concept preview made by <a href="https://lolcorp.co.uk/">LOLCorp PVT LTD</a>. Not the official website of JM Plumbing &amp; Heating.</div>
-<header><div class="wrap"><div class="brand">JM Plumbing<small>&amp; Heating · Kendal</small></div><a class="btn btn-a" href="tel:07776208068">Call now</a></div></header>
+/* Hallmark · shape: Trade Bento · genre: playful · theme: custom (deep teal, signal yellow, chalk) · job: call now · draw: manual
+ * hero: teal split, wide head left, rounded photograph right · nav: rounded bar · footer: teal sheet · imagery: photographs (Pixabay stand-ins) · signature: the wetroom section pinned while three finished rooms wipe up one over another
+ * axes: dark-light/wide-grotesk/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S4 R4 V5 · weakest: S, a bento can read as a template; the sizes follow the content and the yellow marks only the call-out */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-paper: #f3f2ec; --color-paper-2: #e6e5dd; --color-ink: #0f1c1d; --color-ink-2: #344344; --color-muted: #5d6a6a;
+  --color-teal: #0c3a3d; --color-teal-ink: #eef3ef; --color-teal-2: #165055;
+  --color-accent: #f3c43c; --color-accent-ink: #0f1c1d; --color-focus: #0c6b70; --color-rule: #cfd2c9;
+  --font-display: "Unbounded", ui-sans-serif, system-ui, sans-serif; --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --radius: 28px; --radius-s: 18px;
+  --container: 1360px; --gutter: clamp(16px, 3.6vw, 56px);
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; color: var(--color-ink); line-height: 1; letter-spacing: -0.035em; overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.banner { background: var(--color-ink); color: var(--color-paper); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); border-radius: 999px; background: var(--color-accent); color: var(--color-accent-ink); font: 500 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; user-select: none; -webkit-user-select: none; transition: transform 140ms var(--ease-out), background-color 220ms var(--ease-out), color 220ms var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn--ghost { background: transparent; color: currentColor; box-shadow: inset 0 0 0 1.5px currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--color-teal-ink); color: var(--color-teal); }
+  .btn--ghost:hover { background: var(--color-teal-ink); color: var(--color-teal); box-shadow: none; }
+  .light .btn:hover { background: var(--color-teal); color: var(--color-teal-ink); }
+  a:not(.btn):hover { text-decoration-thickness: 2px; }
+}
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; transition: none; }
+.light a:focus-visible, .light .btn:focus-visible { outline-color: var(--color-focus); }
+
+/* hero */
+.hero { background: var(--color-teal); color: var(--color-teal-ink); padding-bottom: var(--space-2xl); border-radius: 0 0 var(--radius) var(--radius); }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 88px; }
+.logo { font-family: var(--font-display); font-weight: 700; font-size: 1.375rem; letter-spacing: -0.03em; text-decoration: none; white-space: nowrap; }
+.logo span { color: var(--color-accent); }
+.top nav { display: flex; gap: var(--space-xs); background: var(--color-teal-2); border-radius: 999px; padding: var(--space-xs); }
+.top nav a { text-decoration: none; padding: var(--space-sm) var(--space-md); border-radius: 999px; font-size: 0.9375rem; transition: background-color 220ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .top nav a:hover { background: var(--color-teal); text-decoration: none; } }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl); align-items: stretch; padding-top: var(--space-xl); }
+.hero h1 { color: var(--color-teal-ink); font-size: clamp(2.75rem, 6.2vw, 6.25rem); max-width: 11ch; }
+.hero-copy { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-xl); }
+.hero-copy p { font-size: 1.1875rem; max-width: 34ch; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-lg); }
+.hero-pic { position: relative; border-radius: var(--radius); overflow: clip; min-height: 440px; }
+.hero-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.badge { position: absolute; left: var(--space-md); bottom: var(--space-md); background: var(--color-accent); color: var(--color-accent-ink); border-radius: var(--radius-s); padding: var(--space-md) var(--space-lg); }
+.badge b { display: block; font-family: var(--font-display); font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; letter-spacing: -0.05em; }
+.badge span { font-size: 0.9375rem; font-weight: 500; }
+.cap { font-size: 0.75rem; color: var(--color-muted); }
+.hero-pic .cap { position: absolute; right: var(--space-md); top: var(--space-md); color: var(--color-teal-ink); }
+
+.strip { padding-block: var(--space-xl); }
+.strip p { margin: 0; }
+.strip span { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 4.6vw, 4.25rem); letter-spacing: -0.04em; white-space: nowrap; padding-right: var(--space-2xl); color: var(--color-ink); }
+.strip span:nth-child(even) { color: transparent; -webkit-text-stroke: 1.5px var(--color-ink); }
+
+/* bento */
+.bento { padding-block: var(--space-2xl) var(--space-3xl); }
+.bento h2 { font-size: clamp(2.25rem, 4.6vw, 4.5rem); max-width: 14ch; margin-bottom: var(--space-2xl); }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--space-md); }
+.tile { border-radius: var(--radius); padding: var(--space-xl); background: var(--color-paper-2); display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-xl); min-height: 320px; }
+.tile h3 { font-size: clamp(1.5rem, 2.2vw, 2.125rem); }
+.tile ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.tile li { padding: var(--space-xs) var(--space-sm); border-radius: 999px; background: var(--color-paper); color: var(--color-ink); font-size: 0.9375rem; }
+.t1 { grid-column: span 7; }
+.t2 { grid-column: span 5; background: var(--color-accent); }
+.t2 b { font-family: var(--font-display); font-size: clamp(4.5rem, 9vw, 8.5rem); line-height: 0.85; letter-spacing: -0.06em; color: var(--color-accent-ink); }
+.t2 p { color: var(--color-accent-ink); font-weight: 500; max-width: 26ch; }
+.t3 { grid-column: span 5; padding: 0; overflow: clip; min-height: 360px; position: relative; }
+.t3 img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.t4 { grid-column: span 7; background: var(--color-teal); color: var(--color-teal-ink); }
+.t4 h3 { color: var(--color-teal-ink); }
+.t4 p { max-width: 40ch; }
+
+/* wetrooms pinned stack */
+.wet { background: var(--color-teal); color: var(--color-teal-ink); border-radius: var(--radius); margin-inline: var(--gutter); }
+.wet .inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; padding: var(--space-3xl) var(--space-2xl); min-height: 100svh; }
+.wet h2 { color: var(--color-teal-ink); font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.wet p { margin-top: var(--space-lg); font-size: 1.125rem; max-width: 34ch; }
+.stack { position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: clip; }
+.stack figure { position: absolute; inset: 0; }
+.stack img { width: 100%; height: 100%; object-fit: cover; }
+.stack .cap { position: absolute; left: var(--space-md); bottom: var(--space-md); color: var(--color-teal-ink); }
+
+/* reasons */
+.why { padding-block: var(--space-4xl) var(--space-3xl); }
+.why ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-md); }
+.why li { border-top: 3px solid var(--color-ink); padding-top: var(--space-lg); }
+.why b { display: block; font-family: var(--font-display); font-size: clamp(1.5rem, 2.4vw, 2.25rem); color: var(--color-ink); letter-spacing: -0.035em; line-height: 1.05; }
+.why p { margin-top: var(--space-sm); max-width: 26ch; }
+
+/* call */
+.call { background: var(--color-accent); color: var(--color-accent-ink); border-radius: var(--radius); margin: 0 var(--gutter) var(--space-md); padding: var(--space-3xl) var(--space-2xl); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+.call h2 { font-size: clamp(2.25rem, 4.6vw, 4.5rem); }
+.call .num { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.75rem, 9.4vw, 9rem); letter-spacing: -0.05em; line-height: 0.9; text-decoration: none; white-space: nowrap; }
+.call dl { display: flex; flex-wrap: wrap; gap: var(--space-md) var(--space-2xl); }
+.call dt { font-size: 0.875rem; opacity: 0.75; }
+.call dd { font-weight: 500; overflow-wrap: anywhere; }
+.call .btn { background: var(--color-ink); color: var(--color-paper); justify-self: start; }
+@media (hover: hover) and (pointer: fine) { .call .btn:hover { background: var(--color-teal); } }
+.call a:focus-visible { outline-color: var(--color-ink); }
+
+footer { background: var(--color-teal); color: color-mix(in srgb, var(--color-teal-ink) 75%, transparent); border-radius: var(--radius) var(--radius) 0 0; padding-block: var(--space-xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { font-family: var(--font-display); font-weight: 700; color: var(--color-accent); font-size: clamp(6rem, 30vw, 30rem); line-height: 0.8; letter-spacing: -0.08em; white-space: nowrap; margin-bottom: var(--space-xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+footer a:focus-visible { outline-color: var(--color-accent); }
+[data-intro] { --intro-bg: var(--color-accent); --intro-ink: var(--color-ink); }
+.intro-word { font-family: var(--font-display); font-weight: 700; font-size: clamp(4rem, 16vw, 15rem); letter-spacing: -0.06em; line-height: 1; }
+body { --cursor: var(--color-paper); --progress: var(--color-accent); }
+
+@media (max-width: 960px) {
+  .top nav { display: none; }
+  .hero-grid, .wet .inner { grid-template-columns: minmax(0, 1fr); }
+  .hero-pic { min-height: 0; aspect-ratio: 4 / 3; }
+  .t1, .t2, .t3, .t4 { grid-column: 1 / -1; }
+  .tile { min-height: 0; padding: var(--space-lg); }
+  .t3 { aspect-ratio: 4 / 3; }
+  .wet { margin-inline: var(--space-xs); }
+  .wet .inner { padding: var(--space-2xl) var(--space-lg); min-height: 0; }
+  .stack { display: grid; gap: var(--space-sm); aspect-ratio: auto; border-radius: 0; overflow: visible; }
+  .stack figure { position: relative; border-radius: var(--radius-s); overflow: clip; aspect-ratio: 4 / 3; }
+  .why ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--space-md); }
+  .call { margin-inline: var(--space-xs); padding: var(--space-2xl) var(--space-lg); }
+}
+@media (max-width: 520px) {
+  .actions .btn { flex: 1 1 100%; }
+  .logo span { display: none; }
+  .bento h2, .wet h2, .call h2 { font-size: clamp(1.75rem, 8.4vw, 2.25rem); }
+  .call .num { font-size: 8.6vw; }
+  .hero h1 { font-size: clamp(2.25rem, 10.4vw, 2.75rem); }
+  .top .btn { padding: 0 var(--space-md); min-height: 46px; }
+  .why ul { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>JM</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of JM Plumbing &amp; Heating.</div>
 <main>
-<div class="hero"><img class="hero-img" src="img/0.jpg" alt=""><div class="blob b1"></div><div class="blob b2"></div>
-<svg class="lines" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#234e8c"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs>
-<path d="M-20 520 C 250 420, 420 640, 700 500 S 1100 380, 1240 460"/><path d="M-20 600 C 300 520, 520 700, 820 580 S 1100 520, 1240 600"/><path d="M-20 200 C 260 120, 500 300, 760 180 S 1080 90, 1240 160"/></svg>
-<div class="wrap"><div class="eyebrow"><span class="dot"></span>Kendal, Cumbria, North Lancashire</div><h1><span class="w" style="--i:0">Plumbing,</span> <span class="w" style="--i:1">heating</span> <span class="w" style="--i:2">and</span> <span class="w" style="--i:3">bathrooms</span> <span class="w" style="--i:4">in</span> <span class="w" style="--i:5">Kendal</span> </h1><p class="lede">From a dripping tap or leaking pipe to a full bathroom installation. 24/7 call-outs, and free, no-obligation quotations.</p><div class="ctas"><a class="btn btn-a" href="tel:07776208068">Call · 07776 208068</a><a class="btn btn-g" href="#contact">Contact details</a></div></div>
-<div class="scroll" aria-hidden="true"></div></div>
-<div class="marquee" aria-hidden="true"><div class="track"><span>All plumbing work</span><i>✦</i><span>Central heating</span><i>✦</i><span>New radiators</span><i>✦</i><span>Plumbing emergencies</span><i>✦</i><span>New installations</span><i>✦</i><span>Repairs</span><i>✦</i><span>24/7 call-outs</span><i>✦</i><span>Free advice</span><i>✦</i><span>Free no-obligation quotations</span><i>✦</i><span>Professional &amp; clean service</span><i>✦</i><span>Local firm based in Kendal</span><i>✦</i><span>All plumbing work</span><i>✦</i><span>Central heating</span><i>✦</i><span>New radiators</span><i>✦</i><span>Plumbing emergencies</span><i>✦</i><span>New installations</span><i>✦</i><span>Repairs</span><i>✦</i><span>24/7 call-outs</span><i>✦</i><span>Free advice</span><i>✦</i><span>Free no-obligation quotations</span><i>✦</i><span>Professional &amp; clean service</span><i>✦</i><span>Local firm based in Kendal</span><i>✦</i></div></div>
-<section><div class="wrap reveal"><p class="kicker">JM Plumbing</p><h2>Services</h2><div class="split"><figure class="media"><img src="img/1.jpg" alt="" loading="lazy"><figcaption>Stock photo</figcaption></figure><div class="grid"><div class="card"><h3>Plumbing &amp; heating</h3><ul class="tags"><li>All plumbing work</li><li>Central heating</li><li>New radiators</li><li>Plumbing emergencies</li><li>New installations</li><li>Repairs</li><li>24/7 call-outs</li></ul></div><div class="card"><h3>Bathrooms &amp; wetrooms</h3><p>Full bathroom installs with a team of builders, tilers, electricians and joiners. Wetroom specialists. Wetrooms can suit clients with disabilities or mobility issues.</p></div></div></div></div></section><section><div class="wrap reveal"><p class="kicker">JM Plumbing</p><h2>Why call JM</h2><div class="split flip"><figure class="media"><img src="img/2.jpg" alt="" loading="lazy"><figcaption>Stock photo</figcaption></figure><div class="grid"><div class="card"><ul class="tags"><li>Free advice</li><li>Free no-obligation quotations</li><li>Professional &amp; clean service</li><li>Local firm based in Kendal</li></ul></div></div></div></div></section>
-<section class="dark"><div class="blob b1"></div><div class="blob b2"></div><div class="wrap reveal"><p class="kicker">Where</p><h2>Areas covered</h2><ul class="areas"><li>Kendal</li><li>Cumbria</li><li>North Lancashire</li></ul></div></section>
-<section id="contact"><div class="wrap reveal"><p class="kicker">Get in touch</p><h2>Talk to JM Plumbing</h2><div class="contact-card"><div class="contact-inner"><dl><dt>Phone</dt><dd><a href="tel:07776208068">07776 208068</a></dd><dt>Email</dt><dd><a href="mailto:info@plumberkendal.com">info@plumberkendal.com</a></dd><dt>Based in</dt><dd>Kendal, Cumbria</dd></dl></div></div></div></section>
+<section class="hero">
+  <header class="top"><div class="container">
+    <a class="logo" href="#top">JM <span>Plumbing &amp; Heating</span></a>
+    <nav aria-label="Sections"><a href="#services">Services</a><a href="#wetrooms">Wetrooms</a><a href="#call">Contact</a></nav>
+    <a class="btn" href="tel:+447776208068">Call now</a>
+  </div></header>
+  <div class="container hero-grid" id="top">
+    <div class="hero-copy" data-hero>
+      <h1 data-split="lines">Plumbing, heating and bathrooms in Kendal</h1>
+      <div>
+        <p data-reveal="up">From a dripping tap to a full bathroom, with 24/7 call-outs.</p>
+        <div class="actions" data-reveal="up" data-stagger>
+          <a class="btn" data-magnetic href="tel:+447776208068">Call 07776 208068</a>
+          <a class="btn btn--ghost" href="mailto:info@plumberkendal.com?subject=Free%20quote">Get a free quote</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-pic" data-reveal="clip">
+      <img data-parallax="6" src="img/p0.jpg" alt="A wood and stone bathroom with a freestanding bath" width="1280" height="714" fetchpriority="high">
+      <figcaption class="cap">Stock image</figcaption>
+      <div class="badge"><b>24/7</b><span>call-outs</span></div>
+    </figure>
+  </div>
+</section>
+
+<div class="strip" data-marquee="30" aria-hidden="true"><p><span>Dripping taps</span><span>Leaking pipes</span><span>New radiators</span><span>Central heating</span><span>Bathrooms</span><span>Wetrooms</span></p></div>
+
+<section class="bento light" id="services"><div class="container">
+  <h2 data-split="lines">Big jobs and small ones</h2>
+  <div class="grid" data-reveal="up" data-stagger>
+    <article class="tile t1">
+      <h3>Plumbing and heating</h3>
+      <ul><li>All plumbing work</li><li>Central heating</li><li>New radiators</li><li>New installations</li><li>Repairs</li><li>Plumbing emergencies</li></ul>
+    </article>
+    <article class="tile t2"><b>24/7</b><p>Call-outs day and night, for leaks and plumbing emergencies.</p></article>
+    <figure class="tile t3"><img data-parallax="6" src="img/p3.jpg" alt="A bright Scandinavian-style bathroom" width="1280" height="853" loading="lazy"></figure>
+    <article class="tile t4">
+      <h3>Bathrooms and wetrooms</h3>
+      <p>Full bathroom installs with JM’s own team of builders, tilers, electricians and joiners.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="wet" id="wetrooms" data-stack>
+  <div class="inner">
+    <div>
+      <h2 data-split="lines">Wetroom specialists</h2>
+      <p>Wetrooms can suit people with disabilities or mobility issues, and JM’s own team handles the full install.</p>
+      <div class="actions"><a class="btn" href="tel:+447776208068">Talk about a wetroom</a></div>
+    </div>
+    <div class="stack">
+      <figure data-stack-item><img src="img/p1.jpg" alt="A walk-in shower lined with stone tiles" width="1280" height="853" loading="lazy"><figcaption class="cap">Stock photograph</figcaption></figure>
+      <figure data-stack-item><img src="img/p2.jpg" alt="A white tiled shower with a glass screen" width="1280" height="853" loading="lazy"><figcaption class="cap">Stock photograph</figcaption></figure>
+      <figure data-stack-item><img src="img/p3.jpg" alt="A walk-in shower beside a wooden vanity" width="1280" height="853" loading="lazy"><figcaption class="cap">Stock photograph</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="why light"><div class="container">
+  <ul data-reveal="up" data-stagger>
+    <li><b>Free advice</b><p>Ask before you commit to anything.</p></li>
+    <li><b>Free quotes</b><p>No-obligation quotations for every job.</p></li>
+    <li><b>Clean and professional</b><p>A tidy job, start to finish.</p></li>
+    <li><b>Local to Kendal</b><p>Covering Cumbria and North Lancashire.</p></li>
+  </ul>
+</div></section>
+
+<section class="call light" id="call">
+  <h2 data-split="lines">Need a plumber now?</h2>
+  <a class="num" href="tel:+447776208068" data-reveal="up">07776 208068</a>
+  <dl>
+    <div><dt>Email</dt><dd><a href="mailto:info@plumberkendal.com">info@plumberkendal.com</a></dd></div>
+    <div><dt>Based in</dt><dd>Kendal, Cumbria</dd></div>
+    <div><dt>Covering</dt><dd>Kendal, Cumbria and North Lancashire</dd></div>
+  </dl>
+  <a class="btn" data-magnetic href="mailto:info@plumberkendal.com?subject=Free%20quote">Ask for a free quote</a>
+</section>
 </main>
-<footer><div class="wrap">JM Plumbing &amp; Heating · Concept preview only. Business details taken from plumberkendal.com. Images are royalty-free stock photos and don't show this business or its work. <a href="https://pixabay.com/photos/plumbing-pipe-wrenches-plumber-840835/">Photo: stevepb / Pixabay</a> · <a href="https://pixabay.com/photos/plumbing-pipe-wrench-repair-585658/">Photo: stevepb / Pixabay</a> · <a href="https://pixabay.com/photos/plumber-handyman-repair-worker-228010/">Photo: fran1 / Pixabay</a></div></footer>
-<div class="sticky" id="sticky"><a class="btn btn-a" href="tel:07776208068">Call</a></div>
-<script>
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>{io.observe(el);el.querySelectorAll('.tags li,.areas li').forEach((li,i)=>li.style.transitionDelay=(0.3+i*0.04)+'s');el.querySelectorAll('.card').forEach((c,i)=>c.style.transitionDelay=(0.15+i*0.12)+'s')});
-const st=document.getElementById('sticky');addEventListener('scroll',()=>st.classList.toggle('show',scrollY>innerHeight*.6),{passive:true});
-</script></body></html>
+
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">JM</p>
+  <div class="cols">
+    <p>JM Plumbing &amp; Heating, Kendal.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of JM Plumbing &amp; Heating; details are taken from its own site.</p>
+      <p>Images from Pixabay, not of JM’s work: <a href="https://pixabay.com/photos/ai-generated-luxury-bathroom-10522548/">astralpixel</a>, <a href="https://pixabay.com/photos/shower-tile-bathroom-interior-389273/">GregoryButler</a>, <a href="https://pixabay.com/photos/real-estate-interior-house-luxury-8900769/">23555986</a>, <a href="https://pixabay.com/photos/bathroom-scandinavian-style-modern-10492661/">ehabk</a>.</p>
+    </div>
+  </div>
+</div></footer>
+</body>
+</html>

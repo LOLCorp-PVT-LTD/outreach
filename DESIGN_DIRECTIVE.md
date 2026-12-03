@@ -153,3 +153,14 @@ Log each preview's choices in `design-log.md` and check them before starting a n
 - Keep the top banner: "Concept preview made by LOLCorp PVT LTD. Not the official website of <business>."
 - Include `<meta name="robots" content="noindex, nofollow">`.
 - Credit stock photos and say they don't show the business's own work.
+
+## The $10k bar (added 2026-12-03, applies to every preview)
+Every preview must look and move like a premium agency build, not a template. Minimum for each page:
+- Wire the shared motion kit: `python3 tools/add_motion.py previews/<slug>/index.html` (GSAP + ScrollTrigger + SplitText + Lenis smooth scroll, `previews/kit/`). Motion only moves things; the visual design stays bespoke.
+- An intro curtain with the business name (`data-intro`), a scroll progress bar, and a custom cursor on desktop.
+- Hero: oversized type (headline set to fill the measure) over or beside a big photograph with parallax; headline lines rise in (`data-split` in `data-hero`).
+- At least one signature scroll scene: a pinned horizontal run (`data-horizontal`), a pinned image stack (`data-stack`), a photo that grows to full bleed (`data-grow`), or a scroll-lit list.
+- A marquee strip, split-text reveals on every section head, staggered reveals, magnetic primary buttons, hover-image rows where a list allows.
+- A giant wordmark in the footer that assembles on scroll.
+- Check with `node tools/motion_check.js <slug> <outdir>` (zero console errors) and `node tools/wide.js <slug> 360` (nothing wider than the screen), then look at the frames.
+- Reduced motion and no-JS must still show the whole page.
