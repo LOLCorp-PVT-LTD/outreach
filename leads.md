@@ -181,5 +181,62 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Preview: https://outreach.lolcorp.co.uk/previews/haven-crest-whitby/
 - Status: preview built, draft ready (email only, so it's for the user)
 
+## Run 4: 2026-12-03, Hair salons, Harrogate (North Yorkshire)
+
+**Why hair salons in Harrogate:** this run first tried car garages in Hexham and then Darlington, and funeral directors and dog groomers in Darlington. Too few had their own working websites: most use directories or booking platforms, and several garage sites block automated visits.
+
+**Checked:** BeBaBo, The Phoenix Lounge, Charles Hanson, Kin & Co, Peter Gotthard, Contemporary Salons, Joseph Ferraro, Wills & Parker. None of the pages checked said "no solicitations".
+
+**Left out:**
+- Contemporary Salons: a group with three salons, not a single local business.
+- Joseph Ferraro: the site returned 403 to the checker. Wills & Parker: the site didn't load.
+
+### 1. BeBaBo Hair Salon, White Hart Hotel, Cold Bath Road
+- Website: https://bebabo.co.uk/
+- Found:
+  - The "Email Us" link on the homepage points to "shop@shop@bebabo.co.uk", so tapping it won't open a working email.
+  - The /new-clients/ link returns "page not found" (404). One image is broken.
+  - Contact form has a CAPTCHA.
+- Contact: shop@bebabo.co.uk, 01423 500660.
+- Preview: https://outreach.lolcorp.co.uk/previews/bebabo-harrogate/
+- Status: preview built, draft ready (CAPTCHA, so it's for the user)
+
+### 2. The Phoenix Lounge, Prince Albert Row, 73 Station Parade
+- Website: https://thephoenixlounge.com/
+- Found:
+  - "Olaplex" is spelt "Olplex" in the hair section.
+  - The checker flagged 4 images with an empty source (they point at the homepage itself); not confirmed visible to visitors.
+  - No contact form or email: phone only (01423 522530).
+- Preview: https://outreach.lolcorp.co.uk/previews/phoenix-lounge-harrogate/
+- Status: preview built, draft ready (phone only, so it's for the user)
+
+### 3. Charles Hanson, first floor, Westminster Arcade, 11 Parliament Street
+- Website: https://www.charleshansons.com/
+- Found:
+  - At phone width the page is 39px wider than the screen.
+  - The team section shows the placeholder "More information about Lisa will be here soon…".
+  - Contact form has a CAPTCHA.
+- Contact: info@charleshansons.com, 01423 567977.
+- Preview: https://outreach.lolcorp.co.uk/previews/charles-hanson-harrogate/
+- Status: preview built, draft ready (CAPTCHA, so it's for the user)
+
+### 4. Kin & Co Hairdressing, 10 Westmoreland Street
+- Website: https://www.kinandcohair.com/
+- Found:
+  - Wix site; one phone link on the homepage is empty ("tel:" with no number).
+  - Services, Gallery and About are collapsed panels with little content. Contact page has a CAPTCHA.
+- Contact: kinandcohair@mail.com, 01423 541203.
+- Preview: https://outreach.lolcorp.co.uk/previews/kin-and-co-harrogate/
+- Status: preview built, draft ready (email, so it's for the user)
+
+### 5. Peter Gotthard Hairdressing, 36 Parliament Street
+- Website: https://www.petergotthard.co.uk/
+- Found:
+  - The site is in reasonable shape; no broken links found. The menu has over 30 items.
+  - No form on the contact page.
+- Contact: reception@gotthards.biz, 01423 504301.
+- Preview: https://outreach.lolcorp.co.uk/previews/peter-gotthard-harrogate/
+- Status: preview built, draft ready (email, so it's for the user)
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.

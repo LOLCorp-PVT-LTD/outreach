@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Peter Gotthard Hairdressing, Harrogate | Concept preview</title>
+<meta name="description" content="A concept preview for Peter Gotthard, a long-established, sustainable hair salon on Parliament Street, Harrogate.">
+<meta name="theme-color" content="#f5f3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Red+Hat+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Heritage Ledger · genre: editorial · theme: custom (paper, deep ink, sage) · job: book online, new client offer · draw: manual
+ * hero: text serif head beside a portrait, a counting "60" set huge · nav: paper bar · footer: sage mark · imagery: photographs (Pixabay stand-ins) · signature: the years counted up to sixty as the page opens, then the services as one list with floating photos
+ * axes: light/text-serif/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, seven services; one hover list instead of a card grid */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-paper: #f5f3ee; --color-paper-2: #e8e6dd; --color-ink: #16201c; --color-ink-2: #3c4642; --color-muted: #69736e; --color-rule: #d1d0c4;
+  --color-sage: #8fb39b; --color-sage-ink: #16201c; --color-deep: #16201c; --color-deep-ink: #f5f3ee; --color-focus: #2f6b48;
+  --font-display: "Newsreader", ui-serif, Georgia, serif; --font-body: "Red Hat Display", ui-sans-serif, system-ui, sans-serif;
+  --container: 1340px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-paper); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-ink); line-height: 0.98; letter-spacing: -0.025em; }
+.banner { background: var(--color-sage); color: var(--color-sage-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-deep); color: var(--color-deep-ink); }
+.btn--line { color: var(--color-ink); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-sage); color: var(--color-sage-ink); } .btn--line:hover { background: var(--color-deep); color: var(--color-deep-ink); box-shadow: none; } a:not(.btn):hover { color: var(--color-focus); } }
+.logo { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); }
+.hero { padding-block: var(--space-lg) var(--space-2xl); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 4fr); gap: var(--space-xl); align-items: end; }
+.hero h1 { font-size: clamp(2.75rem, 5vw, 5.75rem); overflow-wrap: normal; }
+.hero p.lede { font-size: 1.1875rem; max-width: 30ch; margin-top: var(--space-xl); }
+.hero figure { overflow: clip; aspect-ratio: 3 / 4; }
+.hero figure img { width: 100%; height: 100%; object-fit: cover; }
+.years { font-family: var(--font-display); line-height: 0.8; color: var(--color-ink); }
+.years b { display: block; font-weight: 400; font-size: clamp(8rem, 20vw, 20rem); letter-spacing: -0.06em; font-variant-numeric: tabular-nums; }
+.years span { display: block; font-size: 1.25rem; margin-top: var(--space-md); line-height: 1.3; max-width: 14ch; }
+.hero .cap { margin-top: var(--space-xs); }
+.offer { background: var(--color-deep); color: var(--color-deep-ink); padding-block: var(--space-md); font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.5rem); }
+.offer span { padding-inline: var(--space-xl); white-space: nowrap; }
+.offer span:nth-child(even) { color: var(--color-sage); }
+.ethos { padding-block: var(--space-4xl) var(--space-3xl); }
+.ethos p.big { font-family: var(--font-display); font-size: clamp(2rem, 4.2vw, 4.25rem); line-height: 1.08; color: var(--color-ink); max-width: 24ch; }
+.svc { padding-bottom: var(--space-3xl); }
+.svc .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); }
+.svc .side { position: sticky; top: 20svh; align-self: start; }
+.svc h2 { font-size: clamp(2.5rem, 4.6vw, 4.5rem); }
+.svc .side p { margin-top: var(--space-lg); max-width: 28ch; }
+.list { list-style: none; padding: 0; border-top: 1px solid var(--color-ink); }
+.list li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-lg); padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); align-items: baseline; }
+.list h3 { font-size: clamp(1.625rem, 2.8vw, 2.5rem); transition: transform 300ms var(--ease-out), color 200ms var(--ease-out); }
+.list p { font-size: 1rem; }
+@media (hover: hover) and (pointer: fine) { .list li:hover h3 { transform: translateX(12px); color: var(--color-focus); } }
+.green { background: var(--color-sage); color: var(--color-sage-ink); padding-block: var(--space-3xl); }
+.green .container { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; }
+.green h2 { font-size: clamp(2.5rem, 5vw, 5rem); max-width: 12ch; }
+.green p { margin-top: var(--space-lg); max-width: 34ch; }
+.green figure { overflow: clip; aspect-ratio: 4 / 3; }
+.green figure img { width: 100%; height: 100%; object-fit: cover; }
+.gents { overflow: clip; position: relative; }
+.gents img { width: 100%; height: min(80svh, 760px); object-fit: cover; }
+.gents .over { position: absolute; left: var(--gutter); bottom: var(--space-2xl); background: var(--color-paper); padding: var(--space-xl); max-width: 460px; }
+.gents h2 { font-size: clamp(2rem, 3.4vw, 3.25rem); }
+.gents .over p { margin-top: var(--space-md); }
+.visit { padding-block: var(--space-3xl); }
+.visit .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.visit h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.hours { display: grid; grid-template-columns: minmax(0, 1fr) auto; border-top: 1px solid var(--color-ink); }
+.hours dt, .hours dd { margin: 0; padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); color: var(--color-ink); }
+.hours dd { text-align: right; }
+.hours .today { background: var(--color-paper-2); font-weight: 600; }
+.contact { background: var(--color-paper-2); padding-block: var(--space-3xl); }
+.contact h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.contact dl { border-top: 1px solid var(--color-ink); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
+footer { background: var(--color-deep); color: color-mix(in srgb, var(--color-deep-ink) 72%, transparent); }
+footer .bigmark { font-family: var(--font-display); color: var(--color-sage); font-size: clamp(3rem, 11.6vw, 11.75rem); letter-spacing: -0.04em; }
+footer a:focus-visible { outline-color: var(--color-sage); }
+[data-intro] { --intro-bg: var(--color-paper); --intro-ink: var(--color-ink); }
+.intro-word { font-family: var(--font-display); font-size: clamp(2.5rem, 8vw, 7rem); }
+body { --cursor: var(--color-paper); --progress: var(--color-focus); }
+@media (max-width: 960px) {
+  .hero .container { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .hero .container > div:first-child { grid-column: 1 / -1; }
+  .svc .container, .green .container, .visit .container { grid-template-columns: minmax(0, 1fr); }
+  .svc .side { position: static; }
+  .list li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+  .gents .over { position: static; max-width: none; }
+  .gents img { height: 56svh; }
+  .ethos { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) { .years b { font-size: 38vw; } footer .bigmark { font-size: 16vw; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Peter Gotthard</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Peter Gotthard Hairdressing.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">Peter Gotthard</a>
+  <nav aria-label="Sections"><a href="#services">Services</a><a href="#ethos">Sustainability</a><a href="#visit">Visit</a></nav>
+  <a class="btn" href="tel:+441423504301">Call<span class="hide-s">&nbsp;01423 504301</span></a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="container" data-hero>
+  <div>
+    <h1 data-split="lines">Harrogate’s sustainable salon</h1>
+    <p class="lede" data-reveal="up">Beautiful hair, expert service and a genuinely welcoming salon on Parliament Street. New clients get 50% off.</p>
+    <div class="actions" data-reveal="up" data-stagger>
+      <a class="btn" data-magnetic href="#visit">Book online</a>
+      <a class="btn btn--line" href="#services">Services</a>
+    </div>
+  </div>
+  <p class="years" data-reveal="up"><b data-count="60">60</b><span>years and more of hairdressing</span></p>
+  <div><figure data-reveal="clip"><img data-parallax="4" src="img/p2.jpg" alt="The back of a woman’s head with a braided updo" width="855" height="1280" fetchpriority="high"></figure><p class="cap">Stock photograph</p></div>
+</div></section>
+<div class="offer" data-marquee="40" aria-hidden="true"><p><span>New clients get 50% off</span><span>Davines colour</span><span>Fabriq smoothing</span><span>Wedding hair</span><span>New clients get 50% off</span><span>Davines colour</span><span>Fabriq smoothing</span><span>Wedding hair</span></p></div>
+<section class="ethos"><div class="container">
+  <p class="big" data-split="words" data-scrub>The main ladies’ salon is light, spacious and relaxed, so every visit feels comfortable and unrushed.</p>
+</div></section>
+<section class="svc" id="services"><div class="container">
+  <div class="side">
+    <h2 data-split="lines">What we do</h2>
+    <p>Every colour service begins with a thorough consultation.</p>
+  </div>
+  <ul class="list" data-reveal="up" data-stagger>
+    <li data-hover-img="img/p3.jpg"><h3>Cutting and styling</h3></li>
+    <li data-hover-img="img/p2.jpg"><h3>Hair colour</h3><p>Natural, glossy shades to highlights, lowlights, balayage, ombré and creative colour.</p></li>
+    <li><h3>Colour correction</h3></li>
+    <li data-hover-img="img/p6.jpg"><h3>Smoothing</h3><p>Fabriq keratin smoothing, with results lasting up to four months.</p></li>
+    <li data-hover-img="img/p4.jpg"><h3>Men’s hair</h3><p>Modern fades and skin fades to classic cuts and tailored colour.</p></li>
+    <li data-hover-img="img/p3.jpg"><h3>Wedding hair</h3></li>
+    <li><h3>Treatments</h3></li>
+  </ul>
+</div></section>
+<section class="green" id="ethos"><div class="container">
+  <div>
+    <h2 data-split="lines">Premium Davines colour</h2>
+    <p>A premier sustainable hair salon, working with Davines hair colour for long-lasting results.</p>
+  </div>
+  <figure data-reveal="clip"><img src="img/p6.jpg" alt="A pump bottle of shampoo on a flat lay with pink petals" width="1280" height="853" loading="lazy"></figure>
+</div></section>
+<section class="gents">
+  <img data-grow src="img/p5.jpg" alt="The back of a man’s head showing a taper fade" width="1280" height="853" loading="lazy">
+  <div class="over" data-reveal="up"><h2>A dedicated men’s area</h2><p>Expert barbers and stylists, and advice if you’re unsure what suits you.</p><p class="cap">Stock photograph</p></div>
+</section>
+<section class="visit" id="visit"><div class="container">
+  <h2 data-split="lines">Opening hours</h2>
+  <dl class="hours" data-reveal="up" data-hours>
+    <dt data-d="1">Monday</dt><dd data-d="1">9am to 6pm</dd>
+    <dt data-d="2">Tuesday</dt><dd data-d="2">9am to 5pm</dd>
+    <dt data-d="3">Wednesday</dt><dd data-d="3">9am to 6pm</dd>
+    <dt data-d="4">Thursday</dt><dd data-d="4">9am to 8pm</dd>
+    <dt data-d="5">Friday</dt><dd data-d="5">9am to 6pm</dd>
+    <dt data-d="6">Saturday</dt><dd data-d="6">8.30am to 5.30pm</dd>
+    <dt data-d="0">Sunday</dt><dd data-d="0">Closed</dd>
+  </dl>
+</div></section>
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Book your visit</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Salon</dt><dd>36 Parliament Street, Harrogate HG1 2RL</dd>
+      <dt>Phone</dt><dd><a href="tel:+441423504301">01423 504301</a></dd>
+      <dt>Email</dt><dd><a href="mailto:reception@gotthards.biz">reception@gotthards.biz</a></dd>
+    </dl>
+    <div class="actions">
+      <a class="btn" data-magnetic href="tel:+441423504301">Call to book</a>
+      <a class="btn btn--line" href="mailto:reception@gotthards.biz">Email reception</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Peter Gotthard</p>
+  <div class="cols">
+    <p>Peter Gotthard Hairdressing, 36 Parliament Street, Harrogate.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Peter Gotthard; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not of the salon: <a href="https://pixabay.com/photos/hair-hairstyle-brunette-woman-4657887/">7760815</a>, <a href="https://pixabay.com/photos/tying-hair-woman-hands-bow-ribbon-184617/">Pexels</a>, <a href="https://pixabay.com/photos/flatlay-shampoo-cement-background-450797/">huyenxu94</a>, <a href="https://pixabay.com/photos/hairstyle-low-fade-mens-haircut-10552929/">louiscarter196</a>, <a href="https://pixabay.com/photos/haircut-taper-fade-barbershop-10552935/">louiscarter196</a>.</p>
+    </div>
+  </div>
+</div></footer>
+<script>
+(() => {
+  const d = new Date().getDay(); document.querySelectorAll('[data-hours] [data-d="' + d + '"]').forEach(e => e.classList.add('today'));
+  const el = document.querySelector('[data-count]'); if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const end = +el.dataset.count, t0 = performance.now() + 900, dur = 1600;
+  const tick = t => { const p = Math.min(1, Math.max(0, (t - t0) / dur)), e = 1 - Math.pow(1 - p, 4); el.textContent = Math.round(end * e); if (p < 1) requestAnimationFrame(tick); };
+  el.textContent = '0'; requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

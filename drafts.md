@@ -84,3 +84,32 @@ Subject: A free website concept for Haven Crest
 Hi Chris and Fay, I'm with LOLCorp, a small web studio. I noticed your menu spells "Terms and Conditons", which visitors may spot. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/haven-crest-whitby/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 4 drafts (Harrogate hair salons)
+
+## BeBaBo (form has CAPTCHA, so for you to send; or email shop@bebabo.co.uk)
+Subject: A free website concept for BeBaBo
+
+Hello, I'm with LOLCorp, a small web studio. I noticed the "Email Us" link on your homepage goes to shop@shop@bebabo.co.uk, so it won't open a working email. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/bebabo-harrogate/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## The Phoenix Lounge (phone only: 01423 522530; message could go by Instagram or post)
+Subject: A free website concept for The Phoenix Lounge
+
+Hi Becky, I'm with LOLCorp, a small web studio. I noticed your hair section spells Olaplex as "Olplex", which clients may spot. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/phoenix-lounge-harrogate/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Charles Hanson (form has CAPTCHA, so for you to send; or email info@charleshansons.com)
+Subject: A free website concept for Charles Hanson
+
+Hi Marcus, I'm with LOLCorp, a small web studio. I noticed your site is a little wider than a phone screen, so it shifts sideways on mobiles. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/charles-hanson-harrogate/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Kin & Co (email kinandcohair@mail.com)
+Subject: A free website concept for Kin & Co
+
+Hello, I'm with LOLCorp, a small web studio. I noticed one of the call buttons on your homepage has no number behind it, so tapping it does nothing. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/kin-and-co-harrogate/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Peter Gotthard (email reception@gotthards.biz)
+Subject: A free website concept for Peter Gotthard
+
+Hello, I'm with LOLCorp, a small web studio. I read that Peter Gotthard has been doing Harrogate's hair for over 60 years. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/peter-gotthard-harrogate/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
