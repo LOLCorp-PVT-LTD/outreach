@@ -9,7 +9,13 @@
 <meta name="theme-color" content="#0f2a1c">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
 <style>
 /* Hallmark · shape: Field Guide · genre: editorial · theme: Hedgerow (deal 1/3, seed botanique-florist-taking-over-60be·d6575dd7·2026-12-03·r0) · job: visit · draw: manual
  * hero: Poster · nav: edge-aligned · footer: statement · imagery: photographs (Pixabay stand-ins) · signature: the move from the Market Hall to Wyle Cop as a route that draws itself as you scroll · hedgerow: hedge
@@ -48,7 +54,7 @@ a, button { touch-action: manipulation; }
 .hero-photo img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.9) contrast(1.08) brightness(0.8); }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, color-mix(in oklab, var(--color-paper) 92%, transparent) 0%, color-mix(in oklab, var(--color-paper) 55%, transparent) 45%, color-mix(in oklab, var(--color-paper) 20%, transparent) 100%); }
 .hero-copy { padding-block: var(--space-4xl) var(--space-3xl); display: grid; gap: var(--space-lg); max-width: 46rem; }
-.hero h1 { font-size: clamp(3rem, 7vw + 0.5rem, 6.5rem); max-width: 12ch; }
+.hero h1 { font-size: clamp(3rem, 9vw, 9.5rem); max-width: 10ch; line-height: 1; }
 .hero .lead { color: var(--color-ink); max-width: 40ch; }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
 .hero-caption { position: absolute; right: var(--gutter); bottom: var(--space-lg); font-size: var(--text-xs); color: var(--color-muted); }
@@ -112,8 +118,6 @@ a, button { touch-action: manipulation; }
 
 /* Motion: one hero settle, one scroll-drawn route, rule draws */
 @media (prefers-reduced-motion: no-preference) {
-  .js .hero-photo img { animation: settle 1.6s var(--ease-out) both; }
-  .js .hero-copy > * { animation: rise 700ms var(--ease-out) both; animation-delay: calc(200ms + var(--i, 0) * 80ms); }
   .js .index.in .index-rule { transform: scaleX(1); transition-delay: calc(var(--i, 0) * 45ms); }
   .js .index.in li:hover .index-rule { transition-delay: 0ms; }
   .js .route-steps li { opacity: 0.35; transition: opacity var(--dur-long) var(--ease-out); }
@@ -121,6 +125,19 @@ a, button { touch-action: manipulation; }
 }
 @keyframes settle { from { transform: scale(1.06); opacity: 0.4; } to { transform: none; opacity: 1; } }
 @keyframes rise { from { transform: translateY(8px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+[data-intro] { --intro-bg: var(--color-accent-deep); --intro-ink: var(--color-accent); }
+.intro-word { font-family: var(--font-display); font-size: clamp(3.5rem, 12vw, 11rem); line-height: 1; }
+.ticker { padding-block: var(--space-lg); border-block: 1px solid var(--color-rule); }
+.ticker p { margin: 0; }
+.ticker span { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 5.5rem); line-height: 1.1; white-space: nowrap; padding-right: var(--space-3xl); color: var(--color-ink); }
+.ticker span:nth-child(even) { color: var(--color-accent); }
+.wide { overflow: clip; }
+.wide img { width: 100%; height: min(80svh, 780px); object-fit: cover; display: block; }
+.wide figcaption { padding: var(--space-xs) var(--gutter); font-size: var(--text-xs); }
+.footer .bigmark { font-family: var(--font-display); font-size: clamp(4rem, 16vw, 16rem); line-height: 0.9; color: var(--color-accent); white-space: nowrap; margin-bottom: var(--space-xl); max-width: none; }
+.gp { overflow: clip; }
+body { --progress: var(--color-accent); }
 
 @media (max-width: 60rem) {
   .route .container, .guide .container, .visit .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
@@ -140,7 +157,9 @@ a, button { touch-action: manipulation; }
 }
 </style>
 </head>
-<body>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Botanique</span></div>
 <div class="banner">Concept preview made by <a href="https://lolcorp.co.uk/">LOLCorp PVT LTD</a>. Not the official website of Botanique.</div>
 
 <header class="nav"><div class="container">
@@ -150,22 +169,24 @@ a, button { touch-action: manipulation; }
 
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
-    <figure class="hero-photo"><img src="img/p1.jpg" alt="Dried poppy seed heads in low light" fetchpriority="high"></figure>
-    <div class="container"><div class="hero-copy">
-      <h1 id="hero-title" style="--i:0">A new chapter on Wyle Cop</h1>
-      <p class="lead" style="--i:1">Fresh and dried flowers, plants, weddings and workshops at 77 Wyle Cop.</p>
-      <div class="actions" style="--i:2">
-        <a class="btn btn--primary" href="tel:+447719062331">Call Will on 07719 062331</a>
+    <figure class="hero-photo"><img data-parallax="6" src="img/p1.jpg" alt="Dried poppy seed heads in low light" fetchpriority="high"></figure>
+    <div class="container"><div class="hero-copy" data-hero>
+      <h1 id="hero-title" data-split="lines">A new chapter on Wyle Cop</h1>
+      <p class="lead" data-reveal="up">Fresh and dried flowers, plants, weddings and workshops at 77 Wyle Cop.</p>
+      <div class="actions" data-reveal="up" data-stagger>
+        <a class="btn btn--primary" data-magnetic href="tel:+447719062331">Call Will on 07719 062331</a>
         <a class="btn btn--secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=77+Wyle+Cop+Shrewsbury+SY1+1UT">Get directions</a>
       </div>
     </div></div>
     <span class="hero-caption">Stock photograph</span>
   </section>
 
+  <div class="ticker" data-marquee="34" aria-hidden="true"><p><span>Fresh flowers</span><span>Dried flowers</span><span>Plants</span><span>Weddings</span><span>Workshops</span></p></div>
+
   <section class="route" aria-labelledby="route-title">
     <div class="container">
       <div class="route-head">
-        <h2 id="route-title">From the Market Hall to the top of Wyle Cop</h2>
+        <h2 id="route-title" data-split="lines">From the Market Hall to the top of Wyle Cop</h2>
         <p>The Flower Stand is now Botanique.</p>
       </div>
       <div class="route-rail" data-route>
@@ -182,8 +203,8 @@ a, button { touch-action: manipulation; }
   <section class="guide" aria-labelledby="guide-title">
     <div class="container">
       <div>
-        <h2 id="guide-title">What you will find in the shop</h2>
-        <ul class="index" data-reveal>
+        <h2 id="guide-title" data-split="lines">What you will find in the shop</h2>
+        <ul class="index" data-ink>
           <li style="--i:0"><span class="index-name">Fresh flowers</span><span class="index-rule" aria-hidden="true"></span></li>
           <li style="--i:1"><span class="index-name">Dried flowers</span><span class="index-rule" aria-hidden="true"></span></li>
           <li style="--i:2"><span class="index-name">Indoor plants</span><span class="index-rule" aria-hidden="true"></span></li>
@@ -194,20 +215,22 @@ a, button { touch-action: manipulation; }
           <li style="--i:7"><span class="index-name">Events and installations</span><span class="index-rule" aria-hidden="true"></span></li>
         </ul>
       </div>
-      <figure class="guide-photo"><img src="img/p4.jpg" alt="Philodendron leaves in shade" loading="lazy"><figcaption>Stock photograph. Botanique’s own photographs belong here.</figcaption></figure>
+      <figure class="guide-photo"><div class="gp"><img data-parallax="8" src="img/p4.jpg" alt="Philodendron leaves in shade" loading="lazy"></div><figcaption>Stock photograph. Botanique’s own photographs belong here.</figcaption></figure>
     </div>
   </section>
 
   <section class="statement" aria-label="In Botanique's words">
     <div class="container"><blockquote>
-      <p class="quote">“This isn’t simply a change of address. It’s an opportunity to build on everything The Flower Stand and Botanique have achieved.”</p>
+      <p class="quote" data-split="words" data-scrub>“This isn’t simply a change of address. It’s an opportunity to build on everything The Flower Stand and Botanique have achieved.”</p>
       <cite>From The Flower Stand’s announcement of the move</cite>
     </blockquote></div>
   </section>
 
+  <figure class="wide"><img data-grow src="img/p2.jpg" alt="Orange flowers on a dark branch" loading="lazy"><figcaption>Stock photograph, not Botanique’s work.</figcaption></figure>
+
   <section class="visit" aria-labelledby="visit-title">
     <div class="container">
-      <h2 id="visit-title">Come and visit at the top of Wyle Cop</h2>
+      <h2 id="visit-title" data-split="lines">Come and visit at the top of Wyle Cop</h2>
       <div>
         <dl>
           <dt>Shop</dt><dd>77 Wyle Cop, Shrewsbury, Shropshire SY1 1UT</dd>
@@ -224,15 +247,16 @@ a, button { touch-action: manipulation; }
 </main>
 
 <footer class="footer"><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Botanique</p>
   <p class="close">Thank you for being part of the journey.</p>
-  <small>Botanique, formerly The Flower Stand. Concept preview only, with business details taken from botaniqueshrewsbury.com and theflowerstandshrewsbury.co.uk. Photographs are royalty-free stock from Pixabay and don’t show Botanique or its work: <a href="https://pixabay.com/users/wal_172619/">wal_172619</a>, <a href="https://pixabay.com/users/ignartonosbg/">ignartonosbg</a>.</small>
+  <small>Botanique, formerly The Flower Stand. Concept preview only, with business details taken from botaniqueshrewsbury.com and theflowerstandshrewsbury.co.uk. Photographs are royalty-free stock from Pixabay and don’t show Botanique or its work: <a href="https://pixabay.com/users/wal_172619/">wal_172619</a>, <a href="https://pixabay.com/users/ignartonosbg/">ignartonosbg</a>, <a href="https://pixabay.com/users/mabelamber/">MabelAmber</a>.</small>
 </div></footer>
 
 <script>
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -15% 0px' });
-  document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+  document.querySelectorAll('[data-ink]').forEach((el) => io.observe(el));
   const route = document.querySelector('[data-route]');
   const line = route.querySelector('.route-line');
   const steps = [...route.querySelectorAll('li')];

@@ -9,7 +9,13 @@
 <meta name="theme-color" content="#f3eee3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
 <style>
 /* Hallmark · shape: Pattern Book · genre: editorial · theme: Loom (deal 1/3, manual pick for an interiors shop) · loom: ecru · job: visit or shop online · draw: manual
  * hero: Split, photograph to the left bleed · nav: ruled bar · footer: ruled colophon · imagery: photographs (Pixabay stand-ins, window light) · signature: the week's opening hours ruled like a pattern book, today's row inked in indigo by the shop's own clock
@@ -37,7 +43,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .btn:active { transform: scale(0.97); }
 .btn--line { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-ink); }
 .bar .btn { min-height: 44px; font-size: var(--text-sm); }
-.mag { display: inline-block; transition: transform 500ms var(--ease-out); will-change: transform; }
 @media (hover: hover) and (pointer: fine) {
   .btn:hover { background: var(--color-accent-2); }
   .btn--line:hover { background: var(--color-ink); color: var(--color-paper); }
@@ -50,7 +55,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(0.88) contrast(0.96); }
 .hero-photo figcaption { position: absolute; left: var(--space-md); bottom: var(--space-md); background: var(--color-paper); padding: var(--space-2xs) var(--space-xs); font-size: var(--text-xs); color: var(--color-ink); }
 .hero-text { display: flex; flex-direction: column; justify-content: center; padding: var(--space-2xl) max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))) var(--space-2xl) var(--space-3xl); }
-.hero h1 { font-size: clamp(3rem, 5.6vw, 5.75rem); max-width: 11ch; }
+.hero h1 { font-size: clamp(3rem, 7vw, 7.5rem); max-width: 10ch; line-height: 0.98; }
 .hero .rule { height: var(--rule-ink); background: var(--color-rule-ink); margin-top: var(--space-xl); transform-origin: left; max-width: 440px; }
 .hero .lead { font-size: var(--text-lead); color: var(--color-ink); max-width: 32ch; margin-top: var(--space-lg); }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); align-items: center; }
@@ -58,10 +63,10 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 /* Two rooms */
 .rooms { padding-block: var(--section-gap-s); }
 .rooms .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: start; }
-.rooms h2 { font-size: var(--text-section); max-width: 14ch; }
+.rooms h2 { font-size: clamp(2.5rem, 5vw, 5rem); max-width: 12ch; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); margin-top: var(--space-2xl); }
 .pair div { border-top: var(--rule-ink) solid var(--color-rule-ink); padding-top: var(--space-md); }
-.pair h3 { font-size: var(--text-2xl); }
+.pair h3 { font-size: var(--text-3xl); }
 .pair p { margin-top: var(--space-sm); max-width: 30ch; }
 .rooms figure { margin: 0; position: sticky; top: var(--space-xl); }
 .rooms img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: saturate(0.88) contrast(0.96); }
@@ -69,7 +74,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 
 /* Indigo band */
 .band { background: var(--color-accent); color: var(--color-accent-ink); padding-block: var(--space-4xl); }
-.band .say { color: var(--color-accent-ink); font-size: clamp(2.25rem, 4.6vw, 4.5rem); max-width: 20ch; }
+.band .say { color: var(--color-accent-ink); font-size: clamp(2.5rem, 6.4vw, 6.5rem); max-width: 16ch; line-height: 1; }
 .band p { margin-top: var(--space-lg); max-width: 40ch; }
 
 /* Hours, ruled like a pattern book */
@@ -102,22 +107,18 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 .band a:focus-visible { outline-color: var(--color-accent-ink); }
 
 @media (prefers-reduced-motion: no-preference) {
-  .js .hero-photo img { clip-path: inset(100% 0 0 0); transform: scale(1.1); animation: reveal 1300ms var(--ease-in-out) 100ms forwards; }
-  .js .hero h1, .js .hero .lead, .js .hero .actions { opacity: 0; transform: translateY(14px); animation: up 800ms var(--ease-out) 300ms forwards; }
-  .js .hero .lead { animation-delay: 420ms; } .js .hero .actions { animation-delay: 500ms; }
-  .js .hero .rule { transform: scaleX(0); animation: draw 900ms var(--ease-in-out) 380ms forwards; }
-  .js .pair div { clip-path: inset(0 100% 0 0); transition: clip-path 900ms var(--ease-in-out); }
-  .js .pair div + div { transition-delay: 120ms; }
-  .js .pair.in div { clip-path: inset(0 0 0 0); }
-  .js .week li { opacity: 0; transform: translateY(10px); transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); transition-delay: calc(var(--i, 0) * 45ms); }
-  .js .week.in li { opacity: 1; transform: none; }
-  .js .week li.today::before { transform: scaleX(0); transition-delay: 450ms; }
-  .js .week.in li.today::before { transform: scaleX(1); }
+  .js:not(.m-off) .week li.today::before { transform: scaleX(0); transition-delay: 700ms; }
+  .js:not(.m-off) .week.in li.today::before { transform: scaleX(1); }
 }
-@media (prefers-reduced-motion: reduce) { .mag { transition: none; transform: none !important; } }
-@keyframes reveal { to { clip-path: inset(0 0 0 0); transform: scale(1); } }
-@keyframes up { to { opacity: 1; transform: none; } }
-@keyframes draw { to { transform: scaleX(1); } }
+[data-intro] { --intro-bg: var(--color-accent); --intro-ink: var(--color-accent-ink); }
+.intro-word { font-family: var(--font-display); font-size: clamp(3rem, 9vw, 8.5rem); line-height: 1; letter-spacing: var(--tracking-display); }
+.ticker { border-block: var(--rule-hair) solid var(--color-rule-ink); padding-block: var(--space-lg); }
+.ticker p { margin: 0; }
+.ticker span { font-family: var(--font-display); font-size: clamp(2.5rem, 5.5vw, 5rem); line-height: 1.1; white-space: nowrap; padding-right: var(--space-3xl); color: var(--color-ink); }
+.ticker span:nth-child(even) { color: var(--color-accent); }
+.bigmark { font-family: var(--font-display); font-size: clamp(3.5rem, 13.5vw, 14rem); line-height: 0.9; letter-spacing: -0.02em; color: var(--color-ink); white-space: nowrap; margin-bottom: var(--space-2xl); }
+body { --cursor: var(--color-accent-ink); --progress: var(--color-accent); }
+.frame { overflow: clip; }
 
 @media (max-width: 960px) {
   :root { --gutter: 24px; --section-gap-s: 88px; --space-4xl: 104px; }
@@ -131,15 +132,16 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 }
 @media (max-width: 520px) {
   .pair { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
-  .actions .btn, .actions .mag { flex: 1 1 100%; }
-  .actions .mag .btn { width: 100%; }
+  .actions .btn { flex: 1 1 100%; }
   .bar .btn { padding: 0 var(--space-md); }
   .week li { font-size: var(--text-md); padding-inline: var(--space-xs); }
   .week li span:last-child { font-size: var(--text-lg); }
 }
 </style>
 </head>
-<body>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Juliet Chilton</span></div>
 <div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Juliet Chilton.</div>
 
 <header class="bar"><div class="container">
@@ -150,43 +152,45 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 
 <main id="top">
 <section class="hero">
-  <figure class="hero-photo">
-    <img src="img/p2.jpg" alt="Flowers and objects on a white window sill" width="1280" height="816" fetchpriority="high">
+  <figure class="hero-photo" data-reveal="clip">
+    <img data-parallax="8" src="img/p2.jpg" alt="Flowers and objects on a white window sill" width="1280" height="816" fetchpriority="high">
     <figcaption>Stock photograph, not Juliet Chilton’s shop.</figcaption>
   </figure>
-  <div class="hero-text">
-    <h1>Flowers and interiors on Wyle Cop</h1>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="lead">A florist and interiors shop in the Tudor Galleries, since 1992.</p>
-    <div class="actions">
-      <span class="mag"><a class="btn" href="https://julietchilton.co.uk/">Shop online</a></span>
+  <div class="hero-text" data-hero>
+    <h1 data-split="lines">Flowers and interiors on Wyle Cop</h1>
+    <div class="rule" data-reveal="clip-left" aria-hidden="true"></div>
+    <p class="lead" data-reveal="up">A florist and interiors shop in the Tudor Galleries, since 1992.</p>
+    <div class="actions" data-reveal="up" data-stagger>
+      <a class="btn" data-magnetic href="https://julietchilton.co.uk/">Shop online</a>
       <a class="btn btn--line" href="tel:+441743358699">Call 01743 358699</a>
     </div>
   </div>
 </section>
 
+<div class="ticker" data-marquee="36" aria-hidden="true"><p><span>Flowers</span><span>Interiors</span><span>Since 1992</span><span>Tudor Galleries</span><span>Wyle Cop</span></p></div>
+
 <section class="rooms" id="rooms"><div class="container">
   <div>
-    <h2>Two shops under one Tudor roof</h2>
-    <div class="pair">
+    <h2 data-split="lines">Two shops under one Tudor roof</h2>
+    <div class="pair" data-reveal="up" data-stagger>
       <div><h3>Flowers</h3><p>Arranged on Wyle Cop for over 30 years.</p></div>
       <div><h3>Interiors</h3><p>An interiors quarter alongside the flowers, for the rest of the home.</p></div>
     </div>
   </div>
   <figure>
-    <img src="img/p4.jpg" alt="A warm living room with a sofa and lamps" width="853" height="1280" loading="lazy">
+    <div class="frame" data-grow><img data-parallax="8" src="img/p4.jpg" alt="A warm living room with a sofa and lamps" width="853" height="1280" loading="lazy"></div>
     <figcaption class="cap">Stock photograph, not Juliet Chilton’s shop.</figcaption>
   </figure>
 </div></section>
 
 <section class="band"><div class="container">
-  <p class="say">Juliet is a farmer too, with a herd of Aberdeen Angus.</p>
+  <p class="say" data-split="words" data-scrub>Juliet is a farmer too, with a herd of Aberdeen Angus.</p>
   <p>Florist, shopkeeper and farmer: the shop has been hers for over 30 years.</p>
 </div></section>
 
 <section class="hours" id="hours"><div class="container">
   <div class="side">
-    <h2>Opening hours</h2>
+    <h2 data-split="lines">Opening hours</h2>
     <p>Open seven days a week. Today is marked.</p>
   </div>
   <ul class="week">
@@ -201,9 +205,9 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
 </div></section>
 
 <section class="visit" id="visit"><div class="container">
-  <h2>Visit the shop</h2>
+  <h2 data-split="lines">Visit the shop</h2>
   <div>
-    <address>Tudor Galleries<br>69 Wyle Cop<br>Shrewsbury SY1 1UX</address>
+    <address data-split="lines">Tudor Galleries<br>69 Wyle Cop<br>Shrewsbury SY1 1UX</address>
     <div class="contact">
       <a href="tel:+441743358699">01743 358699</a>
       <a href="mailto:juliet@julietchilton.co.uk">juliet@julietchilton.co.uk</a>
@@ -213,13 +217,14 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
     </div>
   </div>
   <figure>
-    <img src="img/p5.jpg" alt="A bright white room with a sofa and cupboard" width="1280" height="970" loading="lazy">
+    <div class="frame"><img data-parallax="10" src="img/p5.jpg" alt="A bright white room with a sofa and cupboard" width="1280" height="970" loading="lazy"></div>
     <figcaption class="cap">Stock photograph, not Juliet Chilton’s shop.</figcaption>
   </figure>
 </div></section>
 </main>
 
 <footer class="colophon"><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true" style="grid-column:1/-1">Juliet Chilton</p>
   <p class="wordmark">Juliet Chilton</p>
   <div>
     <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Juliet Chilton; details are taken from the shop’s own site.</p>
@@ -234,17 +239,7 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); out
   const row = document.querySelector(`.week li[data-d="${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(wd)}"]`);
   if (row) { row.classList.add('today'); row.setAttribute('aria-current', 'date'); }
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
-  document.querySelectorAll('.pair, .week').forEach(el => io.observe(el));
-  // the shop button leans toward a fine pointer, and settles back
-  if (!reduce && matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.mag').forEach(m => {
-      m.addEventListener('pointermove', e => {
-        const r = m.getBoundingClientRect();
-        m.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.18}px, ${(e.clientY - r.top - r.height / 2) * 0.28}px)`;
-      });
-      m.addEventListener('pointerleave', () => { m.style.transform = ''; });
-    });
-  }
+  document.querySelectorAll('.week').forEach(el => io.observe(el));
 })();
 </script>
 </body>
