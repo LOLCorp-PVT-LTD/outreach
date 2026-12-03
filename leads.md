@@ -106,7 +106,7 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - Contact form found, no CAPTCHA detected.
 - Contact page: https://julienicholasflorist.co.uk/contact/
 - Preview: https://outreach.lolcorp.co.uk/previews/julie-nicholas-florist/
-- Status: preview built, draft ready
+- Status: sent 2026-12-03 (contact form, confirmation: "The form was sent successfully.")
 
 ### 4. The Florist (Sandra Bateman), Spring Gardens
 - Website: https://www.theshrewsburyflorist.co.uk/
