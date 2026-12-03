@@ -65,3 +65,66 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact page: https://adwplumbingandheating.co.uk/contact-us/
 - Preview: https://outreach.lolcorp.co.uk/previews/adw-plumbing-heating/
 - Status: sent 2026-12-02 (contact form, confirmation: "Thanks for contacting us! We will be in touch with you shortly.")
+
+## Run 2: 2026-12-03, Florists, Shrewsbury (Shropshire)
+
+**Why florists in Shrewsbury:** this run first tried bakeries in Ludlow, but only 2 there had live websites (Price & Sons, Dick's and The Ludlow Cake Company domains no longer resolve), so it switched.
+
+**Checked:** Botanique / The Flower Stand, Teasel & Bloom, Julie Nicholas Florist, The Florist (Sandra Bateman), Juliet Chilton, Fleurtations, Anne Whysall, Bloom, Lulu Flowers. None of the pages checked said "no solicitations".
+
+**Left out:**
+- Bloom: site returned a 502 error, then didn't respond.
+- Lulu Flowers: the domain now shows a casino site.
+- Fleurtations and Anne Whysall: their sites had no clear issues.
+
+### 1. Botanique (formerly The Flower Stand), 77 Wyle Cop
+- Website: https://www.botaniqueshrewsbury.com/ (old site: https://www.theflowerstandshrewsbury.co.uk/)
+- Found:
+  - botaniqueshrewsbury.com is a single holding page: "Exciting changes coming soon… We are busy refreshing the website with beautiful new products and photos." It has no menu, no contact form and no email, only a phone link (07719 062331, "give Will a call").
+  - The old Flower Stand site is one long page announcing the move to 77 Wyle Cop.
+- Contact page: none. Phone 07719 062331 or Instagram.
+- Preview: https://outreach.lolcorp.co.uk/previews/botanique-shrewsbury/
+- Status: preview built, draft ready (phone/Instagram only, so it's for the user)
+
+### 2. Teasel & Bloom (wedding florist)
+- Website: https://www.teaselandbloom.com/
+- Found:
+  - Wix site with footer "©2023 by Teasel & Bloom".
+  - The Weddings page lists the phone as +447470607203, while every other page shows 07479607203.
+  - Page addresses include placeholder-style slugs (/general-1, /about-1, /contact-1).
+  - Contact form has a CAPTCHA.
+- Contact page: https://www.teaselandbloom.com/contact-1
+- Preview: https://outreach.lolcorp.co.uk/previews/teasel-and-bloom/
+- Status: preview built, draft ready
+
+### 3. Julie Nicholas Florist
+- Website: https://julienicholasflorist.co.uk/
+- Found:
+  - At phone width the page is 8px wider than the screen.
+  - Footer says "Copyright © 2024".
+  - Phone numbers (01743 624001, 07975 684487) are plain text, not tap-to-call.
+  - Contact form found, no CAPTCHA detected.
+- Contact page: https://julienicholasflorist.co.uk/contact/
+- Preview: https://outreach.lolcorp.co.uk/previews/julie-nicholas-florist/
+- Status: preview built, draft ready
+
+### 4. The Florist (Sandra Bateman), Spring Gardens
+- Website: https://www.theshrewsburyflorist.co.uk/
+- Found:
+  - The contact page's opening times list Thursday as "10.00pm - 4.00pm".
+  - The same contact page says to call "during the opening hours found on our contact us page".
+  - The footer shows two copyright lines, "© Copyright The Florist 2026" and "© 2022 All Rights Reserved".
+  - Contact form has a CAPTCHA.
+- Contact page: https://www.theshrewsburyflorist.co.uk/contact-us
+- Preview: https://outreach.lolcorp.co.uk/previews/the-florist-shrewsbury/
+- Status: preview built, draft ready
+
+### 5. Juliet Chilton (flowers & interiors), Tudor Galleries, 69 Wyle Cop
+- Website: https://julietchilton.co.uk/
+- Found:
+  - The current site is a Shopify shop (© 2026), and the phone number isn't tap-to-call.
+  - An older site, https://julietchilton.weebly.com/, is still online and still has its own contact form.
+  - Contact form on the current site has a CAPTCHA.
+- Contact page: https://julietchilton.co.uk/pages/contact
+- Preview: https://outreach.lolcorp.co.uk/previews/juliet-chilton/
+- Status: preview built, draft ready

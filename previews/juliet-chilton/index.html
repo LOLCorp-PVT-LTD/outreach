@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Juliet Chilton, flowers and interiors, Shrewsbury | Concept preview</title>
+<meta name="description" content="A concept preview for Juliet Chilton, flowers and interiors at the Tudor Galleries, Wyle Cop, Shrewsbury.">
+<meta name="theme-color" content="#f3eee3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Pattern Book · genre: editorial · theme: Loom (deal 1/3, manual pick for an interiors shop) · loom: ecru · job: visit or shop online · draw: manual
+ * hero: Split, photograph to the left bleed · nav: ruled bar · footer: ruled colophon · imagery: photographs (Pixabay stand-ins, window light) · signature: the week's opening hours ruled like a pattern book, today's row inked in indigo by the shop's own clock
+ * axes: light/roman-serif/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E5 S4 R4 V4 · weakest: H, a quiet serif head beside a photograph; the ink rule under it and the indigo action give it a spine */
+/* waive theme-motion: the client brief requires motion; the photograph settles once, rules draw once, the shop button leans toward the pointer, all transform/clip-path and off under reduced motion */
+@import url("./tokens.css");
+@import url("./base.css");
+
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+body { font-size: 1.0625rem; line-height: 1.6; color: var(--color-ink-2); }
+h1, h2, h3, .wordmark, .say { font-family: var(--font-display); font-weight: 400; letter-spacing: var(--tracking-display); color: var(--color-ink); line-height: 1.04; overflow-wrap: break-word; min-width: 0; }
+a, button { touch-action: manipulation; }
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+
+.banner { background: var(--color-ink); color: var(--color-paper); font-size: var(--text-xs); text-align: center; padding: var(--space-xs) var(--gutter); }
+
+.bar { border-bottom: var(--rule-hair) solid var(--color-rule-ink); }
+.bar .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 72px; }
+.wordmark { font-size: var(--text-xl); text-decoration: none; white-space: nowrap; }
+.bar nav { display: flex; gap: var(--space-xl); font-size: var(--text-sm); font-weight: 500; }
+.bar nav a { text-decoration: none; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 var(--space-lg); background: var(--color-accent); color: var(--color-accent-ink); font: 600 var(--text-md)/1 var(--font-body); text-decoration: none; white-space: nowrap; user-select: none; -webkit-user-select: none; transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn:active { transform: scale(0.97); }
+.btn--line { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-ink); }
+.bar .btn { min-height: 44px; font-size: var(--text-sm); }
+.mag { display: inline-block; transition: transform 500ms var(--ease-out); will-change: transform; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--color-accent-2); }
+  .btn--line:hover { background: var(--color-ink); color: var(--color-paper); }
+  a:not(.btn):hover { color: var(--color-accent-2); }
+}
+
+/* Hero: photograph to the left bleed, head on the right */
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); min-height: calc(100svh - 108px); border-bottom: var(--rule-hair) solid var(--color-rule-ink); }
+.hero-photo { position: relative; overflow: clip; margin: 0; background: var(--color-paper-3); }
+.hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(0.88) contrast(0.96); }
+.hero-photo figcaption { position: absolute; left: var(--space-md); bottom: var(--space-md); background: var(--color-paper); padding: var(--space-2xs) var(--space-xs); font-size: var(--text-xs); color: var(--color-ink); }
+.hero-text { display: flex; flex-direction: column; justify-content: center; padding: var(--space-2xl) max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter))) var(--space-2xl) var(--space-3xl); }
+.hero h1 { font-size: clamp(3rem, 5.6vw, 5.75rem); max-width: 11ch; }
+.hero .rule { height: var(--rule-ink); background: var(--color-rule-ink); margin-top: var(--space-xl); transform-origin: left; max-width: 440px; }
+.hero .lead { font-size: var(--text-lead); color: var(--color-ink); max-width: 32ch; margin-top: var(--space-lg); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); align-items: center; }
+
+/* Two rooms */
+.rooms { padding-block: var(--section-gap-s); }
+.rooms .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: start; }
+.rooms h2 { font-size: var(--text-section); max-width: 14ch; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); margin-top: var(--space-2xl); }
+.pair div { border-top: var(--rule-ink) solid var(--color-rule-ink); padding-top: var(--space-md); }
+.pair h3 { font-size: var(--text-2xl); }
+.pair p { margin-top: var(--space-sm); max-width: 30ch; }
+.rooms figure { margin: 0; position: sticky; top: var(--space-xl); }
+.rooms img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: saturate(0.88) contrast(0.96); }
+.cap { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-xs); }
+
+/* Indigo band */
+.band { background: var(--color-accent); color: var(--color-accent-ink); padding-block: var(--space-4xl); }
+.band .say { color: var(--color-accent-ink); font-size: clamp(2.25rem, 4.6vw, 4.5rem); max-width: 20ch; }
+.band p { margin-top: var(--space-lg); max-width: 40ch; }
+
+/* Hours, ruled like a pattern book */
+.hours { padding-block: var(--section-gap-s); }
+.hours .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); }
+.hours h2 { font-size: var(--text-section); }
+.hours .side p { margin-top: var(--space-md); max-width: 30ch; }
+.week { list-style: none; margin: 0; padding: 0; border-top: var(--rule-ink) solid var(--color-rule-ink); }
+.week li { position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); padding: var(--space-md) var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--text-lg); color: var(--color-ink); isolation: isolate; }
+.week li span:last-child { font-family: var(--font-display); font-size: var(--text-xl); white-space: nowrap; }
+.week li::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-accent); transform: scaleX(0); transform-origin: left; transition: transform 700ms var(--ease-out); }
+.week li.today { color: var(--color-accent-ink); }
+.week li.today::before { transform: scaleX(1); }
+
+/* Visit */
+.visit { padding-block: 0 var(--section-gap-s); }
+.visit .container { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3xl); border-top: var(--rule-hair) solid var(--color-rule-ink); padding-top: var(--space-2xl); }
+.visit h2 { font-size: var(--text-section); }
+.visit address { font-style: normal; font-size: var(--text-xl); font-family: var(--font-display); color: var(--color-ink); line-height: 1.3; }
+.visit figure { margin: 0; }
+.visit figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; filter: saturate(0.88) contrast(0.96); }
+.visit .contact { margin-top: var(--space-lg); display: grid; gap: var(--space-2xs); overflow-wrap: anywhere; }
+
+.colophon { border-top: var(--rule-ink) solid var(--color-rule-ink); padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: var(--text-sm); }
+.colophon .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); }
+.colophon p + p { margin-top: var(--space-sm); }
+.colophon .credits { color: var(--color-muted); }
+
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.band a:focus-visible { outline-color: var(--color-accent-ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .js .hero-photo img { clip-path: inset(100% 0 0 0); transform: scale(1.1); animation: reveal 1300ms var(--ease-in-out) 100ms forwards; }
+  .js .hero h1, .js .hero .lead, .js .hero .actions { opacity: 0; transform: translateY(14px); animation: up 800ms var(--ease-out) 300ms forwards; }
+  .js .hero .lead { animation-delay: 420ms; } .js .hero .actions { animation-delay: 500ms; }
+  .js .hero .rule { transform: scaleX(0); animation: draw 900ms var(--ease-in-out) 380ms forwards; }
+  .js .pair div { clip-path: inset(0 100% 0 0); transition: clip-path 900ms var(--ease-in-out); }
+  .js .pair div + div { transition-delay: 120ms; }
+  .js .pair.in div { clip-path: inset(0 0 0 0); }
+  .js .week li { opacity: 0; transform: translateY(10px); transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); transition-delay: calc(var(--i, 0) * 45ms); }
+  .js .week.in li { opacity: 1; transform: none; }
+  .js .week li.today::before { transform: scaleX(0); transition-delay: 450ms; }
+  .js .week.in li.today::before { transform: scaleX(1); }
+}
+@media (prefers-reduced-motion: reduce) { .mag { transition: none; transform: none !important; } }
+@keyframes reveal { to { clip-path: inset(0 0 0 0); transform: scale(1); } }
+@keyframes up { to { opacity: 1; transform: none; } }
+@keyframes draw { to { transform: scaleX(1); } }
+
+@media (max-width: 960px) {
+  :root { --gutter: 24px; --section-gap-s: 88px; --space-4xl: 104px; }
+  .bar nav { display: none; }
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero-text { order: -1; padding: var(--space-xl) var(--gutter) var(--space-2xl); }
+  .hero-photo { aspect-ratio: 4 / 3; }
+  .rooms .container, .hours .container, .visit .container, .colophon .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .rooms figure { position: static; }
+  .rooms img { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 520px) {
+  .pair { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .actions .btn, .actions .mag { flex: 1 1 100%; }
+  .actions .mag .btn { width: 100%; }
+  .bar .btn { padding: 0 var(--space-md); }
+  .week li { font-size: var(--text-md); padding-inline: var(--space-xs); }
+  .week li span:last-child { font-size: var(--text-lg); }
+}
+</style>
+</head>
+<body>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Juliet Chilton.</div>
+
+<header class="bar"><div class="container">
+  <a class="wordmark" href="#top">Juliet Chilton</a>
+  <nav aria-label="Sections"><a href="#rooms">Flowers and interiors</a><a href="#hours">Opening hours</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn--line" href="tel:+441743358699">Call the shop</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <figure class="hero-photo">
+    <img src="img/p2.jpg" alt="Flowers and objects on a white window sill" width="1280" height="816" fetchpriority="high">
+    <figcaption>Stock photograph, not Juliet Chilton’s shop.</figcaption>
+  </figure>
+  <div class="hero-text">
+    <h1>Flowers and interiors on Wyle Cop</h1>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="lead">A florist and interiors shop in the Tudor Galleries, since 1992.</p>
+    <div class="actions">
+      <span class="mag"><a class="btn" href="https://julietchilton.co.uk/">Shop online</a></span>
+      <a class="btn btn--line" href="tel:+441743358699">Call 01743 358699</a>
+    </div>
+  </div>
+</section>
+
+<section class="rooms" id="rooms"><div class="container">
+  <div>
+    <h2>Two shops under one Tudor roof</h2>
+    <div class="pair">
+      <div><h3>Flowers</h3><p>Arranged on Wyle Cop for over 30 years.</p></div>
+      <div><h3>Interiors</h3><p>An interiors quarter alongside the flowers, for the rest of the home.</p></div>
+    </div>
+  </div>
+  <figure>
+    <img src="img/p4.jpg" alt="A warm living room with a sofa and lamps" width="853" height="1280" loading="lazy">
+    <figcaption class="cap">Stock photograph, not Juliet Chilton’s shop.</figcaption>
+  </figure>
+</div></section>
+
+<section class="band"><div class="container">
+  <p class="say">Juliet is a farmer too, with a herd of Aberdeen Angus.</p>
+  <p>Florist, shopkeeper and farmer: the shop has been hers for over 30 years.</p>
+</div></section>
+
+<section class="hours" id="hours"><div class="container">
+  <div class="side">
+    <h2>Opening hours</h2>
+    <p>Open seven days a week. Today is marked.</p>
+  </div>
+  <ul class="week">
+    <li style="--i:0" data-d="1"><span>Monday</span><span>10am to 4pm</span></li>
+    <li style="--i:1" data-d="2"><span>Tuesday</span><span>10am to 4pm</span></li>
+    <li style="--i:2" data-d="3"><span>Wednesday</span><span>10am to 4pm</span></li>
+    <li style="--i:3" data-d="4"><span>Thursday</span><span>10am to 4pm</span></li>
+    <li style="--i:4" data-d="5"><span>Friday</span><span>10am to 4pm</span></li>
+    <li style="--i:5" data-d="6"><span>Saturday</span><span>10am to 5pm</span></li>
+    <li style="--i:6" data-d="0"><span>Sunday</span><span>11am to 4pm</span></li>
+  </ul>
+</div></section>
+
+<section class="visit" id="visit"><div class="container">
+  <h2>Visit the shop</h2>
+  <div>
+    <address>Tudor Galleries<br>69 Wyle Cop<br>Shrewsbury SY1 1UX</address>
+    <div class="contact">
+      <a href="tel:+441743358699">01743 358699</a>
+      <a href="mailto:juliet@julietchilton.co.uk">juliet@julietchilton.co.uk</a>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tudor+Galleries+69+Wyle+Cop+Shrewsbury+SY1+1UX">Get directions</a>
+    </div>
+  </div>
+  <figure>
+    <img src="img/p5.jpg" alt="A bright white room with a sofa and cupboard" width="1280" height="970" loading="lazy">
+    <figcaption class="cap">Stock photograph, not Juliet Chilton’s shop.</figcaption>
+  </figure>
+</div></section>
+</main>
+
+<footer class="colophon"><div class="container">
+  <p class="wordmark">Juliet Chilton</p>
+  <div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Juliet Chilton; details are taken from the shop’s own site.</p>
+    <p class="credits">Photos from Pixabay and not of the shop: <a href="https://pixabay.com/photos/white-window-glass-shield-frame-2563976/">StockSnap</a>, <a href="https://pixabay.com/photos/cozy-living-room-rustic-interior-10505991/">ahmetyuksek</a>, <a href="https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/">manbob86</a>.</p>
+  </div>
+</div></footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const wd = new Intl.DateTimeFormat('en-GB', { weekday: 'short', timeZone: 'Europe/London' }).format(new Date());
+  const row = document.querySelector(`.week li[data-d="${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(wd)}"]`);
+  if (row) { row.classList.add('today'); row.setAttribute('aria-current', 'date'); }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.pair, .week').forEach(el => io.observe(el));
+  // the shop button leans toward a fine pointer, and settles back
+  if (!reduce && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.mag').forEach(m => {
+      m.addEventListener('pointermove', e => {
+        const r = m.getBoundingClientRect();
+        m.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.18}px, ${(e.clientY - r.top - r.height / 2) * 0.28}px)`;
+      });
+      m.addEventListener('pointerleave', () => { m.style.transform = ''; });
+    });
+  }
+})();
+</script>
+</body>
+</html>
