@@ -129,5 +129,57 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Preview: https://outreach.lolcorp.co.uk/previews/juliet-chilton/
 - Status: preview built, draft ready
 
+## Run 3: 2026-12-03, Guest houses and B&Bs, Whitby (North Yorkshire)
+
+**Checked:** Argyle House, Abbotsleigh of Whitby, Riviera Guesthouse, Lavinia House, Haven Crest, Beaches Guest House, Ellie's Guest House. None of the pages checked said "no solicitations".
+
+**Left out:**
+- beachesguesthouse.co.uk is a different Beaches Guest House, in Southend-on-Sea.
+- Ellie's Guest House: the site returned 403 to the checker.
+
+### 1. Argyle House, 18 Hudson Street
+- Website: https://argyle-house.co.uk/
+- Found:
+  - 11 menu and footer links return "page not found" (404), including Rooms, About Us, Location and the booking page.
+  - At phone width the page is 395px wider than the screen.
+  - Footer says "© Argyle House, WHITBY UK 2011-20". The phone number isn't tap-to-call.
+- Contact: email only (bill@argyle-house.co.uk), phone 01947 821877.
+- Preview: https://outreach.lolcorp.co.uk/previews/argyle-house-whitby/
+- Status: preview built, draft ready (email only, so it's for the user)
+
+### 2. Abbotsleigh of Whitby, 5 Argyle Road
+- Website: https://abbotsleighofwhitby.co.uk/
+- Found:
+  - Footer says "Copyright © 2023". The logo and banner images were refused (403) to the checker, so they may not load for some visitors (not confirmed).
+  - No contact form; contact page lists phone and email.
+- Contact: bookings@abbotsleighofwhitby.co.uk, 01947 601118.
+- Preview: https://outreach.lolcorp.co.uk/previews/abbotsleigh-whitby/
+- Status: preview built, draft ready (email only, so it's for the user)
+
+### 3. Riviera Guesthouse, 4 Crescent Terrace
+- Website: https://rivierawhitby.com/
+- Found:
+  - The site is in reasonable shape; no broken links found. Contact form has a CAPTCHA.
+- Contact page: https://rivierawhitby.com/contact/ (or info@rivierawhitby.com)
+- Preview: https://outreach.lolcorp.co.uk/previews/riviera-whitby/
+- Status: preview built, draft ready (CAPTCHA, so it's for the user)
+
+### 4. Lavinia House, top of the Khyber Pass
+- Website: https://laviniahouse.co.uk/
+- Found:
+  - Shared hotel template ("Hotel Website Powered by Queensborough"). No contact form; no street address found on the contact page.
+- Contact: info@laviniahouse.co.uk, 01947 602945.
+- Preview: https://outreach.lolcorp.co.uk/previews/lavinia-house-whitby/
+- Status: preview built, draft ready (email only, so it's for the user)
+
+### 5. Haven Crest Guest House, 137 Upgang Lane
+- Website: https://havencrest.co.uk/
+- Found:
+  - The menu item reads "TERMS AND CONDITONS" (misspelt); footer says "All Right Reserved".
+  - Shared hotel template; the hero shows "WELCOME TO" followed by a loading placeholder. No contact form.
+- Contact: enquiries@havencrest.co.uk, 01947 605187.
+- Preview: https://outreach.lolcorp.co.uk/previews/haven-crest-whitby/
+- Status: preview built, draft ready (email only, so it's for the user)
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.
