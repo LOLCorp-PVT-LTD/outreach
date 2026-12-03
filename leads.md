@@ -29,8 +29,8 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - Phone number 01539 727864 is shown, but there's no tap-to-call link on the homepage.
   - Contact form is on the homepage and has a CAPTCHA.
 - Contact page: https://www.igniteheatingservice.co.uk/#contact
-- Preview: https://outreach.lolcorp.co.uk/previews/ignite-heating-services/
-- Status: preview built, draft ready
+- Preview: removed 2026-12-03 at their request (was /previews/ignite-heating-services/)
+- Status: sent by the user; declined 2026-12-03 (Laura Eastham: happy with the current site, already at capacity, prefer word of mouth). DO NOT CONTACT.
 
 ### 3. Grant Bond Plumbing & Heating
 - Website: https://www.lake-district-plumber.co.uk/
@@ -128,3 +128,6 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact page: https://julietchilton.co.uk/pages/contact
 - Preview: https://outreach.lolcorp.co.uk/previews/juliet-chilton/
 - Status: preview built, draft ready
+
+## Do not contact
+- Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.
