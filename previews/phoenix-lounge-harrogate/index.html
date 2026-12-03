@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Phoenix Lounge, Harrogate | Concept preview</title>
+<meta name="description" content="A concept preview for The Phoenix Lounge, a hair and beauty salon on Prince Albert Row, Harrogate.">
+<meta name="theme-color" content="#f3e7e2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Treatment Room · genre: editorial · theme: custom (smoke rose, charcoal, ember) · job: call reception to book · draw: manual
+ * hero: hairline display head on smoke beside a tall portrait that rises · nav: smoke bar · footer: ember mark · imagery: photographs (Pixabay stand-ins) · signature: the four sides of the lounge pinned, each treatment wiping up over the last
+ * axes: light/hairline-display/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, six team names; one hover list, not six cards */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-smoke: #f3e7e2; --color-smoke-2: #e8d6cf; --color-ink: #1d1a1a; --color-ink-2: #463d3b; --color-muted: #7a6d69; --color-rule: #d8c3ba;
+  --color-ember: #c2441c; --color-ember-ink: #fff6f1; --color-char: #1d1a1a; --color-char-ink: #f3e7e2; --color-focus: #c2441c;
+  --font-display: "Italiana", ui-serif, Georgia, serif; --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --container: 1340px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-smoke); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-ink); line-height: 0.98; letter-spacing: -0.01em; }
+.banner { background: var(--color-char); color: var(--color-char-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-ember); color: var(--color-ember-ink); border-radius: 999px; }
+.btn--line { color: var(--color-ink); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-char); color: var(--color-char-ink); } .btn--line:hover { background: var(--color-char); color: var(--color-char-ink); box-shadow: none; } a:not(.btn):hover { color: var(--color-ember); } }
+.logo { font-family: var(--font-display); font-size: 1.625rem; color: var(--color-ink); }
+.hero { padding-block: var(--space-lg) var(--space-2xl); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: end; }
+.hero h1 { font-size: clamp(3.5rem, 9.4vw, 10rem); max-width: 8ch; }
+.hero p.lede { font-size: 1.1875rem; max-width: 32ch; margin-top: var(--space-xl); }
+.portrait { height: min(76svh, 680px); overflow: clip; box-shadow: calc(-1 * var(--space-lg)) var(--space-lg) 0 var(--color-ember); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; }
+.hero .cap { margin-top: var(--space-xs); text-align: right; }
+.intro { padding-block: var(--space-4xl) var(--space-3xl); }
+.intro p.big { font-family: var(--font-display); font-size: clamp(2.25rem, 4.6vw, 4.75rem); line-height: 1.05; color: var(--color-ink); max-width: 22ch; }
+.room { background: var(--color-char); color: var(--color-char-ink); }
+.room .inner { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; padding: var(--space-3xl) var(--gutter); max-width: var(--container); margin-inline: auto; }
+.room h2 { color: var(--color-char-ink); font-size: clamp(2.75rem, 5.4vw, 5.5rem); }
+.room .side p { margin-top: var(--space-lg); max-width: 30ch; color: color-mix(in srgb, var(--color-char-ink) 80%, transparent); }
+.panels { position: relative; aspect-ratio: 5 / 4; }
+.panel { position: absolute; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--color-smoke); color: var(--color-ink); }
+.panel figure { overflow: clip; }
+.panel img { width: 100%; height: 100%; object-fit: cover; }
+.panel .t { padding: var(--space-xl); display: flex; flex-direction: column; justify-content: flex-end; gap: var(--space-md); }
+.panel h3 { font-size: clamp(2rem, 3.2vw, 3rem); }
+.panel:nth-child(2) { background: var(--color-smoke-2); }
+.panel:nth-child(3) { background: var(--color-ember); color: var(--color-ember-ink); }
+.panel:nth-child(3) h3 { color: var(--color-ember-ink); }
+.panel:nth-child(4) { background: var(--color-char-ink); }
+.team { padding-block: var(--space-4xl) var(--space-3xl); }
+.team .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); }
+.team h2 { font-size: clamp(2.5rem, 4.6vw, 4.5rem); }
+.names { list-style: none; padding: 0; border-top: 1px solid var(--color-ink); }
+.names li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-lg); align-items: baseline; padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); }
+.names h3 { font-size: clamp(1.75rem, 3.4vw, 3rem); transition: transform 300ms var(--ease-out), color 200ms var(--ease-out); }
+.names span { font-size: 0.9375rem; color: var(--color-muted); text-align: right; }
+@media (hover: hover) and (pointer: fine) { .names li:hover h3 { transform: translateX(12px); color: var(--color-ember); } }
+.policy { background: var(--color-smoke-2); padding-block: var(--space-2xl); }
+.policy p { max-width: 62ch; }
+.policy b { color: var(--color-ink); font-weight: 600; }
+.contact { padding-block: var(--space-3xl); }
+.contact h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.contact dl { border-top: 1px solid var(--color-ink); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
+footer { background: var(--color-char); color: color-mix(in srgb, var(--color-char-ink) 72%, transparent); }
+footer .bigmark { font-family: var(--font-display); color: var(--color-ember-ink); font-size: clamp(3rem, 12.8vw, 13rem); }
+footer a:focus-visible { outline-color: var(--color-char-ink); }
+[data-intro] { --intro-bg: var(--color-smoke); --intro-ink: var(--color-ember); }
+.intro-word { font-family: var(--font-display); font-size: clamp(3rem, 9vw, 8rem); }
+body { --cursor: var(--color-smoke); --progress: var(--color-ember); }
+@media (max-width: 960px) {
+  .hero .container, .room .inner, .team .container { grid-template-columns: minmax(0, 1fr); }
+  .portrait { height: min(64svh, 520px); }
+  .room .inner { min-height: 0; padding-block: var(--space-2xl); }
+  .panels { aspect-ratio: auto; display: grid; gap: var(--space-md); }
+  .panel { position: relative; }
+  .panel figure { aspect-ratio: 3 / 4; }
+  .intro, .team { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) { .panel { grid-template-columns: minmax(0, 1fr); } .panel figure { aspect-ratio: 4 / 3; } .panel .t { padding: var(--space-lg); } .names li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); } .names span { text-align: left; } footer .bigmark { font-size: 19vw; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>The Phoenix Lounge</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of The Phoenix Lounge.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">The Phoenix Lounge</a>
+  <nav aria-label="Sections"><a href="#treatments">Treatments</a><a href="#team">Team</a><a href="#contact">Book</a></nav>
+  <a class="btn" href="tel:+441423522530">Call<span class="hide-s">&nbsp;01423 522530</span></a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="container" data-hero>
+  <div>
+    <h1 data-split="lines">Hair and beauty on Prince Albert Row</h1>
+    <p class="lede" data-reveal="up">A relaxed, air-conditioned salon in the heart of Harrogate, with bespoke colour, hair-up styles and extensions.</p>
+    <div class="actions" data-reveal="up" data-stagger>
+      <a class="btn" data-magnetic href="tel:+441423522530">Call to book</a>
+      <a class="btn btn--line" href="#treatments">See treatments</a>
+    </div>
+  </div>
+  <div data-reveal="up">
+    <div class="portrait"><img data-parallax="5" src="img/p3.jpg" alt="The back of a woman’s head showing a braided brunette updo" width="855" height="1280" fetchpriority="high"></div>
+    <p class="cap">Stock photograph</p>
+  </div>
+</div></section>
+<section class="intro"><div class="container">
+  <p class="big" data-split="words" data-scrub>From the moment you arrive, the aim is simple: you leave looking and feeling your best.</p>
+</div></section>
+<section class="room" id="treatments" data-stack>
+  <div class="inner">
+    <div class="side">
+      <h2 data-split="lines">Four ways to be looked after</h2>
+      <p>Hair stylists and two experienced beauty therapists under one roof.</p>
+    </div>
+    <div class="panels">
+      <article class="panel" data-stack-item><figure><img src="img/p0.jpg" alt="A stylist at work in a dim, moody salon" width="1280" height="853" loading="lazy"></figure><div class="t"><h3>Colour and cutting</h3><p>Balayage, ombre and fashion toning, with Olaplex and Kerastraight.</p></div></article>
+      <article class="panel" data-stack-item><figure><img src="img/p4.jpg" alt="Long hair with bright multicoloured lengths" width="906" height="1280" loading="lazy"></figure><div class="t"><h3>Extensions</h3><p>The highest quality Russian and Mongolian hair, fitted in the salon.</p></div></article>
+      <article class="panel" data-stack-item><figure><img src="img/p2.jpg" alt="A bride in a white dress outdoors" width="854" height="1280" loading="lazy"></figure><div class="t"><h3>Bridal</h3><p>Wedding packages with bridal hair and make-up.</p></div></article>
+      <article class="panel" data-stack-item><figure><img src="img/p6.jpg" alt="A woman relaxing during a facial treatment" width="853" height="1280" loading="lazy"></figure><div class="t"><h3>The Ottoman Rooms</h3><p>Skincare and beauty with Samantha Şentürk, who has over 30 years’ experience.</p></div></article>
+    </div>
+  </div>
+</section>
+<section class="team" id="team"><div class="container">
+  <h2 data-split="lines">Meet the team</h2>
+  <ul class="names" data-reveal="up" data-stagger>
+    <li data-hover-img="img/p1.jpg"><h3>Becky</h3><span>Salon director and manager</span></li>
+    <li data-hover-img="img/p1.jpg"><h3>Alex</h3><span>Stylist</span></li>
+    <li data-hover-img="img/p1.jpg"><h3>Izzy</h3><span>Graduate stylist</span></li>
+    <li data-hover-img="img/p1.jpg"><h3>Ruby</h3><span>First year apprentice</span></li>
+    <li data-hover-img="img/p1.jpg"><h3>Jessica Bailey</h3><span>Self-employed hairstylist</span></li>
+    <li data-hover-img="img/p1.jpg"><h3>Caroline</h3><span>Self-employed hairdresser</span></li>
+  </ul>
+</div></section>
+<section class="policy"><div class="container">
+  <p data-reveal="up"><b>Cancellations:</b> please give 48 hours’ notice. Later cancellations are charged 50% of the service, and no-shows 100%.</p>
+</div></section>
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Come and find us</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Address</dt><dd>Prince Albert Row, 73 Station Parade, Harrogate HG1 1ST</dd>
+      <dt>Reception</dt><dd><a href="tel:+441423522530">01423 522530</a></dd>
+      <dt>Closed</dt><dd>Mondays, Sundays and bank holidays</dd>
+    </dl>
+    <div class="actions"><a class="btn" data-magnetic href="tel:+441423522530">Call reception</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Phoenix</p>
+  <div class="cols">
+    <p>The Phoenix Lounge, Harrogate.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of The Phoenix Lounge; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not of The Phoenix Lounge: <a href="https://pixabay.com/photos/hair-hairstyle-brunette-woman-4657887/">7760815</a>, <a href="https://pixabay.com/photos/barber-shop-job-work-iranian-6797761/">mostafa_meraji</a>, <a href="https://pixabay.com/photos/fashion-lovely-model-charm-woman-3075766/">arinaivano</a>, <a href="https://pixabay.com/photos/woman-portrait-vietnamese-white-10320402/">Marvols</a>, <a href="https://pixabay.com/photos/spa-woman-facial-beauty-salon-4481538/">OlyaLole</a>, <a href="https://pixabay.com/photos/beauty-salon-barber-nail-salon-4043096/">Sunriseforever</a>.</p>
+    </div>
+  </div>
+</div></footer>
+</body>
+</html>

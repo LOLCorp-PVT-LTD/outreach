@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>BeBaBo Hair Salon, Harrogate | Concept preview</title>
+<meta name="description" content="A concept preview for BeBaBo, a Harrogate hair salon at the White Hart Hotel, known for master colour expertise.">
+<meta name="theme-color" content="#141113">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Swatch Book · genre: editorial · theme: custom (salon black, champagne, copper and rose swatches) · job: book online or call · draw: manual
+ * hero: Bodoni head over a full-bleed colour photograph · nav: transparent bar · footer: champagne mark · imagery: photographs (Pixabay stand-ins) · signature: a pinned colour scene, the whole field changing shade as each part of the craft scrolls past
+ * axes: dark/didone/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · weakest: E, the site says little beyond colour; carried by their own clients' words */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity, clip-path and colour, off under reduced motion */
+:root {
+  color-scheme: dark;
+  --color-black: #141113; --color-black-2: #211c1f; --color-champ: #efe4d2; --color-champ-2: #c9bba5; --color-muted: #9d9184; --color-rule: #3a3236;
+  --color-copper: #9c4520; --color-rose: #b8606f; --color-plum: #4a2a3a; --color-focus: #efe4d2;
+  --font-display: "Bodoni Moda", ui-serif, Georgia, serif; --font-body: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --container: 1340px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-black); color: var(--color-champ-2); font: 400 1rem/1.65 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-champ); line-height: 0.95; letter-spacing: -0.02em; }
+.banner { background: var(--color-champ); color: var(--color-black); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-champ); color: var(--color-black); }
+.btn--line { color: var(--color-champ); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-copper); color: var(--color-champ); } .btn--line:hover { background: var(--color-champ); color: var(--color-black); box-shadow: none; } a:not(.btn):hover { color: var(--color-champ); } }
+.hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; overflow: clip; isolation: isolate; }
+.hero-img { position: absolute; inset: 0; z-index: -2; overflow: clip; }
+.hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 30%; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--color-black) 8%, color-mix(in srgb, var(--color-black) 60%, transparent) 50%, color-mix(in srgb, var(--color-black) 15%, transparent)); }
+.logo { font-family: var(--font-display); font-size: 1.625rem; color: var(--color-champ); }
+.hero-body { margin-top: auto; padding-bottom: var(--space-2xl); }
+.hero h1 { font-size: clamp(3.25rem, 9vw, 9.5rem); max-width: 9ch; }
+.hero p.lede { font-size: 1.1875rem; max-width: 32ch; margin-top: var(--space-lg); color: var(--color-champ); }
+.hero .cap { position: absolute; right: var(--gutter); bottom: var(--space-lg); }
+.shade { transition: background-color 700ms var(--ease-out); background: var(--color-black-2); }
+.shade[data-tone="1"] { background: var(--color-copper); } .shade[data-tone="2"] { background: var(--color-plum); } .shade[data-tone="3"] { background: var(--color-black-2); }
+.shade .container { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); }
+.shade .word { position: sticky; top: 0; height: 100svh; display: flex; align-items: center; }
+.shade .word p { font-family: var(--font-display); font-size: clamp(4rem, 12vw, 12rem); line-height: 0.85; color: var(--color-champ); letter-spacing: -0.04em; }
+.steps { list-style: none; padding: 0; }
+.step { min-height: 90svh; display: flex; flex-direction: column; justify-content: center; gap: var(--space-lg); padding-block: var(--space-2xl); }
+.step figure { overflow: clip; aspect-ratio: 4 / 3; }
+.step img { width: 100%; height: 100%; object-fit: cover; }
+.step h3 { font-size: clamp(2rem, 3.4vw, 3.25rem); }
+.step p { max-width: 34ch; color: var(--color-champ); }
+.words { padding-block: var(--space-4xl) var(--space-3xl); }
+.words blockquote { font-family: var(--font-display); font-size: clamp(2rem, 4.4vw, 4.5rem); line-height: 1.06; color: var(--color-champ); max-width: 22ch; }
+.words .who { margin-top: var(--space-lg); color: var(--color-muted); }
+.ticker { border-block: 1px solid var(--color-rule); padding-block: var(--space-md); font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.5rem); color: var(--color-champ); }
+.ticker span { padding-inline: var(--space-xl); white-space: nowrap; }
+.ticker span:nth-child(odd) { color: var(--color-copper); }
+.visit { padding-block: var(--space-3xl); }
+.visit .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.visit h2 { font-size: clamp(2.5rem, 5vw, 5rem); }
+.visit .side p { margin-top: var(--space-lg); max-width: 30ch; }
+.hours { display: grid; grid-template-columns: minmax(0, 1fr) auto; border-top: 1px solid var(--color-champ-2); }
+.hours dt, .hours dd { margin: 0; padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); font-size: 1.0625rem; color: var(--color-champ); }
+.hours dd { text-align: right; }
+.hours .today { color: var(--color-copper); }
+.contact { background: var(--color-champ); color: var(--color-black); padding-block: var(--space-3xl); }
+.contact h2 { color: var(--color-black); font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.contact dl { border-top: 1px solid var(--color-black); }
+.contact dt, .contact dd { border-bottom-color: var(--color-champ-2); }
+.contact .btn { background: var(--color-black); color: var(--color-champ); }
+.contact .btn--line { background: transparent; color: var(--color-black); }
+.contact a:focus-visible { outline-color: var(--color-copper); }
+footer { color: var(--color-muted); }
+footer .bigmark { font-family: var(--font-display); color: var(--color-champ); font-size: clamp(3rem, 17vw, 17rem); letter-spacing: -0.04em; }
+[data-intro] { --intro-bg: var(--color-black); --intro-ink: var(--color-champ); }
+.intro-word { font-family: var(--font-display); font-size: clamp(3rem, 10vw, 9rem); }
+body { --cursor: var(--color-champ); --progress: var(--color-copper); }
+@media (max-width: 960px) {
+  .shade .container, .visit .container { grid-template-columns: minmax(0, 1fr); }
+  .shade .word { position: static; height: auto; padding-top: var(--space-2xl); }
+  .step { min-height: 0; }
+  .words { padding-block: var(--space-3xl); }
+}
+@media (max-width: 560px) { .hero h1 { font-size: clamp(3rem, 15vw, 4.25rem); } footer .bigmark { font-size: 24vw; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>BeBaBo</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of BeBaBo Hair Salon.</div>
+<main id="top">
+<section class="hero">
+  <div class="hero-img"><img data-parallax="6" src="img/p2.jpg" alt="A stylist checking soft blonde colour on a client’s hair" width="1280" height="853" fetchpriority="high"></div>
+  <header class="top"><div class="container">
+    <a class="logo" href="#top">BeBaBo</a>
+    <nav aria-label="Sections"><a href="#colour">Colour</a><a href="#visit">Visit</a><a href="#contact">Book</a></nav>
+    <a class="btn" href="tel:+441423500660">Call<span class="hide-s">&nbsp;01423 500660</span></a>
+  </div></header>
+  <div class="container hero-body" data-hero>
+    <h1 data-split="lines">Harrogate’s home for colour</h1>
+    <p class="lede" data-reveal="up">Master colour expertise and tailored hair design, inside the White Hart Hotel.</p>
+    <div class="actions" data-reveal="up" data-stagger>
+      <a class="btn" data-magnetic href="#contact">Book online</a>
+      <a class="btn btn--line" href="#colour">See the craft</a>
+    </div>
+  </div>
+  <span class="cap">Stock photograph</span>
+</section>
+<div class="ticker" data-marquee="40" aria-hidden="true"><p><span>Master colour</span><span>Tailored design</span><span>Cutting</span><span>Restyling</span><span>Master colour</span><span>Tailored design</span><span>Cutting</span><span>Restyling</span></p></div>
+<section class="shade" id="colour" data-tone="0"><div class="container">
+  <div class="word" aria-hidden="true"><p>Colour,<br>cut,<br>care</p></div>
+  <ol class="steps">
+    <li class="step" data-t="1"><figure data-reveal="clip"><img src="img/p1.jpg" alt="A colour bowl and brush on a wooden counter" width="1280" height="853" loading="lazy"></figure><h3>Master colour</h3><p>Colour is what BeBaBo is known for in Harrogate.</p></li>
+    <li class="step" data-t="2"><figure data-reveal="clip"><img src="img/p3.jpg" alt="Bright pink hair caught in motion" width="1280" height="850" loading="lazy"></figure><h3>Tailored design</h3><p>Every look is designed around you, never cut and go.</p></li>
+    <li class="step" data-t="3"><figure data-reveal="clip"><img src="img/p6.jpg" alt="A stylist cutting hair with a comb and scissors" width="1280" height="853" loading="lazy"></figure><h3>The cut</h3><p>Restyles, trims and everything in between.</p></li>
+  </ol>
+</div></section>
+<section class="words"><div class="container">
+  <blockquote data-split="words" data-scrub>“I felt that I was listened to and treated as an individual. A great cut.”</blockquote>
+  <p class="who" data-reveal="up">Shirley Ward, a Google review shown on BeBaBo’s site</p>
+</div></section>
+<section class="visit" id="visit"><div class="container">
+  <div class="side">
+    <h2 data-split="lines">Find us at the White Hart</h2>
+    <p>Cold Bath Road, Harrogate HG2 0NF.</p>
+  </div>
+  <dl class="hours" data-reveal="up" data-hours>
+    <dt data-d="1">Monday</dt><dd data-d="1">Closed</dd>
+    <dt data-d="2">Tuesday</dt><dd data-d="2">9am to 5.30pm</dd>
+    <dt data-d="3">Wednesday</dt><dd data-d="3">9am to 5.30pm</dd>
+    <dt data-d="4">Thursday</dt><dd data-d="4">9am to 5.30pm</dd>
+    <dt data-d="5">Friday</dt><dd data-d="5">9am to 5.30pm</dd>
+    <dt data-d="6">Saturday</dt><dd data-d="6">8.30am to 5pm</dd>
+    <dt data-d="0">Sunday</dt><dd data-d="0">Closed</dd>
+  </dl>
+</div></section>
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Book your appointment</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+441423500660">01423 500660</a></dd>
+      <dt>Email</dt><dd><a href="mailto:shop@bebabo.co.uk">shop@bebabo.co.uk</a></dd>
+      <dt>Salon</dt><dd>White Hart Hotel, Cold Bath Road, Harrogate HG2 0NF</dd>
+    </dl>
+    <div class="actions">
+      <a class="btn" data-magnetic href="tel:+441423500660">Call to book</a>
+      <a class="btn btn--line" href="mailto:shop@bebabo.co.uk">Email us</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">BeBaBo</p>
+  <div class="cols">
+    <p>BeBaBo Hair Salon, Harrogate.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of BeBaBo; details and the review are taken from its own site.</p>
+      <p>Photos from Pixabay, not of BeBaBo: <a href="https://pixabay.com/photos/hairdresser-maintenance-hair-4682949/">Engin_Akyurt</a>, <a href="https://pixabay.com/photos/brush-comb-hair-color-care-5965371/">Bru-nO</a>, <a href="https://pixabay.com/photos/pink-hair-hairstyle-woman-makeup-1450045/">Stuchy</a>, <a href="https://pixabay.com/photos/haircut-hair-cut-beauty-salon-comb-83428/">kaleido-dp</a>.</p>
+    </div>
+  </div>
+</div></footer>
+<script>
+(() => {
+  const d = new Date().getDay(); document.querySelectorAll('[data-hours] [data-d="' + d + '"]').forEach(e => e.classList.add('today'));
+  const sec = document.querySelector('.shade'), steps = document.querySelectorAll('.step');
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) sec.dataset.tone = e.target.dataset.t; }), { rootMargin: '-45% 0px -45% 0px' });
+  steps.forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

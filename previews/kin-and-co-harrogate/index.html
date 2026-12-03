@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Kin &amp; Co Hairdressing, Harrogate | Concept preview</title>
+<meta name="description" content="A concept preview for Kin & Co Hairdressing on Westmoreland Street, Harrogate.">
+<meta name="theme-color" content="#efe9df">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Week Planner · genre: editorial · theme: custom (oat, terracotta, ink) · job: call to book · draw: manual
+ * hero: wide geometric head over a photo band of friends · nav: oat bar · footer: terracotta mark · imagery: photographs (Pixabay stand-ins) · signature: the opening week drawn as six bars, today raised and lit, with an open-now line worked out live
+ * axes: light/wide-grotesk/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S4 R5 V5 · weakest: E, the site is sparse; the hours, the street and the hashtag carry the page */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-oat: #efe9df; --color-oat-2: #e3dacb; --color-ink: #1f1b18; --color-ink-2: #48403a; --color-muted: #776c62; --color-rule: #d3c7b4;
+  --color-terra: #b4532f; --color-terra-ink: #fff7f0; --color-focus: #b4532f;
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif; --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --container: 1320px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-oat); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 800; color: var(--color-ink); line-height: 0.92; letter-spacing: -0.035em; }
+.banner { background: var(--color-ink); color: var(--color-oat); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-terra); color: var(--color-terra-ink); border-radius: 14px; }
+.btn--line { color: var(--color-ink); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-ink); color: var(--color-oat); } .btn--line:hover { background: var(--color-ink); color: var(--color-oat); box-shadow: none; } a:not(.btn):hover { color: var(--color-terra); } }
+.logo { font-family: var(--font-display); font-weight: 800; font-size: 1.375rem; color: var(--color-ink); letter-spacing: -0.03em; }
+.hero { padding-top: var(--space-xl); }
+.hero h1 { font-size: clamp(3.5rem, 12.4vw, 13rem); }
+.hero-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-xl); margin-top: var(--space-xl); }
+.hero-row p { font-size: 1.1875rem; max-width: 34ch; }
+.hero-row .actions { margin-top: 0; }
+.band { margin-top: var(--space-2xl); overflow: clip; border-radius: 28px 28px 0 0; height: min(52svh, 520px); }
+.band img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.band + .cap { padding: var(--space-xs) var(--gutter); }
+.tag { background: var(--color-terra); color: var(--color-terra-ink); padding-block: var(--space-md); font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.5rem); }
+.tag span { padding-inline: var(--space-xl); white-space: nowrap; }
+.week { padding-block: var(--space-4xl) var(--space-3xl); }
+.week .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-lg); margin-bottom: var(--space-2xl); }
+.week h2 { font-size: clamp(2.5rem, 5.6vw, 5.5rem); max-width: 10ch; }
+.status { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 2vw, 1.75rem); color: var(--color-terra); }
+.bars { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-sm); align-items: end; height: 420px; }
+.bars li { --h: 70%; height: var(--h); background: var(--color-oat-2); border-radius: 18px 18px 6px 6px; padding: var(--space-md); display: flex; flex-direction: column; justify-content: space-between; transform-origin: bottom; }
+.bars b { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.25rem, 2.2vw, 2rem); color: var(--color-ink); letter-spacing: -0.03em; }
+.bars span { font-size: 0.9375rem; color: var(--color-ink-2); }
+.bars li.today { background: var(--color-ink); }
+.bars li.today b, .bars li.today span { color: var(--color-oat); }
+.bars + p { margin-top: var(--space-lg); color: var(--color-muted); font-size: 0.9375rem; }
+.chair { padding-bottom: var(--space-3xl); }
+.chair .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; }
+.chair figure { overflow: clip; border-radius: 28px; aspect-ratio: 5 / 4; }
+.chair figure img { width: 100%; height: 100%; object-fit: cover; }
+.chair p.big { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 3.6vw, 3.5rem); line-height: 1; color: var(--color-ink); letter-spacing: -0.03em; }
+.chair p.big + p { margin-top: var(--space-lg); max-width: 32ch; }
+.contact { background: var(--color-oat-2); padding-block: var(--space-3xl); }
+.contact h2 { font-size: clamp(2.5rem, 5vw, 5rem); }
+.contact dl { border-top: 1px solid var(--color-ink); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
+footer { background: var(--color-ink); color: color-mix(in srgb, var(--color-oat) 70%, transparent); }
+footer .bigmark { font-family: var(--font-display); font-weight: 800; color: var(--color-terra); font-size: clamp(3rem, 18vw, 18rem); letter-spacing: -0.05em; }
+footer a:focus-visible { outline-color: var(--color-oat); }
+[data-intro] { --intro-bg: var(--color-terra); --intro-ink: var(--color-terra-ink); }
+.intro-word { font-family: var(--font-display); font-weight: 800; font-size: clamp(3rem, 10vw, 9rem); letter-spacing: -0.04em; }
+body { --cursor: var(--color-oat); --progress: var(--color-terra); }
+@media (prefers-reduced-motion: no-preference) { .js .bars li { transition: transform 700ms var(--ease-out); } .js.m-on .bars:not(.in) li { transform: scaleY(0.2); } }
+@media (max-width: 960px) { .chair .container { grid-template-columns: minmax(0, 1fr); } .week { padding-block: var(--space-3xl); } }
+@media (max-width: 720px) {
+  .bars { grid-template-columns: minmax(0, 1fr); height: auto; gap: var(--space-xs); }
+  .bars li { height: auto; flex-direction: row; align-items: baseline; border-radius: 12px; width: var(--h); min-width: 62%; transform-origin: left; }
+}
+@media (max-width: 560px) { .hero h1 { font-size: 17vw; } footer .bigmark { font-size: 26vw; } .band { border-radius: 18px 18px 0 0; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Kin &amp; Co</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Kin &amp; Co Hairdressing.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">Kin &amp; Co</a>
+  <nav aria-label="Sections"><a href="#hours">Hours</a><a href="#contact">Find us</a></nav>
+  <a class="btn" href="tel:+441423541203">Call<span class="hide-s">&nbsp;01423 541203</span></a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="container" data-hero>
+  <h1 data-split="lines">Kin &amp; Co</h1>
+  <div class="hero-row">
+    <p data-reveal="up">Hairdressing on Westmoreland Street, Harrogate. Late nights on Wednesdays and Thursdays.</p>
+    <div class="actions" data-reveal="up" data-stagger>
+      <a class="btn" data-magnetic href="tel:+441423541203">Call to book</a>
+      <a class="btn btn--line" href="#hours">Opening hours</a>
+    </div>
+  </div>
+</div>
+<div class="container"><div class="band" data-reveal="clip"><img data-parallax="5" src="img/p6.jpg" alt="Three friends with natural curly hair smiling together" width="1280" height="854" fetchpriority="high"></div><p class="cap">Stock photograph</p></div>
+</section>
+<div class="tag" data-marquee="34" aria-label="Instagram hashtag"><p><span>#kinandcohair</span><span>@kinandcohair</span><span>#kinandcohair</span><span>@kinandcohair</span><span>#kinandcohair</span><span>@kinandcohair</span></p></div>
+<section class="week" id="hours"><div class="container">
+  <div class="head">
+    <h2 data-split="lines">Six days a week</h2>
+    <p class="status" data-status aria-live="polite">Closed on Sundays</p>
+  </div>
+  <ol class="bars" data-bars>
+    <li data-d="1" data-o="9" data-c="17.5" style="--h: 72%"><b>Mon</b><span>9am to 5.30pm</span></li>
+    <li data-d="2" data-o="9" data-c="17.5" style="--h: 72%"><b>Tue</b><span>9am to 5.30pm</span></li>
+    <li data-d="3" data-o="9" data-c="18.5" style="--h: 84%"><b>Wed</b><span>9am to 6.30pm</span></li>
+    <li data-d="4" data-o="9" data-c="19.5" style="--h: 100%"><b>Thu</b><span>9am to 7.30pm</span></li>
+    <li data-d="5" data-o="9" data-c="17" style="--h: 66%"><b>Fri</b><span>9am to 5pm</span></li>
+    <li data-d="6" data-o="9" data-c="17" style="--h: 66%"><b>Sat</b><span>9am to 5pm</span></li>
+  </ol>
+  <p>Closed on Sundays. Call the salon to book.</p>
+</div></section>
+<section class="chair"><div class="container">
+  <figure data-reveal="clip"><img data-parallax="4" src="img/p1.jpg" alt="A stylist sectioning and cutting dark hair" width="1280" height="853" loading="lazy"></figure>
+  <div>
+    <p class="big" data-split="lines">Call us at the salon to book your appointment.</p>
+    <p>Follow along on Instagram at @kinandcohair.</p>
+  </div>
+</div></section>
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Find Kin &amp; Co</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Salon</dt><dd>10 Westmoreland Street, Harrogate HG1 5AT</dd>
+      <dt>Phone</dt><dd><a href="tel:+441423541203">01423 541203</a></dd>
+      <dt>Email</dt><dd><a href="mailto:kinandcohair@mail.com">kinandcohair@mail.com</a></dd>
+    </dl>
+    <div class="actions">
+      <a class="btn" data-magnetic href="tel:+441423541203">Call to book</a>
+      <a class="btn btn--line" href="mailto:kinandcohair@mail.com">Email us</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Kin &amp; Co</p>
+  <div class="cols">
+    <p>Kin &amp; Co Hairdressing, Harrogate.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Kin &amp; Co; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not of Kin &amp; Co: <a href="https://pixabay.com/photos/friendship-day-black-women-portrait-3104/">trevoykellyphotography</a>, <a href="https://pixabay.com/photos/hairdressing-cutting-hair-haircut-151635/">Jo_Johnston</a>.</p>
+    </div>
+  </div>
+</div></footer>
+<script>
+(() => {
+  const now = new Date(), d = now.getDay(), h = now.getHours() + now.getMinutes() / 60, fmt = v => { const hr = Math.floor(v), m = v % 1 ? '.30' : ''; return (hr > 12 ? hr - 12 : hr) + m + (hr >= 12 ? 'pm' : 'am'); };
+  const today = document.querySelector('[data-bars] [data-d="' + d + '"]'), st = document.querySelector('[data-status]');
+  if (today) { today.classList.add('today'); const o = +today.dataset.o, c = +today.dataset.c; st.textContent = h < o ? 'Opens today at ' + fmt(o) : h < c ? 'Open now, until ' + fmt(c) : 'Closed for today'; }
+  const bars = document.querySelector('[data-bars]');
+  if (!('IntersectionObserver' in window)) { bars.classList.add('in'); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { bars.classList.add('in'); io.disconnect(); } }), { threshold: 0.3 });
+  io.observe(bars);
+})();
+</script>
+</body>
+</html>
