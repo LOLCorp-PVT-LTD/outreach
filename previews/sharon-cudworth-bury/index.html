@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Sharon Cudworth Photography, editorial wedding photographer | Concept preview</title>
+<meta name="description" content="A concept preview for Sharon Cudworth, an editorial wedding photographer based in Suffolk, shooting digital and 35mm film.">
+<meta name="theme-color" content="#f2f0eb">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Magazine Cover · genre: editorial · theme: custom (newsprint, ink, safelight red) · job: enquire · draw: manual
+ * hero: a masthead across the top, cover lines left, a black and white cover photograph right · nav: hairline masthead bar · footer: ink with a red mark · imagery: photographs in monochrome (Pixabay stand-ins) · signature: a 35mm contact sheet, sprockets and frame numbers, pulled sideways as you scroll, one frame ringed in red
+ * axes: light/serif-display/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S4 R5 V5 · weakest: S, no quotes on the site; her own words about approach carry the page */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-paper: #f2f0eb; --color-paper-2: #e6e3dc; --color-ink: #121212; --color-ink-2: #3a3a3a; --color-muted: #6e6c68; --color-rule: #cfccc4;
+  --color-red: #b3261e; --color-red-ink: #fff8f6; --color-film: #1a1714; --color-focus: #b3261e;
+  --font-display: "Gilda Display", ui-serif, Georgia, serif; --font-body: "Karla", ui-sans-serif, system-ui, sans-serif;
+  --container: 1320px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+h1, h2 { text-wrap: balance; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-paper); color: var(--color-ink-2); font: 400 1.0625rem/1.65 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-ink); line-height: 1; letter-spacing: -0.015em; }
+.banner { background: var(--color-ink); color: var(--color-paper); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-ink); color: var(--color-paper); border-radius: 0; }
+.btn--line { color: var(--color-ink); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-red); color: var(--color-red-ink); } .btn--line:hover { background: var(--color-ink); color: var(--color-paper); box-shadow: none; } a:not(.btn):hover { color: var(--color-red); } }
+.top { border-bottom: 1px solid var(--color-ink); }
+.logo { font-family: var(--font-display); font-size: 1.25rem; color: var(--color-ink); }
+.mast { padding-top: var(--space-lg); }
+.mast .name { font-family: var(--font-display); color: var(--color-ink); font-size: clamp(3rem, 11.2vw, 11.5rem); line-height: 0.86; letter-spacing: -0.035em; white-space: nowrap; }
+.mast .line { display: flex; justify-content: space-between; gap: var(--space-md); border-block: 1px solid var(--color-ink); padding-block: var(--space-xs); margin-top: var(--space-md); font-size: 0.875rem; }
+.cover { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); padding-block: var(--space-xl) var(--space-3xl); align-items: start; }
+.cover h1 { font-size: clamp(2.5rem, 4.6vw, 4.75rem); max-width: 12ch; }
+.cover p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 32ch; }
+.cover figure { overflow: clip; aspect-ratio: 3 / 2; filter: grayscale(1) contrast(1.05); }
+.cover figure img { width: 100%; height: 100%; object-fit: cover; }
+.cover .cap { margin-top: var(--space-xs); }
+.hello { padding-block: var(--space-3xl); border-top: 1px solid var(--color-rule); }
+.hello .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-2xl); }
+.hello h2 { font-size: clamp(1.75rem, 2.6vw, 2.5rem); }
+.hello p.big { font-family: var(--font-display); color: var(--color-ink); font-size: clamp(2rem, 4vw, 3.75rem); line-height: 1.08; max-width: 22ch; }
+.hello p.big + p { margin-top: var(--space-lg); max-width: 52ch; }
+.sheet { background: var(--color-film); color: var(--color-paper); overflow: clip; }
+.sheet .head { padding-block: var(--space-3xl) var(--space-xl); display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); flex-wrap: wrap; }
+.sheet h2 { color: var(--color-paper); font-size: clamp(2.5rem, 5vw, 5rem); }
+.sheet .head p { max-width: 34ch; color: color-mix(in srgb, var(--color-paper) 75%, transparent); }
+.strip { display: flex; width: max-content; padding: var(--space-lg) var(--gutter) var(--space-3xl); gap: 0; }
+.fr { position: relative; flex: none; width: min(460px, 70vw); padding: 36px var(--space-sm); background: var(--color-film); border-inline: 1px solid color-mix(in srgb, var(--color-paper) 8%, transparent); }
+.fr::before, .fr::after { content: ""; position: absolute; left: 0; right: 0; height: 14px; background: repeating-linear-gradient(90deg, transparent 0 12px, color-mix(in srgb, var(--color-paper) 85%, transparent) 12px 26px, transparent 26px 34px); border-radius: 2px; }
+.fr::before { top: 10px; } .fr::after { bottom: 10px; }
+.fr figure { aspect-ratio: 3 / 2; overflow: clip; filter: grayscale(1); position: relative; }
+.fr figure img { width: 100%; height: 100%; object-fit: cover; }
+.fr .no { position: absolute; bottom: -2px; right: var(--space-sm); font-size: 0.75rem; color: var(--color-red); font-variant-numeric: tabular-nums; }
+.fr.pick figure::after { content: ""; position: absolute; inset: 6%; border: 3px solid var(--color-red); border-radius: 46% 54% 50% 48% / 52% 46% 54% 48%; transform: rotate(-3deg); }
+.fr p { margin-top: var(--space-sm); font-size: 0.9375rem; color: color-mix(in srgb, var(--color-paper) 80%, transparent); }
+.index { padding-block: var(--space-3xl); }
+.index h2 { font-size: clamp(2.5rem, 5vw, 5rem); margin-bottom: var(--space-xl); }
+.index ol { list-style: none; padding: 0; border-top: 1px solid var(--color-ink); }
+.index li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--space-lg); padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); align-items: baseline; }
+.index li h3 { font-size: clamp(2rem, 4vw, 3.75rem); }
+.index li p { max-width: 46ch; }
+.places { border-block: 1px solid var(--color-ink); padding-block: var(--space-md); font-family: var(--font-display); font-size: clamp(2rem, 5vw, 4.5rem); color: var(--color-ink); }
+.places span { padding-inline: var(--space-xl); white-space: nowrap; }
+.places span:nth-child(odd) { color: var(--color-red); }
+.contact { padding-block: var(--space-3xl); }
+.contact h2 { font-size: clamp(2.5rem, 5vw, 5rem); }
+.contact h2 + p { margin-top: var(--space-md); max-width: 34ch; }
+.contact dl { border-top: 1px solid var(--color-ink); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
+footer { background: var(--color-ink); color: color-mix(in srgb, var(--color-paper) 70%, transparent); }
+footer .bigmark { font-family: var(--font-display); color: var(--color-paper); font-size: clamp(3rem, 12vw, 12.5rem); letter-spacing: -0.03em; }
+footer a:focus-visible { outline-color: var(--color-paper); }
+[data-intro] { --intro-bg: var(--color-paper); --intro-ink: var(--color-ink); }
+.intro-word { font-family: var(--font-display); font-size: clamp(3rem, 9vw, 8rem); }
+body { --cursor: var(--color-red); --progress: var(--color-red); }
+@media (max-width: 960px) {
+  .cover, .hello .container { grid-template-columns: minmax(0, 1fr); }
+  .strip { flex-direction: column; width: auto; } .fr { width: 100%; }
+  .index li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+}
+@media (max-width: 560px) { .mast .name { font-size: 15vw; white-space: normal; } .mast .line span + span + span { display: none; } footer .bigmark { font-size: 15vw; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Sharon Cudworth</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Sharon Cudworth Photography.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">Sharon Cudworth</a>
+  <nav aria-label="Sections"><a href="#sheet">Portfolio</a><a href="#work">Weddings</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Contact Sharon</a>
+</div></header>
+<main id="top">
+<section class="container mast" data-hero>
+  <p class="name" data-split="chars" aria-hidden="true">Sharon Cudworth</p>
+  <p class="line" data-reveal="fade"><span>Wedding and lifestyle photographer</span><span>Based in Suffolk</span><span>UK, Europe and worldwide</span></p>
+  <div class="cover">
+    <div>
+      <h1 data-split="lines">Editorial weddings for modern couples</h1>
+      <p data-reveal="up">Digital and 35mm film, across Suffolk, London and Europe.</p>
+      <div class="actions" data-reveal="up"><a class="btn" data-magnetic href="#contact">Get in touch</a><a class="btn btn--line" href="#sheet">See the work</a></div>
+    </div>
+    <div data-reveal="clip"><figure><img fetchpriority="high" src="img/p5.jpg" alt="A bride and groom together under a sheer veil, in black and white" width="1280" height="853"></figure><p class="cap">Stock photograph, a stand-in for Sharon’s own work</p></div>
+  </div>
+</section>
+<section class="hello"><div class="container">
+  <h2 data-reveal="up">Hey, it’s so nice to meet you</h2>
+  <div>
+    <p class="big" data-split="lines">A balance of observation and intention, so your photographs feel honest and beautifully considered.</p>
+    <p data-reveal="up">My approach is relaxed and unobtrusive, giving genuine moments space to unfold, and guiding gently when needed for the more editorial, refined images.</p>
+  </div>
+</div></section>
+<section class="sheet" id="sheet" data-horizontal>
+  <div class="container head"><h2 data-split="lines">The contact sheet</h2><p>Composition, light, and the day as it unfolds.</p></div>
+  <div class="strip" data-track>
+    <article class="fr"><figure><img loading="lazy" src="img/p1.jpg" alt="A couple kissing in silhouette against a bright doorway" width="1280" height="853"></figure><span class="no">14A</span><p>Light, and the shape it makes</p></article>
+    <article class="fr pick"><figure><img loading="lazy" src="img/p7.jpg" alt="A groom in black trainers beside a bride in pink trainers under her dress" width="1280" height="677"></figure><span class="no">15A</span><p>The details couples care about</p></article>
+    <article class="fr"><figure><img loading="lazy" src="img/p6.jpg" alt="Three bridesmaids in a tall arched window" width="852" height="1280"></figure><span class="no">16A</span><p>The quiet before the ceremony</p></article>
+    <article class="fr"><figure><img loading="lazy" src="img/p3.jpg" alt="A red double-decker bus decorated for a wedding on a London street" width="1280" height="848"></figure><span class="no">17A</span><p>London celebrations</p></article>
+    <article class="fr"><figure><img loading="lazy" src="img/p0.jpg" alt="A couple embracing, the bride laughing" width="854" height="1280"></figure><span class="no">18A</span><p>The natural rhythm of the day</p></article>
+    <article class="fr"><figure><img loading="lazy" src="img/p2.jpg" alt="A vintage film camera with a strip of negatives" width="1280" height="847"></figure><span class="no">19A</span><p>Digital and 35mm film</p></article>
+  </div>
+</section>
+<section class="index" id="work"><div class="container">
+  <h2 data-split="lines">What I photograph</h2>
+  <ol data-reveal="up" data-stagger>
+    <li data-hover-img="img/p0.jpg"><h3>UK weddings</h3><p>Based in Suffolk, covering the whole of the UK, documenting the unique story of your wedding.</p></li>
+    <li data-hover-img="img/p3.jpg"><h3>Destination</h3><p>Weddings and elopements across Europe and worldwide: every laugh, tear and champagne toast.</p></li>
+    <li data-hover-img="img/p6.jpg"><h3>Newborn &amp; family</h3><p>Lifestyle sessions with the same clean, natural approach.</p></li>
+  </ol>
+</div></section>
+<div class="places" data-marquee="40" aria-label="Places covered"><p><span>Suffolk</span><span>London</span><span>Europe</span><span>Worldwide</span><span>Suffolk</span><span>London</span><span>Europe</span><span>Worldwide</span></p></div>
+<section class="contact" id="contact"><div class="container">
+  <div>
+    <h2 data-split="lines">Planning a design-led wedding?</h2>
+    <p data-reveal="up">If you feel a connection to the work, Sharon would love to hear your plans.</p>
+  </div>
+  <div data-reveal="up">
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+447912091533">07912 091533</a></dd>
+      <dt>Email</dt><dd><a href="mailto:sharoncudworthphotography@gmail.com">sharoncudworthphotography@gmail.com</a></dd>
+      <dt>Based</dt><dd>Suffolk, covering the UK, Europe and worldwide</dd>
+    </dl>
+    <div class="actions"><a class="btn" data-magnetic href="mailto:sharoncudworthphotography@gmail.com">Email Sharon</a><a class="btn btn--line" href="tel:+447912091533">Call 07912 091533</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Cudworth</p>
+  <div class="cols">
+    <p>Sharon Cudworth Photography. Editorial weddings, digital and 35mm film.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Sharon Cudworth Photography; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not by Sharon Cudworth: <a href="https://pixabay.com/photos/wedding-couple-portrait-newlyweds-1867547/">Pexels</a>, <a href="https://pixabay.com/photos/love-couple-romance-woman-man-6578476/">vutuan09hp</a>, <a href="https://pixabay.com/photos/camera-film-vintage-film-camera-219958/">PublicDomainPictures</a>, <a href="https://pixabay.com/photos/wedding-bride-groom-monochrome-10119100/">Jupilu</a>, <a href="https://pixabay.com/photos/vietnam-people-girl-portrait-9849101/">Chuotanhls</a>, <a href="https://pixabay.com/photos/marriage-bridal-wedding-shoes-636018/">NGDPhotoworks</a>.</p>
+    </div>
+  </div>
+</div></footer>
+</body>
+</html>

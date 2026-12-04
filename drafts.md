@@ -113,3 +113,32 @@ Subject: A free website concept for Peter Gotthard
 Hello, I'm with LOLCorp, a small web studio. I read that Peter Gotthard has been doing Harrogate's hair for over 60 years. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/peter-gotthard-harrogate/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 5 drafts (Bury St Edmunds wedding photographers)
+
+## Awaken Images (form without CAPTCHA: only with your go-ahead; or email info@awakenimages.co.uk)
+Subject: A free website concept for Awaken Images
+
+Hi Matt and John, I'm with LOLCorp, a small web studio. I loved that you're a father and son team with your own Glitter Booth. Your footer still says © 2025, which couples may notice. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/awaken-images-bury/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Sharon Cudworth (form has CAPTCHA, so for you to send; or email sharoncudworthphotography@gmail.com)
+Subject: A free website concept for Sharon Cudworth Photography
+
+Hi Sharon, I'm with LOLCorp, a small web studio. I noticed your homepage reads "If you;re planning", with a semicolon in place of the apostrophe. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/sharon-cudworth-bury/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Frances Foster (email frances@frances-foster.co.uk)
+Subject: A free website concept for Frances Foster
+
+Hi Frances, I'm with LOLCorp, a small web studio. I noticed a stray "1234" showing under the kind words on your homepage. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/frances-foster-bury/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Paul Fox (form without CAPTCHA: only with your go-ahead; or email paulefox@paulfoxphotography.net)
+Subject: A free website concept for Paul Fox Photography
+
+Hi Paul, I'm with LOLCorp, a small web studio. I noticed your footer reads "© [YEAR] by Paul Fox", and the email on your homepage ends with a stray slash. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/paul-fox-bury/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Bethany Smith (contact form or Instagram, so for you to send)
+Subject: A free website concept for Bethany Smith Photography
+
+Hi Beth, I'm with LOLCorp, a small web studio. I read that you've worked on over 150 weddings in the last five years, which is brilliant. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/bethany-smith-bury/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031

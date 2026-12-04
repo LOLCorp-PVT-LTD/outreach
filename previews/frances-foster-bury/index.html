@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Frances Foster, Suffolk wedding photographer | Concept preview</title>
+<meta name="description" content="A concept preview for Frances Foster, a Suffolk wedding photographer based near Bury St Edmunds.">
+<meta name="theme-color" content="#f7efdc">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Mulish:wght@400;500;700&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Love Letter · genre: playful · theme: custom (buttercream, poppy, garden green) · job: enquire by email · draw: manual
+ * hero: a warm chunky serif head left, a tall oval photograph right ringed by a slowly turning seal of her own line · nav: cream bar · footer: green with a poppy mark · imagery: photographs (Pixabay stand-ins) · signature: the turning seal reading only twenty weddings a year, and a couple's thank-you note scrubbed in word by word
+ * axes: light/soft-serif/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, the oval and seal lean decorative; both carry real copy from the site */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-cream: #f7efdc; --color-cream-2: #efe2c4; --color-ink: #23402f; --color-ink-2: #3d4a3f; --color-muted: #6c7268; --color-rule: #dccfae;
+  --color-poppy: #c4313e; --color-poppy-ink: #fff6ef; --color-focus: #d9434f;
+  --font-display: "Caprasimo", ui-serif, Georgia, serif; --font-body: "Mulish", ui-sans-serif, system-ui, sans-serif;
+  --container: 1280px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+h1, h2 { text-wrap: balance; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-cream); color: var(--color-ink-2); font: 400 1.0625rem/1.65 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-ink); line-height: 0.98; letter-spacing: -0.01em; }
+.banner { background: var(--color-ink); color: var(--color-cream); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-poppy); color: var(--color-poppy-ink); border-radius: 999px; }
+.btn--line { color: var(--color-ink); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-ink); color: var(--color-cream); } .btn--line:hover { background: var(--color-ink); color: var(--color-cream); box-shadow: none; } a:not(.btn):hover { color: var(--color-poppy); } }
+.logo { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; min-height: calc(100svh - 120px); padding-block: var(--space-xl); }
+.hero h1 { font-size: clamp(3rem, 6vw, 6.25rem); overflow-wrap: normal; }
+.hero p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 32ch; }
+.oval { position: relative; justify-self: center; width: min(100%, 440px); }
+.oval figure { border-radius: 50% / 50%; overflow: clip; aspect-ratio: 3 / 4.2; }
+.oval figure img { width: 100%; height: 112%; object-fit: cover; }
+.seal { position: absolute; width: 168px; height: 168px; left: -56px; bottom: 8%; background: var(--color-poppy); color: var(--color-poppy-ink); border-radius: 50%; display: grid; place-items: center; }
+.seal svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.seal text { font: 700 13.5px var(--font-body); fill: currentColor; }
+.seal b { font-family: var(--font-display); font-weight: 400; font-size: 3.25rem; line-height: 1; }
+.hi { padding-block: var(--space-3xl); }
+.hi .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
+.hi figure { overflow: clip; border-radius: 240px 240px 24px 24px; aspect-ratio: 4 / 5; }
+.hi figure img { width: 100%; height: 100%; object-fit: cover; }
+.hi h2 { font-size: clamp(2.75rem, 5.4vw, 5.25rem); }
+.hi h2 + p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 42ch; }
+.hi p + p { margin-top: var(--space-md); max-width: 42ch; }
+.note { background: var(--color-poppy); color: var(--color-poppy-ink); padding-block: var(--space-4xl); }
+.note blockquote p { font-family: var(--font-display); font-size: clamp(2.5rem, 7vw, 7rem); line-height: 1; color: var(--color-poppy-ink); max-width: 14ch; }
+.note blockquote p + p { font-family: var(--font-body); font-size: 1.25rem; line-height: 1.5; max-width: 40ch; margin-top: var(--space-xl); }
+.note cite { display: block; margin-top: var(--space-lg); font-style: normal; font-weight: 700; }
+.kind { padding-block: var(--space-3xl); }
+.kind .container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl); }
+.kind blockquote { border-top: 2px solid var(--color-ink); padding-top: var(--space-lg); }
+.kind blockquote p { font-family: var(--font-display); font-size: clamp(1.5rem, 2.4vw, 2.25rem); line-height: 1.15; color: var(--color-ink); }
+.kind cite { display: block; margin-top: var(--space-md); font-style: normal; color: var(--color-muted); }
+.where { padding-block: var(--space-3xl); background: var(--color-cream-2); }
+.where h2 { font-size: clamp(2.5rem, 5vw, 5rem); max-width: 16ch; margin-bottom: var(--space-xl); }
+.where ul { list-style: none; padding: 0; border-top: 1px solid var(--color-ink); }
+.where li { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); }
+.where li h3 { font-size: clamp(2rem, 4.6vw, 4.25rem); }
+.where li figure { width: clamp(96px, 14vw, 180px); aspect-ratio: 1; border-radius: 50%; overflow: clip; flex: none; }
+.where li figure img { width: 100%; height: 100%; object-fit: cover; }
+.twenty { padding-block: var(--space-4xl); }
+.twenty .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
+.twenty .num { font-family: var(--font-display); color: var(--color-poppy); font-size: clamp(9rem, 26vw, 24rem); line-height: 0.8; }
+.twenty h2 { font-size: clamp(2.25rem, 4vw, 3.75rem); }
+.twenty h2 + p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 40ch; }
+.contact { padding-block: var(--space-3xl); background: var(--color-cream-2); }
+.contact h2 { font-size: clamp(2.75rem, 5.6vw, 5.5rem); }
+.contact h2 + p { margin-top: var(--space-md); max-width: 34ch; }
+.contact dl { border-top: 1px solid var(--color-ink); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
+footer { background: var(--color-ink); color: color-mix(in srgb, var(--color-cream) 72%, transparent); }
+footer .bigmark { font-family: var(--font-display); color: var(--color-poppy); font-size: clamp(3rem, 15vw, 15rem); }
+footer a:focus-visible { outline-color: var(--color-cream); }
+[data-intro] { --intro-bg: var(--color-poppy); --intro-ink: var(--color-poppy-ink); }
+.intro-word { font-family: var(--font-display); font-size: clamp(3rem, 10vw, 9rem); }
+body { --cursor: var(--color-poppy); --progress: var(--color-poppy); }
+@media (prefers-reduced-motion: no-preference) { .seal svg { animation: turn 28s linear infinite; } @keyframes turn { to { transform: rotate(360deg); } } }
+@media (max-width: 960px) {
+  .hero .container, .hi .container, .twenty .container { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .kind .container { grid-template-columns: minmax(0, 1fr); }
+  .oval { width: min(78%, 400px); }
+}
+@media (max-width: 560px) { .hero h1 { font-size: 12vw; } .seal { width: 128px; height: 128px; left: -28px; } .seal b { font-size: 2.5rem; } .seal text { font-size: 12px; } footer .bigmark { font-size: 21vw; } .where li figure { width: 76px; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Frances Foster</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Frances Foster Photography.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">Frances Foster</a>
+  <nav aria-label="Sections"><a href="#hi">About</a><a href="#words">Kind words</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Let’s chat</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="container" data-hero>
+  <div>
+    <h1 data-split="lines">Joyful, heartwarming and timeless photos</h1>
+    <p data-reveal="up">A Suffolk wedding photographer, based near Bury St Edmunds.</p>
+    <div class="actions" data-reveal="up"><a class="btn" data-magnetic href="#contact">Let’s chat</a><a class="btn btn--line" href="#words">Kind words</a></div>
+  </div>
+  <div class="oval" data-reveal="scale">
+    <figure><img fetchpriority="high" data-parallax="4" src="img/p0.jpg" alt="A bride and groom walking hand in hand down a leafy path" width="853" height="1280"></figure>
+    <div class="seal" aria-label="Only 20 weddings a year">
+      <svg viewBox="0 0 168 168" aria-hidden="true"><defs><path id="ring" d="M84,84 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/></defs><text><textPath href="#ring">only twenty weddings a year, only twenty weddings a year,</textPath></text></svg>
+      <b aria-hidden="true">20</b>
+    </div>
+  </div>
+</div></section>
+<section class="hi" id="hi"><div class="container">
+  <figure data-reveal="clip"><img loading="lazy" src="img/p7.jpg" alt="A bride and groom sitting close together on a wooden jetty" width="1280" height="850"></figure>
+  <div>
+    <h2 data-split="lines">Hi, I’m Frances</h2>
+    <p data-reveal="up">A soft spot for genuine laughter, real emotion, and the moments that happen when nobody’s looking at the camera.</p>
+    <p data-reveal="up">You’re throwing a wedding, not putting on a performance, and I’ll make sure you’re in the room with the people you love.</p>
+  </div>
+</div></section>
+<section class="note" id="words"><div class="container">
+  <blockquote>
+    <p data-split="words" data-scrub>“Oh Frances, these are bloody brilliant!!”</p>
+    <p data-reveal="up">“Your big beautiful heart was present with us all day but it’s also absolutely evident in these.”</p>
+    <cite>Maria &amp; Joel</cite>
+  </blockquote>
+</div></section>
+<section class="kind"><div class="container" data-reveal="up" data-stagger>
+  <blockquote><p>“She was superb and inconspicuous fitting in around us, capturing just the best moments on film.”</p><cite>Amy &amp; Freddie</cite></blockquote>
+  <blockquote><p>“Oh wow these are so amazing!!! We love love love them!!”</p><cite>Isabella &amp; Will</cite></blockquote>
+</div></section>
+<section class="where"><div class="container">
+  <h2 data-split="lines">Wherever your story takes me</h2>
+  <ul data-reveal="up" data-stagger>
+    <li><h3>Grand estates</h3><figure><img loading="lazy" src="img/p6.jpg" alt="A couple on a bench in front of a grand country house" width="1280" height="853"></figure></li>
+    <li><h3>Intimate registry offices</h3><figure><img loading="lazy" src="img/p4.jpg" alt="A pink bouquet with two wedding rings" width="1280" height="853"></figure></li>
+    <li><h3>Marquees in a field</h3><figure><img loading="lazy" src="img/p3.jpg" alt="A bride and groom beside a rustic wooden sign that spells love" width="1280" height="853"></figure></li>
+  </ul>
+</div></section>
+<section class="twenty"><div class="container">
+  <p class="num" data-reveal="up" aria-hidden="true">20</p>
+  <div>
+    <h2 data-split="lines">Only twenty weddings a year</h2>
+    <p data-reveal="up">So every couple gets my full attention, and I capture what makes your day yours. Dates do fill up, so it’s worth reaching out sooner rather than later.</p>
+  </div>
+</div></section>
+<section class="contact" id="contact"><div class="container">
+  <div>
+    <h2 data-split="lines">Let’s chat</h2>
+    <p data-reveal="up">I’d love to hear about your day, whenever you’re ready to start planning.</p>
+  </div>
+  <div data-reveal="up">
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:frances@frances-foster.co.uk">frances@frances-foster.co.uk</a></dd>
+      <dt>Based</dt><dd>Near Bury St Edmunds, Suffolk</dd>
+    </dl>
+    <div class="actions"><a class="btn" data-magnetic href="mailto:frances@frances-foster.co.uk">Email Frances</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Frances</p>
+  <div class="cols">
+    <p>Frances Foster, Suffolk wedding photographer.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Frances Foster; details and kind words are taken from her own site.</p>
+      <p>Photos from Pixabay, not by Frances Foster: <a href="https://pixabay.com/photos/wedding-indonesia-tradition-muslim-10402213/">bayarts7</a>, <a href="https://pixabay.com/photos/wedding-newlyweds-couple-7353626/">OlcayErtem</a>, <a href="https://pixabay.com/photos/flowers-rings-bouquet-260894/">Olessya</a>, <a href="https://pixabay.com/photos/bride-and-groom-couple-wedding-sit-768594/">scottwebb</a>.</p>
+    </div>
+  </div>
+</div></footer>
+</body>
+</html>

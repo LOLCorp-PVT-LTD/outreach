@@ -238,5 +238,60 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Preview: https://outreach.lolcorp.co.uk/previews/peter-gotthard-harrogate/
 - Status: preview built, draft ready (email, so it's for the user)
 
+## Run 5: 2026-12-04, Wedding photographers, Bury St Edmunds (Suffolk)
+
+**Checked:** Awaken Images, Sharon Cudworth, Frances Foster, Paul Fox, Bethany Smith, Paul Bailey, Neil Baxter, plus several guessed domains. None of the pages checked said "no solicitations".
+
+**Left out:**
+- Paul Bailey Photography: the homepage renders blank, so there were no facts to use.
+- Neil Baxter: the .co.uk is a parked page and the .com returned 403.
+- francesfoster.co.uk, jackiegillmanphotography.co.uk and matthughesphoto.com belong to other businesses or redirect elsewhere.
+
+### 1. Awaken Images (Matt & John, father and son)
+- Website: https://awakenimages.co.uk/
+- Found:
+  - Wedding photography and video, the Glitter Booth (their own open photo booth), drone, headshots and property.
+  - The footer still reads "© 2025". The contact form has no CAPTCHA.
+- Contact: info@awakenimages.co.uk, 07751 604315.
+- Preview: https://outreach.lolcorp.co.uk/previews/awaken-images-bury/
+- Status: preview built, draft ready (form without CAPTCHA: needs your go-ahead; or email)
+
+### 2. Sharon Cudworth Photography
+- Website: https://sharoncudworthphotography.co.uk/
+- Found:
+  - The homepage says "If you;re planning a modern, design-led wedding", with a semicolon for the apostrophe.
+  - Contact form has a CAPTCHA.
+- Contact: sharoncudworthphotography@gmail.com, 07912 091533.
+- Preview: https://outreach.lolcorp.co.uk/previews/sharon-cudworth-bury/
+- Status: preview built, draft ready (CAPTCHA, so it's for the user)
+
+### 3. Frances Foster
+- Website: https://frances-foster.co.uk/
+- Found:
+  - The homepage shows a stray "1234" under the kind words carousel.
+  - No contact form; email only.
+- Contact: frances@frances-foster.co.uk.
+- Preview: https://outreach.lolcorp.co.uk/previews/frances-foster-bury/
+- Status: preview built, draft ready (email, so it's for the user)
+
+### 4. Paul Fox Photography
+- Website: https://www.paulfoxphotography.net/
+- Found:
+  - The footer reads "© [YEAR] by Paul Fox", a template placeholder.
+  - The email on the homepage is written with a stray slash: "paulefox@paulfoxphotography.net/".
+  - Homepage form has no CAPTCHA.
+- Contact: paulefox@paulfoxphotography.net.
+- Preview: https://outreach.lolcorp.co.uk/previews/paul-fox-bury/
+- Status: preview built, draft ready (form without CAPTCHA: needs your go-ahead; or email)
+
+### 5. Bethany Smith Photography
+- Website: https://bethanysmithphotography.co.uk/
+- Found:
+  - "I've worked on over 150 weddings in the last five years."
+  - The site is in good shape; the contact form is an embedded Studio Ninja form. No email or phone shown; Instagram is the other route.
+- Contact: contact form or Instagram only.
+- Preview: https://outreach.lolcorp.co.uk/previews/bethany-smith-bury/
+- Status: preview built, draft ready (form or Instagram, so it's for the user)
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.

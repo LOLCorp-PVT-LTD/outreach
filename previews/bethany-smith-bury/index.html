@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Bethany Smith, Suffolk wedding photographer | Concept preview</title>
+<meta name="description" content="A concept preview for Bethany Smith, a natural and relaxed wedding photographer in Bury St Edmunds.">
+<meta name="theme-color" content="#f3ead3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,500;1,300&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Meadow · genre: editorial · theme: custom (straw, olive, blush, bark ink) · job: request the brochure · draw: manual
+ * hero: a full-bleed summer meadow, a light serif head set in the sky · nav: transparent over the sky · footer: olive with a blush mark · imagery: photographs (Pixabay stand-ins) · signature: Hiya, I'm Beth, with the line of things she is (avid reader, amateur baker) turning over word by word
+ * axes: light/serif-light/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, the meadow hero is a familiar wedding move; the type in the sky and her own voice make it hers */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: light;
+  --color-straw: #f3ead3; --color-straw-2: #e9dcbb; --color-ink: #3b2b20; --color-ink-2: #5a4a3e; --color-muted: #7d6f62; --color-rule: #d8c9a4;
+  --color-olive: #5d6a36; --color-olive-ink: #f7f1e1; --color-blush: #e8b4a2; --color-focus: #5d6a36;
+  --font-display: "Spectral", ui-serif, Georgia, serif; --font-body: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --container: 1280px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+h1, h2 { text-wrap: balance; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-straw); color: var(--color-ink-2); font: 400 1.0625rem/1.65 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 300; color: var(--color-ink); line-height: 1.02; letter-spacing: -0.02em; }
+.banner { background: var(--color-olive); color: var(--color-olive-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-olive); color: var(--color-olive-ink); border-radius: 999px; }
+.btn--line { color: var(--color-ink); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-ink); color: var(--color-straw); } .btn--line:hover { background: var(--color-ink); color: var(--color-straw); box-shadow: none; } a:not(.btn):hover { color: var(--color-olive); } }
+.top { position: absolute; inset: auto 0; z-index: 5; }
+.logo { font-family: var(--font-display); font-weight: 500; font-size: 1.375rem; color: var(--color-ink); }
+.hero { position: relative; min-height: 100svh; overflow: clip; display: flex; flex-direction: column; }
+.hero > img { order: 2; flex: 1 1 0; min-height: 300px; width: 100%; object-fit: cover; object-position: 50% 62%; }
+.hero .container { order: 1; padding-block: 120px var(--space-xl); text-align: center; }
+.hero h1 { font-size: clamp(2.75rem, 5.6vw, 5.75rem); max-width: 20ch; margin-inline: auto; }
+.hero p { margin: var(--space-md) auto 0; font-size: 1.1875rem; color: var(--color-ink); max-width: 36ch; }
+.hero .actions { justify-content: center; margin-top: var(--space-lg); }
+.beth { padding-block: var(--space-4xl) var(--space-3xl); }
+.beth .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; }
+.beth h2 { font-size: clamp(3rem, 6.4vw, 6.25rem); }
+.beth .roll { display: block; font-style: italic; color: var(--color-olive); min-height: 1.1em; }
+.beth .roll span { display: inline-block; transition: opacity 400ms var(--ease-out), transform 400ms var(--ease-out); }
+.js .beth .roll span.out { opacity: 0; transform: translateY(0.35em); }
+.beth h2 + p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 40ch; }
+.beth figure { overflow: clip; border-radius: 4px; aspect-ratio: 4 / 5; }
+.beth figure img { width: 100%; height: 100%; object-fit: cover; }
+.count { border-block: 1px solid var(--color-rule); padding-block: var(--space-2xl); }
+.count .container { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-lg) var(--space-2xl); }
+.count b { font: 300 clamp(5rem, 13vw, 12rem)/0.85 var(--font-display); color: var(--color-olive); letter-spacing: -0.04em; }
+.count p { font: 300 clamp(1.5rem, 2.8vw, 2.5rem)/1.15 var(--font-display); color: var(--color-ink); max-width: 18ch; }
+.offer { padding-block: var(--space-3xl); }
+.offer h2 { font-size: clamp(2.5rem, 5vw, 5rem); max-width: 18ch; }
+.offer h2 + p { margin-top: var(--space-md); max-width: 48ch; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-2xl); }
+.cards figure { overflow: clip; aspect-ratio: 3 / 4; border-radius: 200px 200px 4px 4px; }
+.cards figure img { width: 100%; height: 100%; object-fit: cover; }
+.cards h3 { font-size: clamp(1.75rem, 2.4vw, 2.25rem); margin-top: var(--space-md); }
+.cards p { margin-top: var(--space-xs); }
+.fav { background: var(--color-straw-2); padding-block: var(--space-3xl); }
+.fav .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-2xl); }
+.fav figure { overflow: clip; aspect-ratio: 4 / 3; border-radius: 4px; }
+.fav figure img { width: 100%; height: 100%; object-fit: cover; }
+.fav h3 { font-size: clamp(2rem, 3.2vw, 3rem); margin-top: var(--space-lg); }
+.fav h3 + p { margin-top: var(--space-xs); max-width: 40ch; }
+.fav .c2 { margin-top: var(--space-3xl); }
+.words { padding-block: var(--space-4xl); text-align: center; }
+.words p { font: 300 clamp(1.75rem, 3.4vw, 3.25rem)/1.2 var(--font-display); color: var(--color-ink); max-width: 30ch; margin-inline: auto; }
+.words cite { display: block; margin-top: var(--space-lg); font-style: normal; color: var(--color-olive); font-weight: 600; }
+.wish { background: var(--color-olive); color: var(--color-olive-ink); padding-block: var(--space-2xl); }
+.wish h2 { color: var(--color-olive-ink); font-size: clamp(1.75rem, 2.6vw, 2.5rem); padding-inline: var(--gutter); max-width: var(--container); margin: 0 auto var(--space-lg); }
+.wish .m { font: 300 italic clamp(2.25rem, 5.4vw, 5rem)/1.1 var(--font-display); }
+.wish .m span { padding-inline: var(--space-xl); white-space: nowrap; }
+.wish .m span:nth-child(even) { color: var(--color-blush); }
+.contact { padding-block: var(--space-3xl); }
+.contact h2 { font-size: clamp(2.75rem, 5.6vw, 5.5rem); }
+.contact h2 + p { margin-top: var(--space-md); max-width: 34ch; }
+.contact dl { border-top: 1px solid var(--color-ink); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
+footer { background: var(--color-ink); color: color-mix(in srgb, var(--color-straw) 72%, transparent); }
+footer .bigmark { font-family: var(--font-display); font-weight: 300; color: var(--color-blush); font-size: clamp(3rem, 14vw, 14rem); letter-spacing: -0.04em; }
+footer a:focus-visible { outline-color: var(--color-straw); }
+[data-intro] { --intro-bg: var(--color-straw); --intro-ink: var(--color-olive); }
+.intro-word { font-family: var(--font-display); font-weight: 300; font-size: clamp(3rem, 10vw, 9rem); }
+body { --cursor: var(--color-olive); --progress: var(--color-olive); }
+@media (prefers-reduced-motion: reduce) { .beth .roll span { transition: none; } }
+@media (max-width: 960px) {
+  .beth .container, .fav .container { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: minmax(0, 1fr); } .cards figure { aspect-ratio: 4 / 3; border-radius: 160px 160px 4px 4px; }
+  .fav .c2 { margin-top: 0; }
+}
+@media (max-width: 560px) { .hero .container { padding-top: 104px; } .hero h1 { font-size: 12.5vw; } footer .bigmark { font-size: 20vw; } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Bethany Smith</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Bethany Smith Photography.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">Bethany Smith</a>
+  <nav aria-label="Sections"><a href="#beth">About</a><a href="#offer">Weddings</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Get the brochure</a>
+</div></header>
+<main id="top">
+<section class="hero">
+  <img fetchpriority="high" data-reveal="clip" src="img/p0.jpg" alt="A bride and groom on a vintage bicycle in a sunny meadow under a blue sky" width="1280" height="853">
+  <div class="container" data-hero>
+    <h1 data-split="lines">Natural and joyful wedding storytelling</h1>
+    <p data-reveal="up">Suffolk wedding photography, for UK and destination weddings.</p>
+    <div class="actions" data-reveal="up"><a class="btn" data-magnetic href="#contact">Get the brochure</a><a class="btn btn--line" href="#offer">See the services</a></div>
+  </div>
+</section>
+<section class="beth" id="beth"><div class="container">
+  <div>
+    <h2><span data-split="lines">Hiya, I’m Beth</span><span class="roll" aria-hidden="true"><span data-roll>wedding photographer</span></span></h2>
+    <p data-reveal="up">Wedding photographer, avid reader, amateur baker, TV binger, coffee drinker, chocoholic and workaholic. I live in Bury St Edmunds and work all over East Anglia and the UK.</p>
+  </div>
+  <figure data-reveal="clip"><img loading="lazy" src="img/p6.jpg" alt="A woman photographing with a vintage rangefinder camera" width="1280" height="854"></figure>
+</div></section>
+<section class="count"><div class="container" data-reveal="up">
+  <b>150+</b><p>weddings worked on in the last five years</p>
+</div></section>
+<section class="offer" id="offer"><div class="container">
+  <h2 data-split="lines">Real, fun and timeless</h2>
+  <p data-reveal="up">Spend as much or as little time on photos as you like, and put experiencing your wedding first.</p>
+  <div class="cards" data-reveal="up" data-stagger>
+    <article><figure><img loading="lazy" src="img/p1.jpg" alt="A couple embracing in a field of tall summer grass" width="1280" height="853"></figure><h3>Full day weddings</h3><p>From morning preparations through to the party: the big “I do” and the quiet in-between moments.</p></article>
+    <article><figure><img loading="lazy" src="img/p3.jpg" alt="A river running through a pine valley below mountains" width="854" height="1280"></figure><h3>Mini weddings and elopements</h3><p>Just as much magic, in a smaller, perfect package.</p></article>
+    <article><figure><img loading="lazy" src="img/p4.jpg" alt="Hands making a heart shape against a wedding dress" width="1280" height="852"></figure><h3>Engagement shoots</h3><p>A little practice before the big day, to see what it’s like behind the camera.</p></article>
+  </div>
+</div></section>
+<section class="fav"><div class="container">
+  <div data-reveal="up"><figure><img loading="lazy" data-parallax="4" src="img/p5.jpg" alt="A bride getting ready by a window" width="1280" height="852"></figure><h3>The morning</h3><p>The anticipation of the preparations.</p></div>
+  <div class="c2" data-reveal="up"><figure><img loading="lazy" src="img/p2.jpg" alt="A bride laughing as she speaks into a microphone" width="855" height="1280"></figure><h3>The speeches</h3><p>Who doesn’t want to hear all the lovely and funny things about the couple?</p></div>
+</div></section>
+<section class="words"><div class="container">
+  <blockquote>
+    <p data-split="lines">“Our photos turned out even better than we could have imagined, and we’ll treasure them forever.”</p>
+    <cite>Leanne &amp; Harry, June 2025</cite>
+  </blockquote>
+</div></section>
+<section class="wish" aria-label="Venues Beth would love to work at">
+  <h2>Venues I’d love to work at</h2>
+  <div class="m" data-marquee="44"><p><span>Holkham Hall</span><span>Voewood</span><span>Botley Hill Barn</span><span>Elmore Court</span><span>Kew Gardens</span><span>The Greenhouses, Marylebone</span><span>Holkham Hall</span><span>Voewood</span><span>Botley Hill Barn</span><span>Elmore Court</span><span>Kew Gardens</span><span>The Greenhouses, Marylebone</span></p></div>
+</section>
+<section class="contact" id="contact"><div class="container">
+  <div>
+    <h2 data-split="lines">Let’s chat</h2>
+    <p data-reveal="up">Ask for the wedding brochure. Beth does her best to reply within 48 hours.</p>
+  </div>
+  <div data-reveal="up">
+    <dl>
+      <dt>How</dt><dd>The contact form on her site, or a message on Instagram</dd>
+      <dt>Based</dt><dd>Bury St Edmunds, Suffolk</dd>
+      <dt>Covering</dt><dd>East Anglia, the UK and destination weddings</dd>
+    </dl>
+    <div class="actions"><a class="btn" data-magnetic href="https://bethanysmithphotography.co.uk/contact">Request the brochure</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Bethany</p>
+  <div class="cols">
+    <p>Bethany Smith, UK and Suffolk wedding photographer.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Bethany Smith Photography; details and kind words are taken from her own site.</p>
+      <p>Photos from Pixabay, not by Bethany Smith: <a href="https://pixabay.com/photos/happy-valentines-day-couple-romance-1718244/">3194556</a>, <a href="https://pixabay.com/photos/couple-hugging-outdoors-grass-2601156/">StockSnap</a>, <a href="https://pixabay.com/photos/bride-disney-romantic-happy-4576441/">mersolis</a>, <a href="https://pixabay.com/photos/mountains-love-couple-wedding-fall-8411045/">heidrichphotography</a>, <a href="https://pixabay.com/photos/heart-wedding-marriage-529607/">Takmeomeo</a>, <a href="https://pixabay.com/photos/blonde-girl-taking-photo-629726/">stokpic</a>.</p>
+    </div>
+  </div>
+</div></footer>
+<script>
+(() => {
+  const el = document.querySelector('[data-roll]'); if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const w = ['wedding photographer', 'avid reader', 'amateur baker', 'TV binger', 'coffee drinker', 'chocoholic'];
+  let i = 0;
+  setInterval(() => { el.classList.add('out'); setTimeout(() => { i = (i + 1) % w.length; el.textContent = w[i]; el.classList.remove('out'); }, 420); }, 2200);
+})();
+</script>
+</body>
+</html>
