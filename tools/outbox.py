@@ -23,6 +23,8 @@ EXTRA = {
  'Bethany Smith': dict(form='https://bethanysmithphotography.co.uk/contact', town='Bury St Edmunds'),
  'Candlesticks': dict(phone='01780 764033', town='Stamford'),
  'Café au Chocolat': dict(mobile='07825 543538', form='https://www.cafeauchocolat.co.uk/contact', town='Stamford'),
+ 'Myriad Organics': dict(phone='01584 872665', town='Ludlow'),
+ 'Andrew Francis Butchers': dict(phone='01584 874572', town='Ludlow'),
 }
 leads = []
 for sec in re.split(r'^## ', open('drafts.md').read(), flags=re.M)[1:]:

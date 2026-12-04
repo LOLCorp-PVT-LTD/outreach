@@ -342,5 +342,48 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact: zadarestaurant@gmail.com. Form has a CAPTCHA.
 - Preview: pending.
 
+## Run 7: 2026-12-04, Independent food shops (butchers, grocers, delis), Ludlow (Shropshire)
+
+**Checked:** Myriad Organics, Andrew Francis Butchers, Harp Lane Deli, D W Wall & Son, Chocolate Gourmet, Broad Bean, The Mousetrap, Bentley's Wine, A H Griffiths. None of the pages checked said "no solicitations".
+
+**Left out:**
+- Broad Bean and The Mousetrap: current Shopify sites in good order.
+- Bentley's Wine returned 403. A H Griffiths has no website.
+- First tried yoga studios in Totnes, but most only had directory listings, not websites of their own.
+
+### 1. Myriad Organics (Nancie and Pete)
+- Website: https://www.myriad-organics.co.uk/
+- Found:
+  - The footer still says "Copyright 2016". The Our Suppliers page says "Just a sample of some of our many many suppliers" and lists nobody.
+  - An organic grocer at 22 Corve Street for 25 years, with over 2,000 products. Its weekly veg list names farms (Malholam Farm, Kington; Cadmore Valley, Tenbury Wells; Linley Hall, Bishops Castle). It also runs a weekly Curry Club and sells meal kits.
+- Contact: myriadorganics@gmail.com, 01584 872665. Contact form has a CAPTCHA. **Email: for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/myriad-organics-ludlow/
+
+### 2. Andrew Francis Butchers
+- Website: https://andrewfrancisbutchersludlow.co.uk/
+- Found:
+  - The page title reads "Andrew Franics Butchers" (misspelt). No footer year.
+  - In Ludlow since 1991 and at 1 Market Street since 2005. Free-range and rare-breed pork and beef, sausages and burgers made daily, and "famous home cured traditional bacon".
+- Contact: andrewfrancisbutchers@hotmail.co.uk, 01584 874572. Form has a CAPTCHA. **Email: for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/andrew-francis-ludlow/
+
+### 3. Harp Lane Deli
+- Website: https://harplane.com/ (harplanedeli.co.uk redirects there)
+- Found: the homepage shows only an address, phone and hours. /about is a "No Results Found" page, and the site still has WordPress's default "Hello world!" post.
+- Contact: info@harplane.com, 01584 877353. 4 Church Street.
+- Preview: pending.
+
+### 4. D W Wall & Son (butchers, 14 High Street)
+- Website (listed on The Ludlow Guide): http://www.dwwallsludlow.co.uk, which now redirects to a page selling the domain. The domain has lapsed.
+- Found: home of "The Ludlow Sausage" (per The Ludlow Guide).
+- Contact: 01584 872060 (from listings, phone only). For you, if at all.
+- Preview: pending.
+
+### 5. Chocolate Gourmet
+- Website: https://chocolategourmet.co.uk/
+- Found: a broken app-store badge image on the homepage. Otherwise a working WooCommerce shop.
+- Contact: contact page with no form found.
+- Preview: pending.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.
