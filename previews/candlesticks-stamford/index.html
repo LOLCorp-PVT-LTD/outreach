@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Candlesticks | Concept preview</title>
+<meta name="description" content="A concept preview for Candlesticks, a family restaurant with rooms in five 1730s cottages on Church Lane, Stamford.">
+<meta name="theme-color" content="#15100c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Long Evening · genre: editorial · theme: custom (candle night, wax cream, one flame gold) · job: book a table by phone · draw: manual
+ * hero: "Candlelit since 1975." set huge over a dark candle-lit table · nav: wordmark, three links, one pill to call · footer: wax on night with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned story where a year counter runs from 1730 to today while a wick line burns down beside five photographs
+ * axes: dark/serif-display/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of their own; every fact is from their about, menu and contact pages */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform, opacity and clip-path only, reduced under prefers-reduced-motion */
+:root {
+  --night: #15100c; --night-2: #1f1712; --night-3: #2a2019; --wax: #f3e9d8; --wax-2: #c9b9a0; --flame: #e8a948; --flame-ink: #1a120b;
+  --veil: rgba(21, 16, 12, 0.62); --veil-2: rgba(21, 16, 12, 0.92); --line: rgba(243, 233, 216, 0.16); --glow: rgba(232, 169, 72, 0.35);
+  --serif: "Libre Caslon Display", "Times New Roman", serif; --sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 28px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--night); }
+body { margin: 0; background: var(--night); color: var(--wax); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.02; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 48px; padding: 0 var(--s5); border-radius: 999px; border: 1px solid var(--line); color: var(--wax); text-decoration: none; font: 500 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, border-color 200ms ease, color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.fill { background: var(--flame); border-color: var(--flame); color: var(--flame-ink); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--flame); outline-offset: 3px; transition: none; }
+button:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { border-color: var(--wax-2); } .btn.fill:hover { background: var(--wax); border-color: var(--wax); } }
+
+/* nav */
+.nav { position: fixed; inset: 0 0 auto; z-index: 20; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease); }
+.nav.tuck { transform: translateY(-110%); }
+.nav .wrap { display: flex; align-items: center; gap: var(--s5); min-height: 76px; }
+.mark { font: 400 1.5rem/1 var(--serif); text-decoration: none; margin-right: auto; }
+.nav nav { display: flex; gap: var(--s5); }
+.nav nav a { text-decoration: none; color: var(--wax-2); font-size: 0.9375rem; }
+.nav .btn { min-height: 42px; padding: 0 var(--s4); font-size: 0.9375rem; }
+@media (hover: hover) and (pointer: fine) { .nav nav a:hover { color: var(--wax); } }
+@media (max-width: 760px) { .nav nav { display: none; } }
+
+/* hero */
+.hero { position: relative; min-height: 100svh; display: grid; align-items: end; overflow: hidden; isolation: isolate; }
+.hero .bg { position: absolute; inset: -6% 0; z-index: -2; }
+.hero .bg img { width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--veil) 0%, transparent 35%, var(--veil-2) 92%); }
+.hero .wrap { padding-bottom: calc(var(--s8) + env(safe-area-inset-bottom, 0px)); display: grid; gap: var(--s5); }
+.hero h1 { font-size: clamp(3.25rem, 11vw, 10.5rem); max-width: 11ch; }
+.hero p { font-size: clamp(1.0625rem, 1.6vw, 1.3125rem); max-width: 34ch; color: var(--wax); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); }
+.flame { position: absolute; right: max(var(--gut), calc((100% - var(--wrap)) / 2)); bottom: var(--s8); width: clamp(48px, 6vw, 84px); aspect-ratio: 1 / 2.4; }
+.flame span { position: absolute; inset: 0; border-radius: 50% 50% 46% 46% / 62% 62% 38% 38%; background: radial-gradient(ellipse at 50% 72%, var(--wax) 0 18%, var(--flame) 40%, transparent 72%); filter: blur(1px); transform-origin: 50% 90%; }
+.flame span + span { inset: -40%; background: radial-gradient(circle at 50% 62%, var(--glow), transparent 60%); filter: none; }
+.motion .flame span:first-child { animation: flicker 2.6s ease-in-out infinite alternate; }
+@keyframes flicker { 0% { transform: scale(1, 1) rotate(-1deg); opacity: 0.95; } 40% { transform: scale(0.96, 1.05) rotate(1.5deg); opacity: 1; } 70% { transform: scale(1.03, 0.97) rotate(-0.5deg); opacity: 0.9; } 100% { transform: scale(0.98, 1.03) rotate(1deg); opacity: 1; } }
+@media (max-width: 760px) { .flame { display: none; } }
+
+/* story stage */
+.story { position: relative; background: var(--night); }
+.story .pin { padding: var(--s9) 0; }
+.story .frame { display: none; }
+.beat { display: grid; gap: var(--s3); padding: var(--s6) 0; border-top: 1px solid var(--line); }
+.beat .yr { font: 400 1rem/1 var(--sans); color: var(--flame); }
+.beat h2 { font-size: clamp(2rem, 4vw, 3.5rem); }
+.beat p { color: var(--wax-2); max-width: 36ch; }
+.js .story { height: 560svh; }
+.js .story .pin { position: sticky; top: 0; height: 100svh; padding: 0; overflow: hidden; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: var(--s7); width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.js .story .frame { display: block; position: relative; height: min(76svh, 760px); border-radius: var(--r); overflow: hidden; background: var(--night-2); }
+.frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(100% 0 0 0); will-change: clip-path, transform; }
+.frame img:first-child { clip-path: inset(0 0 0 0); }
+.frame .cap { position: absolute; left: var(--s4); bottom: var(--s4); font-size: 0.8125rem; color: var(--wax); background: var(--veil); padding: var(--s1) var(--s3); border-radius: 999px; }
+.side { position: relative; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--s5); height: min(76svh, 760px); }
+.wick { position: relative; }
+.wick svg { width: 100%; height: 100%; overflow: visible; }
+.wick path { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.wick .track { stroke: var(--line); }
+.wick .burn { stroke: var(--flame); stroke-dasharray: 1; stroke-dashoffset: 1; }
+.rider { position: absolute; left: 50%; top: 0; width: 14px; height: 22px; margin: calc(var(--s3) * -1) 0 0 calc(var(--s2) * -1); border-radius: 50% 50% 46% 46% / 62% 62% 38% 38%; background: radial-gradient(ellipse at 50% 70%, var(--wax) 0 20%, var(--flame) 55%, transparent 75%); filter: drop-shadow(0 4px 12px var(--glow)); }
+.copy { position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.count { font: 400 clamp(4.5rem, 9vw, 9rem)/0.9 var(--serif); color: var(--wax); font-variant-numeric: lining-nums tabular-nums; }
+.count small { display: block; font: 400 1rem/1.4 var(--sans); color: var(--flame); margin-top: var(--s3); }
+.js .beats { position: relative; }
+.js .beat { position: absolute; inset: auto 0 0; border: 0; padding: 0; opacity: 0; }
+@media (max-width: 860px) {
+  .js .story .pin { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); align-content: center; gap: var(--s5); padding: calc(76px + var(--s2)) 0 var(--s5); }
+  .js .story .frame { height: 38svh; order: -1; }
+  .side { height: auto; min-height: 40svh; grid-template-columns: 20px minmax(0, 1fr); gap: var(--s4); }
+  .count { font-size: clamp(3.5rem, 18vw, 5rem); }
+}
+
+/* kitchen */
+.kitchen { padding: var(--s10) 0 var(--s9); background: var(--night); }
+.kitchen .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--s7); align-items: end; margin-bottom: var(--s8); }
+.kitchen h2 { font-size: clamp(2.75rem, 7vw, 6.5rem); }
+.kitchen .head p { color: var(--wax-2); max-width: 32ch; }
+.plates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); align-items: start; }
+.plate { margin: 0; }
+.plate:nth-child(2) { margin-top: var(--s9); }
+.plate .ph { border-radius: var(--r); overflow: hidden; aspect-ratio: 3 / 4; background: var(--night-2); }
+.plate img { width: 100%; height: 118%; object-fit: cover; will-change: transform; }
+.plate figcaption { margin-top: var(--s4); font: 400 clamp(1.5rem, 2.4vw, 2.125rem)/1.1 var(--serif); }
+.season { margin-top: var(--s8); display: flex; flex-wrap: wrap; gap: var(--s3); align-items: center; color: var(--wax-2); }
+.season span { border: 1px solid var(--line); border-radius: 999px; padding: var(--s2) var(--s4); color: var(--wax); }
+.note { margin-top: var(--s5); font-size: 0.8125rem; color: var(--wax-2); }
+@media (max-width: 760px) { .kitchen .head { grid-template-columns: minmax(0, 1fr); } .plates { grid-template-columns: minmax(0, 1fr); } .plate:nth-child(2) { margin-top: 0; } .plate .ph { aspect-ratio: 4 / 3; } }
+
+/* roots */
+.roots { position: relative; padding: var(--s10) 0; background: var(--night-2); overflow: hidden; }
+.roots .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--s8); align-items: center; }
+.lit { font: 400 clamp(2.5rem, 6vw, 5.5rem)/1.04 var(--serif); }
+.lit span { opacity: 0.22; }
+.no-motion .lit span, html:not(.js) .lit span { opacity: 1; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s6); margin-top: var(--s7); }
+.pair h3 { font: 600 1rem/1.3 var(--sans); color: var(--flame); margin-bottom: var(--s2); }
+.pair p { color: var(--wax-2); }
+.roots .ph { border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 5; }
+.roots .ph img { width: 100%; height: 120%; object-fit: cover; will-change: transform; }
+@media (max-width: 860px) { .roots .grid { grid-template-columns: minmax(0, 1fr); } .roots .ph { aspect-ratio: 4 / 3; } }
+@media (max-width: 420px) { .pair { grid-template-columns: minmax(0, 1fr); } }
+
+/* rooms */
+.rooms { padding: var(--s10) 0; background: var(--night); }
+.rooms .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s8); align-items: center; }
+.eight { font: 400 clamp(12rem, 30vw, 26rem)/0.8 var(--serif); color: var(--flame); text-shadow: 0 0 80px var(--glow); }
+.rooms h2 { font-size: clamp(2.5rem, 5.5vw, 4.75rem); margin-bottom: var(--s5); }
+.rooms ul { list-style: none; padding: 0; margin: var(--s5) 0 0; display: grid; gap: 0; }
+.rooms li { padding: var(--s4) 0; border-top: 1px solid var(--line); color: var(--wax-2); }
+.rooms li strong { color: var(--wax); font-weight: 500; }
+@media (max-width: 760px) { .rooms .grid { grid-template-columns: minmax(0, 1fr); gap: var(--s5); } .eight { font-size: 12rem; } }
+
+/* hours */
+.hours { padding: var(--s9) 0; background: var(--night-2); }
+.hours .grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--s8); }
+.hours h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+.hours .times { margin-top: var(--s5); color: var(--wax-2); display: grid; gap: var(--s1); }
+.dec { display: none; margin-top: var(--s5); padding: var(--s3) var(--s4); border-radius: var(--s4); background: var(--night-3); color: var(--wax); border: 1px solid var(--glow); }
+.dec.on { display: block; }
+.week { list-style: none; margin: 0; padding: 0; }
+.week li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s4); padding: var(--s4) 0; border-top: 1px solid var(--line); font-size: 1.125rem; align-items: baseline; }
+.week li span:last-child { color: var(--wax-2); text-align: right; }
+.week li.today { color: var(--flame); }
+.week li.today span:last-child { color: var(--wax); }
+.week li.today span:first-child::after { content: " · today"; color: var(--wax-2); font-size: 0.875rem; }
+@media (max-width: 760px) { .hours .grid { grid-template-columns: minmax(0, 1fr); gap: var(--s6); } }
+
+/* visit */
+.visit { position: relative; padding: var(--s10) 0 var(--s9); overflow: hidden; isolation: isolate; text-align: left; }
+.visit .bg { position: absolute; inset: 0; z-index: -2; }
+.visit .bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.38; }
+.visit::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--night) 0%, var(--veil) 50%, var(--night) 100%); }
+.visit h2 { font-size: clamp(3rem, 9vw, 8.5rem); max-width: 10ch; }
+.visit .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s6); margin-top: var(--s8); }
+.visit .grid h3 { font: 600 1rem/1.3 var(--sans); color: var(--flame); margin-bottom: var(--s2); }
+.visit .grid p, .visit .grid a { color: var(--wax); overflow-wrap: anywhere; }
+.visit .acts { margin-top: var(--s7); }
+@media (max-width: 760px) { .visit .grid { grid-template-columns: minmax(0, 1fr); } }
+
+footer { padding: var(--s7) 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); color: var(--wax-2); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s4); }
+footer .big { font: 400 clamp(3rem, 14vw, 12rem)/0.9 var(--serif); color: var(--wax); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+/* reveals */
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .nav { transition: none; }
+  .motion .flame span:first-child { animation: none; }
+}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="mark" href="#top">Candlesticks</a>
+    <nav aria-label="Sections"><a href="#kitchen">Kitchen</a><a href="#rooms">Rooms</a><a href="#hours">Hours</a></nav>
+    <a class="btn fill" href="tel:+441780764033">Book a table</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Candlesticks">
+    <div class="bg" data-speed="0.25"><img src="img/candles.jpg" alt="Candles lit on a laid dinner table in a dark wood dining room" fetchpriority="high"></div>
+    <div class="wrap">
+      <h1>Candlelit since 1975.</h1>
+      <p>A family restaurant with rooms in five 1730s cottages, Stamford.</p>
+      <div class="acts">
+        <a class="btn fill" href="tel:+441780764033">Call 01780 764033</a>
+        <a class="btn" href="#story">Our story <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+    <div class="flame" aria-hidden="true"><span></span><span></span></div>
+  </section>
+
+  <section class="story" id="story" aria-label="Our story">
+    <div class="pin">
+      <div class="side">
+        <div class="wick" aria-hidden="true">
+          <svg viewBox="0 0 10 100" preserveAspectRatio="none"><path class="track" d="M5 0 V100" pathLength="1"/><path class="burn" d="M5 0 V100" pathLength="1"/></svg>
+          <span class="rider"></span>
+        </div>
+        <div class="copy">
+          <div class="count" aria-hidden="true"><span id="yr">1730</span><small id="yrl">Church Lane, Stamford</small></div>
+          <div class="beats">
+            <article class="beat"><span class="yr">c. 1730</span><h2>Five cottages on Church Lane</h2><p>Built around 1730, and derelict by the early 1970s.</p></article>
+            <article class="beat"><span class="yr">1974</span><h2>Brought back to life</h2><p>The five cottages were restored in 1974.</p></article>
+            <article class="beat"><span class="yr">1975</span><h2>The first table laid</h2><p>Candlesticks opened as a restaurant in 1975. The same family has run it ever since.</p></article>
+            <article class="beat"><span class="yr">Madeira</span><h2>From The Savoy and Reid’s</h2><p>Mr and Mrs Pinto came from Madeira. Manuel Pinto trained at The Savoy and at Reid’s.</p></article>
+            <article class="beat"><span class="yr">Today</span><h2>Nelio at the helm</h2><p>Their son Nelio runs Candlesticks now, still under the same family.</p></article>
+          </div>
+        </div>
+      </div>
+      <div class="frame" aria-hidden="true">
+        <img src="img/cottages.jpg" alt="" loading="lazy">
+        <img src="img/door.jpg" alt="" loading="lazy">
+        <img src="img/table.jpg" alt="" loading="lazy">
+        <img src="img/atlantic.jpg" alt="" loading="lazy">
+        <img src="img/candles.jpg" alt="" loading="lazy">
+        <span class="cap">Stand-in photographs</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="kitchen" id="kitchen" aria-labelledby="k-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="k-h" data-reveal>Lobster, tiger prawns and Dover sole.</h2>
+        <p data-reveal>Classical French, English and Portuguese cooking, and the three things we are known for.</p>
+      </div>
+      <div class="plates">
+        <figure class="plate" data-reveal><div class="ph"><img src="img/lobster.jpg" alt="A whole lobster on a dark plate" loading="lazy" data-speed="-0.08"></div><figcaption>Lobster</figcaption></figure>
+        <figure class="plate" data-reveal><div class="ph"><img src="img/sole.jpg" alt="Fish fillets in a butter sauce" loading="lazy" data-speed="-0.14"></div><figcaption>Dover sole</figcaption></figure>
+        <figure class="plate" data-reveal><div class="ph"><img src="img/prawns.jpg" alt="A platter of grilled prawns and fish" loading="lazy" data-speed="-0.06"></div><figcaption>Tiger prawns</figcaption></figure>
+      </div>
+      <div class="season" data-reveal>On the autumn and winter menu: <span>Local Eggs Piri Piri</span><span>Tilapia Portuguese</span></div>
+      <p class="note">Stand-in photographs, not dishes from the Candlesticks kitchen.</p>
+    </div>
+  </section>
+
+  <section class="roots" aria-labelledby="r-h">
+    <div class="wrap grid">
+      <div>
+        <h2 class="lit" id="r-h"><span>Lincolnshire</span> <span>on</span> <span>the</span> <span>plate,</span> <span>Madeira</span> <span>in</span> <span>the</span> <span>kitchen.</span></h2>
+        <div class="pair">
+          <div data-reveal><h3>From Lincolnshire</h3><p>Local produce, local eggs, cooked the classical way.</p></div>
+          <div data-reveal><h3>From Madeira and Portugal</h3><p>Produce brought in from the Pintos’ home island and the mainland.</p></div>
+        </div>
+      </div>
+      <div class="ph" data-reveal><img src="img/madeira.jpg" alt="A mountain road above the sea on Madeira" loading="lazy" data-speed="-0.1"></div>
+    </div>
+  </section>
+
+  <section class="rooms" id="rooms" aria-labelledby="ro-h">
+    <div class="wrap grid">
+      <div class="eight" aria-hidden="true" data-reveal>8</div>
+      <div>
+        <h2 id="ro-h" data-reveal>Eight rooms upstairs.</h2>
+        <p data-reveal>Candlesticks is a restaurant with rooms, so dinner ends with a staircase, not a drive.</p>
+        <ul>
+          <li data-reveal><strong>Eight bedrooms,</strong> all en-suite</li>
+          <li data-reveal><strong>Breakfast your way,</strong> from a self-service fridge</li>
+          <li data-reveal><strong>Open for private parties,</strong> even on Mondays</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="hours" id="hours" aria-labelledby="h-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="h-h" data-reveal>When we’re open</h2>
+        <div class="times" data-reveal><p>Lunch, 12 noon to 2pm</p><p>Dinner, 7pm to 10.30pm</p><p>Private parties especially catered for</p></div>
+        <p class="dec" id="dec">We’re open every day throughout December.</p>
+      </div>
+      <ul class="week" id="week">
+        <li data-d="1"><span>Monday</span><span>Private parties only</span></li>
+        <li data-d="2"><span>Tuesday</span><span>Dinner</span></li>
+        <li data-d="3"><span>Wednesday</span><span>Lunch and dinner</span></li>
+        <li data-d="4"><span>Thursday</span><span>Lunch and dinner</span></li>
+        <li data-d="5"><span>Friday</span><span>Lunch and dinner</span></li>
+        <li data-d="6"><span>Saturday</span><span>Dinner</span></li>
+        <li data-d="0"><span>Sunday</span><span>Lunch and dinner</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit" aria-labelledby="v-h">
+    <div class="bg"><img src="img/wine.jpg" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <h2 id="v-h" data-reveal>A table is waiting.</h2>
+      <div class="acts" data-reveal>
+        <a class="btn fill" href="tel:+441780764033">Call 01780 764033</a>
+        <a class="btn" href="mailto:info@candlestickshotel.co.uk">Email us</a>
+      </div>
+      <div class="grid">
+        <div data-reveal><h3>Find us</h3><p>1 Church Lane, Stamford, PE9 2JU</p></div>
+        <div data-reveal><h3>Call</h3><a href="tel:+441780764033">01780 764033</a></div>
+        <div data-reveal><h3>Write</h3><a href="mailto:info@candlestickshotel.co.uk">info@candlestickshotel.co.uk</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Candlesticks</div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Candlesticks; every fact is taken from their own site.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/dinner-table-home-table-setting-1433494/" rel="noopener" target="_blank">candles</a> by JillWellington</li><li><a href="https://pixabay.com/photos/restaurant-table-setting-table-449952/" rel="noopener" target="_blank">table</a> by neshom</li><li><a href="https://pixabay.com/photos/seafood-lobster-boston-lobster-4265994/" rel="noopener" target="_blank">lobster</a> by luow</li><li><a href="https://pixabay.com/photos/pikeperch-fillet-pikeperch-fish-2834177/" rel="noopener" target="_blank">sole</a> by RitaE</li><li><a href="https://pixabay.com/photos/road-mountains-forest-madeira-8542123/" rel="noopener" target="_blank">madeira</a> by Photos_by_Paul</li><li><a href="https://pixabay.com/photos/madeira-beach-sea-portugal-island-4279303/" rel="noopener" target="_blank">atlantic</a> by crispy-fotografie</li><li><a href="https://pixabay.com/photos/bibury-cotswolds-cotswold-cottage-5073407/" rel="noopener" target="_blank">cottages</a> by HarryJBurgess</li><li><a href="https://pixabay.com/photos/wine-drink-alcohol-glasses-4931923/" rel="noopener" target="_blank">wine</a> by Anrita1705</li><li><a href="https://pixabay.com/photos/sea-food-grilled-food-fish-fry-7237889/" rel="noopener" target="_blank">prawns</a> by 2SIF</li><li><a href="https://pixabay.com/photos/door-lock-pierre-entry-9091663/" rel="noopener" target="_blank">door</a> by lecreusois</li></ul></details>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const range = (v, a, b) => clamp((v - a) / (b - a));
+  const ease = t => 1 - (1 - t) ** 3;
+  const subs = new Set();
+  let lenis = null;
+  if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  const drive = (el, render) => { let last = -1; subs.add(() => { const r = el.getBoundingClientRect(), vh = innerHeight; if (r.bottom < 0 || r.top > vh) return; const p = clamp(-r.top / Math.max(1, r.height - vh)); if (Math.abs(p - last) < 0.00005) return; last = p; render(p, r, vh); }); };
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  // nav tucks away going down, returns going up
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); lastY = y; });
+
+  // parallax: data-speed is a fraction of the element's distance from the viewport centre
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => { const vh = innerHeight; par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return; const d = (r.top + r.height / 2 - vh / 2); el.style.transform = `translate3d(0, ${(d * +el.dataset.speed).toFixed(1)}px, 0)`; }); });
+
+  // story: 0–0.2 cottages · 0.2–0.4 1974 · 0.4–0.6 1975 · 0.6–0.8 Madeira · 0.8–1 today
+  const story = document.getElementById('story');
+  const beats = [...story.querySelectorAll('.beat')], imgs = [...story.querySelectorAll('.frame img')];
+  const burn = story.querySelector('.burn'), rider = story.querySelector('.rider'), wick = story.querySelector('.wick');
+  const yr = document.getElementById('yr'), yrl = document.getElementById('yrl');
+  const years = [[0, 1730], [0.2, 1730], [0.3, 1974], [0.5, 1975], [0.8, 1975], [0.9, 2026], [1, 2026]];
+  const labels = ['Church Lane, Stamford', 'Restored', 'Opened', 'Madeira and London', 'Today'];
+  let shownYr = 0, shownL = -1;
+  drive(story, p => {
+    burn.style.strokeDashoffset = String(1 - p);
+    rider.style.transform = `translate3d(0, ${(p * wick.clientHeight).toFixed(1)}px, 0)`;
+    beats.forEach((b, i) => {
+      const s = i * 0.2, tin = i === 0 ? 1 : ease(range(p, s - 0.04, s + 0.05)), tout = i === 4 ? 0 : range(p, s + 0.15, s + 0.2);
+      const o = tin * (1 - tout); b.style.opacity = o.toFixed(3);
+      b.style.transform = reduced ? '' : `translate3d(0, ${((1 - tin) * 40 - tout * 30).toFixed(1)}px, 0)`;
+      b.style.visibility = o < 0.01 ? 'hidden' : 'visible';
+    });
+    imgs.forEach((im, i) => { if (!i) { im.style.transform = reduced ? '' : `scale(${1.12 - 0.12 * range(p, 0, 0.2)})`; return; } const s = i * 0.2, t = ease(range(p, s - 0.05, s + 0.06)); im.style.clipPath = `inset(${((1 - t) * 100).toFixed(2)}% 0 0 0)`; if (!reduced) im.style.transform = `scale(${(1.14 - 0.14 * ease(range(p, s - 0.05, s + 0.2))).toFixed(4)})`; });
+    let y = 2026; for (let k = 1; k < years.length; k++) if (p <= years[k][0]) { const [a, ya] = years[k - 1], [b, yb] = years[k]; y = Math.round(ya + (yb - ya) * ease(range(p, a, b))); break; }
+    if (y !== shownYr) { yr.textContent = y; shownYr = y; }
+    const li = Math.min(4, Math.floor(p / 0.2 + 0.1)); if (li !== shownL) { yrl.textContent = labels[li]; shownL = li; }
+  });
+
+  // roots heading lights word by word
+  const lit = document.querySelector('.lit'), words = [...lit.querySelectorAll('span')];
+  if (!reduced) subs.add(() => { const r = lit.getBoundingClientRect(), vh = innerHeight; if (r.bottom < 0 || r.top > vh) return; const p = range(vh * 0.85 - r.top, 0, vh * 0.55); words.forEach((w, i) => { w.style.opacity = (0.22 + 0.78 * range(p * words.length - i, 0, 1)).toFixed(3); }); });
+
+  // reveals
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 3) * 70}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+
+  // today in Stamford, and the December note
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/London' }));
+  const today = document.querySelector(`#week li[data-d="${now.getDay()}"]`); today && today.classList.add('today');
+  if (now.getMonth() === 11) document.getElementById('dec').classList.add('on');
+
+})();
+</script>
+</body>
+</html>
