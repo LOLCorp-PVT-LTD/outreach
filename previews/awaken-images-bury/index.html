@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Awaken Images, Suffolk wedding photography and video | Concept preview</title>
+<meta name="description" content="A concept preview for Awaken Images, father and son wedding photographers and videographers in Suffolk.">
+<meta name="theme-color" content="#121214">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Viewfinder · genre: atmospheric · theme: custom (graphite, glitter gold, white) · job: enquire · draw: manual
+ * hero: a camera viewfinder framed over a full-bleed confetti photo with a live running timecode · nav: graphite bar · footer: gold mark · imagery: photographs (Pixabay stand-ins) · signature: the viewfinder, with frame lines and a timecode counting as you watch
+ * axes: dark/condensed/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S4 R5 V5 · weakest: S, the services are short on the site; four real reviews carry the page */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: dark;
+  --color-bg: #121214; --color-bg-2: #1c1c20; --color-ink: #f4f1ea; --color-ink-2: #c9c4b8; --color-muted: #8f8a80; --color-rule: #34343a;
+  --color-gold: #d9b45f; --color-gold-ink: #17140c; --color-focus: #d9b45f;
+  --font-display: "Big Shoulders Display", ui-sans-serif, system-ui, sans-serif; --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --container: 1360px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+h1, h2 { text-wrap: balance; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-bg); color: var(--color-ink-2); font: 400 1.0625rem/1.6 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 900; color: var(--color-ink); line-height: 0.9; letter-spacing: -0.01em; }
+.banner { background: var(--color-gold); color: var(--color-gold-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-gold); color: var(--color-gold-ink); border-radius: 2px; }
+.btn--line { color: var(--color-ink); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-ink); color: var(--color-bg); } .btn--line:hover { background: var(--color-ink); color: var(--color-bg); box-shadow: none; } a:not(.btn):hover { color: var(--color-gold); } }
+.top { position: absolute; inset: auto 0; z-index: 5; color: var(--color-ink); }
+.logo { font-family: var(--font-display); font-weight: 900; font-size: 1.625rem; color: var(--color-ink); }
+.hero { position: relative; min-height: 100svh; display: grid; align-items: end; overflow: clip; isolation: isolate; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, color-mix(in srgb, var(--color-bg) 55%, transparent), color-mix(in srgb, var(--color-bg) 20%, transparent) 40%, color-mix(in srgb, var(--color-bg) 92%, transparent)); }
+.vf { position: absolute; inset: 110px var(--gutter) 34% var(--gutter); pointer-events: none; font: 600 0.875rem/1 var(--font-body); color: var(--color-ink); }
+.vf i { position: absolute; width: 44px; height: 44px; border: 0 solid var(--color-ink); }
+.vf i:nth-child(1) { top: 0; left: 0; border-width: 2px 0 0 2px; } .vf i:nth-child(2) { top: 0; right: 0; border-width: 2px 2px 0 0; }
+.vf i:nth-child(3) { bottom: 0; left: 0; border-width: 0 0 2px 2px; } .vf i:nth-child(4) { bottom: 0; right: 0; border-width: 0 2px 2px 0; }
+.vf .tc { position: absolute; top: var(--space-md); right: var(--space-lg); font-variant-numeric: tabular-nums; color: var(--color-gold); }
+.vf .fmt { position: absolute; top: var(--space-md); left: var(--space-lg); }
+.vf .mid { position: absolute; left: 50%; top: 50%; width: 28px; height: 28px; translate: -50% -50%; }
+.vf .mid::before, .vf .mid::after { content: ""; position: absolute; background: var(--color-ink); }
+.vf .mid::before { left: 50%; top: 0; bottom: 0; width: 1.5px; } .vf .mid::after { top: 50%; left: 0; right: 0; height: 1.5px; }
+.hero .container { padding-bottom: var(--space-2xl); display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--space-xl); align-items: end; }
+.hero h1 { font-size: clamp(3.75rem, 10vw, 10.5rem); text-transform: none; }
+.hero p { font-size: 1.1875rem; color: var(--color-ink); max-width: 30ch; }
+.hero .actions { margin-top: var(--space-lg); }
+.duo { padding-block: var(--space-4xl) var(--space-3xl); }
+.duo .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: center; }
+.duo figure { overflow: clip; aspect-ratio: 4 / 5; }
+.duo figure img { width: 100%; height: 115%; object-fit: cover; }
+.duo h2 { font-size: clamp(3rem, 7vw, 7rem); }
+.duo h2 + p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 40ch; }
+.reel { background: var(--color-bg-2); overflow: clip; }
+.reel .head { padding-block: var(--space-3xl) var(--space-xl); }
+.reel h2 { font-size: clamp(2.75rem, 6vw, 6rem); }
+.track { display: flex; gap: var(--space-lg); padding: 0 var(--gutter) var(--space-3xl); width: max-content; }
+.shot { width: min(560px, 78vw); flex: none; }
+.shot figure { aspect-ratio: 4 / 3; overflow: clip; background: var(--color-bg); position: relative; }
+.shot figure img { width: 100%; height: 100%; object-fit: cover; }
+.shot .n { position: absolute; top: var(--space-md); left: var(--space-md); font: 700 1rem/1 var(--font-display); color: var(--color-gold); }
+.shot h3 { font-size: clamp(2rem, 3vw, 2.75rem); margin-top: var(--space-md); }
+.shot p { margin-top: var(--space-xs); max-width: 40ch; }
+.booth { position: relative; padding-block: var(--space-4xl); overflow: clip; isolation: isolate; text-align: center; }
+.booth > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; opacity: 0.55; }
+.booth::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--color-bg) 70%, transparent), var(--color-bg)); }
+.booth h2 { font-size: clamp(4rem, 13vw, 13rem); color: var(--color-gold); }
+.booth p { margin: var(--space-lg) auto 0; max-width: 36ch; font-size: 1.25rem; color: var(--color-ink); }
+.words { position: relative; }
+.words .stage { position: relative; min-height: 100svh; display: grid; }
+.words blockquote { grid-area: 1 / 1; background: var(--color-bg); display: grid; align-content: center; padding: var(--space-3xl) var(--gutter); border-top: 1px solid var(--color-rule); }
+.words blockquote p { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 4.2vw, 4rem); line-height: 1.02; color: var(--color-ink); max-width: 22ch; margin-inline: auto; }
+.words cite { display: block; margin-top: var(--space-lg); font-style: normal; color: var(--color-gold); text-align: center; }
+.words .lead { padding: var(--space-3xl) var(--gutter) var(--space-xl); text-align: center; }
+.words .lead h2 { font-size: clamp(2.5rem, 5vw, 5rem); }
+.contact { padding-block: var(--space-3xl); border-top: 1px solid var(--color-rule); }
+.contact h2 { font-size: clamp(3rem, 7vw, 7rem); }
+.contact dl { border-top: 1px solid var(--color-ink); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
+footer { background: var(--color-bg-2); }
+footer .bigmark { font-family: var(--font-display); font-weight: 900; color: var(--color-gold); font-size: clamp(3rem, 16vw, 17rem); }
+[data-intro] { --intro-bg: var(--color-bg); --intro-ink: var(--color-gold); }
+.intro-word { font-family: var(--font-display); font-weight: 900; font-size: clamp(3rem, 10vw, 9rem); }
+body { --cursor: var(--color-gold); --progress: var(--color-gold); }
+@media (prefers-reduced-motion: no-preference) { .vf i { transition: transform 900ms var(--ease-out); } .js.m-wait .vf i, .js:not(.m-on):not(.m-off) .vf i { transform: scale(1.4); } }
+@media (max-width: 960px) {
+  .hero .container, .duo .container { grid-template-columns: minmax(0, 1fr); }
+  .track { flex-direction: column; width: auto; } .shot { width: 100%; }
+  .words .stage { display: block; min-height: 0; }
+}
+@media (max-width: 560px) { .vf { inset: 96px var(--gutter) 46% var(--gutter); } .hero h1 { font-size: 18vw; } footer .bigmark { font-size: 24vw; } .duo { padding-block: var(--space-3xl); } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Awaken Images</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Awaken Images.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">Awaken Images</a>
+  <nav aria-label="Sections"><a href="#us">Matt &amp; John</a><a href="#what">What we do</a><a href="#booth">Glitter Booth</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Enquire</a>
+</div></header>
+<main id="top">
+<section class="hero">
+  <img fetchpriority="high" src="img/p0.jpg" alt="Confetti thrown over a smiling bride and groom" width="1280" height="838">
+  <div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="fmt">Photo and video</span><span class="tc" data-tc>00:00:00:00</span><span class="mid"></span></div>
+  <div class="container" data-hero>
+    <h1 data-split="lines">Capturing moments, creating memories</h1>
+    <div data-reveal="up">
+      <p>Father and son photographers and filmmakers, covering weddings across Suffolk.</p>
+      <div class="actions"><a class="btn" data-magnetic href="#contact">Enquire about your date</a><a class="btn btn--line" href="#what">What we do</a></div>
+    </div>
+  </div>
+</section>
+<section class="duo" id="us"><div class="container">
+  <figure data-reveal="clip"><img loading="lazy" src="img/p5.jpg" alt="A father and son walking hand in hand down a sunlit woodland path" width="1280" height="853"></figure>
+  <div>
+    <h2 data-split="lines">We’re Matt &amp; John</h2>
+    <p data-reveal="up">Father and son, and quite simply, we love what we do. We’re always up for a bit of fun, and we want you to feel comfortable being yourselves in front of the camera.</p>
+  </div>
+</div></section>
+<section class="reel" id="what" data-horizontal>
+  <div class="container head"><h2 data-split="lines">One team for the whole day</h2></div>
+  <div class="track" data-track>
+    <article class="shot"><figure><img loading="lazy" src="img/p1.jpg" alt="Newlyweds walking down church steps through confetti" width="1280" height="853"><span class="n">01</span></figure><h3>Wedding photography</h3><p>Relaxed and friendly, with genuine emotion and natural smiles.</p></article>
+    <article class="shot"><figure><img loading="lazy" src="img/p6.jpg" alt="Two gold wedding rings resting together" width="1280" height="800"><span class="n">02</span></figure><h3>Wedding video</h3><p>Filmed alongside the photographs, so the day runs as one.</p></article>
+    <article class="shot"><figure><img loading="lazy" src="img/p4.jpg" alt="A rocky coastline photographed from high above" width="1280" height="959"><span class="n">03</span></figure><h3>Drone</h3><p>Aerial shots of the venue and the whole party from above.</p></article>
+    <article class="shot"><figure><img loading="lazy" src="img/p7.jpg" alt="A white camera drone hovering close up" width="1280" height="774"><span class="n">04</span></figure><h3>Beyond weddings</h3><p>Portraits, family shoots, headshots and property photography too.</p></article>
+  </div>
+</section>
+<section class="booth" id="booth">
+  <img loading="lazy" src="img/p9.jpg" alt="Gold glitter sparkling against a soft blurred background" width="1280" height="798">
+  <div class="container">
+    <h2 data-split="chars">Glitter Booth</h2>
+    <p data-reveal="up">Our in-house open photo booth, perfect for big groups. Included in some wedding packages, or booked on its own.</p>
+  </div>
+</section>
+<section class="words" data-stack>
+  <div class="lead"><h2 data-split="lines">In their words</h2></div>
+  <div class="stage">
+    <blockquote data-stack-item><p>“The Photo Booth was perfect, everyone loved it and the drone shots were amazing!”</p><cite>Amy &amp; Dan</cite></blockquote>
+    <blockquote data-stack-item><p>“They also brought along their Glitter Booth which was superb for the arrival photos and then some fun shots with the props later in the evening.”</p><cite>Lee &amp; Billy</cite></blockquote>
+    <blockquote data-stack-item><p>“They were unbelievably friendly and chilled which helped any nerves we had.”</p><cite>Jade &amp; Lee</cite></blockquote>
+    <blockquote data-stack-item><p>“From golden hour to magical nighttime shots, they captured it all so beautifully.”</p><cite>A couple who booked photography and video</cite></blockquote>
+  </div>
+</section>
+<section class="contact" id="contact"><div class="container">
+  <h2 data-split="lines">Tell us about your day</h2>
+  <div data-reveal="up">
+    <dl>
+      <dt>Who</dt><dd>Matt &amp; John</dd>
+      <dt>Email</dt><dd><a href="mailto:info@awakenimages.co.uk">info@awakenimages.co.uk</a></dd>
+      <dt>Phone</dt><dd><a href="tel:+447751604315">07751 604315</a></dd>
+      <dt>Covering</dt><dd>Suffolk</dd>
+    </dl>
+    <div class="actions"><a class="btn" data-magnetic href="mailto:info@awakenimages.co.uk">Email us</a><a class="btn btn--line" href="tel:+447751604315">Call 07751 604315</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Awaken</p>
+  <div class="cols">
+    <p>Awaken Images. Wedding photography and video, Glitter Booth, headshots and property.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Awaken Images; details and reviews are taken from its own site.</p>
+      <p>Photos from Pixabay, not by Awaken Images: <a href="https://pixabay.com/photos/wedding-couple-marriage-1836315/">Pexels</a>, <a href="https://pixabay.com/photos/wedding-couple-marriage-ceremony-1353829/">ANURAG1112</a>, <a href="https://pixabay.com/photos/rocky-drone-photography-couple-10302457/">u_f7avop7wew</a>, <a href="https://pixabay.com/photos/father-son-walking-child-boy-2770301/">ljcor</a>, <a href="https://pixabay.com/photos/wedding-rings-engagement-rings-3611277/">qimono</a>, <a href="https://pixabay.com/photos/snowfall-winter-snow-snowflakes-201496/">kristamonique</a>.</p>
+    </div>
+  </div>
+</div></footer>
+<script>
+(() => {
+  const el = document.querySelector('[data-tc]'); if (!el) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const t0 = performance.now(), p = n => String(n).padStart(2, '0');
+  const tick = t => { const s = (t - t0) / 1000, f = Math.floor((s % 1) * 25); el.textContent = '00:' + p(Math.floor(s / 60)) + ':' + p(Math.floor(s % 60)) + ':' + p(f); requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

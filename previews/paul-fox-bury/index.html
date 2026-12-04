@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Paul Fox Photography, Bury St Edmunds wedding photographer | Concept preview</title>
+<meta name="description" content="A concept preview for Paul Fox, a fun wedding photographer based in Bury St Edmunds.">
+<meta name="theme-color" content="#14213d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
+<link rel="stylesheet" href="../kit/motion.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script defer src="../kit/motion.js"></script>
+<style>
+/* Hallmark · shape: Photo Deck · genre: playful · theme: custom (midnight navy, fox orange, cream) · job: enquire · draw: manual
+ * hero: a heavy display head on navy beside a fanned deck of three prints that spread as the page opens and lean to the pointer · nav: navy bar · footer: orange mark · imagery: photographs (Pixabay stand-ins) · signature: the fanned print deck, then a switch between his two styles, documentary and traditional
+ * axes: dark/heavy-display/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S4 R5 V5 · weakest: E, few facts on the site; his own tagline and coverage carry the page */
+/* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
+:root {
+  color-scheme: dark;
+  --color-navy: #14213d; --color-navy-2: #1d2d50; --color-cream: #fbf4ea; --color-cream-2: #d9d2c6; --color-muted: #9aa3b8; --color-rule: #34436a;
+  --color-fox: #f26b21; --color-fox-ink: #1a0d05; --color-focus: #f26b21; --color-shadow: rgb(0 0 0 / 0.55);
+  --font-display: "Bowlby One", ui-sans-serif, system-ui, sans-serif; --font-body: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --container: 1320px;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
+h1, h2 { text-wrap: balance; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.2em; }
+a, button { touch-action: manipulation; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.btn:active { transform: scale(0.97); }
+.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.cap { font-size: 0.75rem; }
+.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
+.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
+.top nav a { text-decoration: none; }
+.logo { text-decoration: none; white-space: nowrap; }
+.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
+.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
+.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.contact dt { font-size: 0.9375rem; }
+.contact dd { overflow-wrap: anywhere; }
+footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
+footer p + p { margin-top: var(--space-xs); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .actions .btn { flex: 1 1 100%; }
+  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
+  .hide-s { display: none; }
+  .contact dl { grid-template-columns: minmax(0, 1fr); }
+  .contact dt { border-bottom: 0; padding-bottom: 0; }
+  footer .bigmark { white-space: normal; }
+}
+body { margin: 0; background: var(--color-navy); color: var(--color-cream-2); font: 400 1.0625rem/1.65 var(--font-body); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-cream); line-height: 0.95; letter-spacing: -0.01em; }
+.banner { background: var(--color-fox); color: var(--color-fox-ink); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
+.cap { color: var(--color-muted); }
+.btn { background: var(--color-fox); color: var(--color-fox-ink); border-radius: 12px; }
+.btn--line { color: var(--color-cream); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-cream); color: var(--color-navy); } .btn--line:hover { background: var(--color-cream); color: var(--color-navy); box-shadow: none; } a:not(.btn):hover { color: var(--color-fox); } }
+.logo { font-family: var(--font-display); font-size: 1.375rem; color: var(--color-cream); }
+.logo span { color: var(--color-fox); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; min-height: calc(100svh - 120px); padding-block: var(--space-xl); }
+.hero h1 { font-size: clamp(2.75rem, 5.2vw, 5.5rem); overflow-wrap: normal; }
+.hero h1 + p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 34ch; color: var(--color-cream); }
+.deck { position: relative; height: min(70svh, 620px); }
+.deck figure { position: absolute; top: 50%; left: 50%; width: 58%; aspect-ratio: 4 / 5; background: var(--color-cream); padding: var(--space-sm) var(--space-sm) var(--space-xl); box-shadow: 0 30px 60px -20px var(--color-shadow); transition: transform 900ms var(--ease-out); }
+.deck figure img { width: 100%; height: 100%; object-fit: cover; }
+.deck figure:nth-child(1) { transform: translate(-50%, -50%) rotate(var(--r, -9deg)) translateX(var(--x, -34%)); }
+.deck figure:nth-child(2) { transform: translate(-50%, -50%) rotate(var(--r, 8deg)) translateX(var(--x, 34%)); }
+.deck figure:nth-child(3) { transform: translate(-50%, -50%) rotate(var(--r, -1deg)); }
+.js.m-wait .deck figure, .js:not(.m-on):not(.m-off) .deck figure { --r: 0deg; --x: 0%; }
+.deck .tag { position: absolute; right: 2%; bottom: 4%; background: var(--color-fox); color: var(--color-fox-ink); font: 400 1.25rem/1 var(--font-display); padding: var(--space-sm) var(--space-md); border-radius: 12px; transform: rotate(-6deg); }
+.story { padding-block: var(--space-3xl) 0; }
+.story .lead { text-align: left; padding-bottom: var(--space-xl); }
+.story h2 { font-size: clamp(2.75rem, 6vw, 6rem); max-width: 14ch; }
+.story .stage { position: relative; display: grid; height: 100svh; }
+.story article { grid-area: 1 / 1; position: relative; overflow: clip; }
+.story article img { width: 100%; height: 100%; object-fit: cover; }
+.story article p { position: absolute; left: var(--gutter); bottom: var(--space-2xl); max-width: 18ch; font: 400 clamp(2rem, 4.4vw, 4rem)/1 var(--font-display); color: var(--color-cream); text-shadow: 0 2px 30px var(--color-shadow); }
+.style { padding-block: var(--space-4xl) var(--space-3xl); }
+.style .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.style h2 { font-size: clamp(2.5rem, 4.8vw, 4.75rem); }
+.tabs { display: inline-flex; gap: 4px; padding: 4px; background: var(--color-navy-2); border-radius: 14px; margin-bottom: var(--space-lg); }
+.tabs button { font: 600 1rem/1 var(--font-body); border: 0; border-radius: 10px; padding: var(--space-md) var(--space-lg); min-height: 48px; background: transparent; color: var(--color-cream); cursor: pointer; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); touch-action: manipulation; user-select: none; }
+.tabs button:active { transform: scale(0.97); }
+.tabs button:disabled { opacity: 0.5; cursor: not-allowed; }
+.tabs button[aria-selected="true"] { background: var(--color-fox); color: var(--color-fox-ink); }
+.tabs button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; transition: none; }
+.panel p { font-size: clamp(1.375rem, 2.2vw, 1.875rem); line-height: 1.35; color: var(--color-cream); max-width: 30ch; }
+.panel[hidden] { display: none; }
+.panel p + p { margin-top: var(--space-md); font-size: 1.0625rem; color: var(--color-cream-2); }
+.wow { padding-block: var(--space-3xl) var(--space-4xl); }
+.wow p { font: 400 clamp(2.5rem, 7.4vw, 7.5rem)/0.98 var(--font-display); color: var(--color-cream); max-width: 16ch; }
+.wow p .o { color: var(--color-fox); }
+.cover { background: var(--color-fox); color: var(--color-fox-ink); padding-block: var(--space-md); font: 400 clamp(1.75rem, 4vw, 3.5rem)/1 var(--font-display); }
+.cover span { padding-inline: var(--space-xl); white-space: nowrap; }
+.contact { padding-block: var(--space-3xl); }
+.contact h2 { font-size: clamp(2.75rem, 5.6vw, 5.5rem); }
+.contact h2 + p { margin-top: var(--space-md); max-width: 34ch; }
+.contact dl { border-top: 1px solid var(--color-cream); }
+.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-cream); }
+footer { background: var(--color-navy-2); color: var(--color-cream-2); }
+footer .bigmark { font-family: var(--font-display); color: var(--color-fox); font-size: clamp(3rem, 15vw, 16rem); }
+[data-intro] { --intro-bg: var(--color-fox); --intro-ink: var(--color-navy); }
+.intro-word { font-family: var(--font-display); font-size: clamp(3rem, 10vw, 9rem); }
+body { --cursor: var(--color-fox); --progress: var(--color-fox); }
+@media (prefers-reduced-motion: reduce) { .deck figure { transition: none; } }
+@media (max-width: 960px) {
+  .hero .container, .style .container { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .deck { height: 440px; }
+  .story .stage { display: block; height: auto; } .story article { height: 70svh; }
+}
+@media (max-width: 560px) { .hero h1 { font-size: 10vw; } .deck { height: 360px; } .deck figure:nth-child(1) { --x: -22%; } .deck figure:nth-child(2) { --x: 22%; } .deck figure { width: 56%; padding: var(--space-xs) var(--space-xs) var(--space-lg); } footer .bigmark { font-size: 22vw; } .tabs { display: flex; } .tabs button { flex: 1; padding-inline: var(--space-sm); } }
+</style>
+</head>
+<body data-cursor>
+<div data-progress></div>
+<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Paul Fox</span></div>
+<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Paul Fox Photography.</div>
+<header class="top"><div class="container">
+  <a class="logo" href="#top">Paul <span>Fox</span></a>
+  <nav aria-label="Sections"><a href="#story">Portfolio</a><a href="#style">My style</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Enquire</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="container" data-hero>
+  <div>
+    <h1 data-split="lines">Fun wedding photography in&nbsp;Bury St&nbsp;Edmunds</h1>
+    <p data-reveal="up">Covering Suffolk, Norwich, East Anglia and the rest of the UK.</p>
+    <div class="actions" data-reveal="up"><a class="btn" data-magnetic href="#contact">Check your date</a><a class="btn btn--line" href="#style">My style</a></div>
+  </div>
+  <div class="deck" data-deck aria-label="Three wedding prints, fanned out">
+    <figure><img fetchpriority="high" src="img/p1.jpg" alt="A bride and groom dancing together" width="901" height="1280"></figure>
+    <figure><img loading="lazy" src="img/p6.jpg" alt="A groom lifting his bride on a tree-lined path" width="1280" height="853"></figure>
+    <figure><img loading="lazy" src="img/p0.jpg" alt="A bride twirling her dress beneath a stone archway" width="1280" height="902"></figure>
+    <span class="tag" aria-hidden="true">Hi, I’m Paul!</span>
+  </div>
+</div></section>
+<section class="story" id="story" data-stack>
+  <div class="container lead"><h2 data-split="lines">Your wedding story, frame by frame</h2></div>
+  <div class="stage">
+    <article data-stack-item><img loading="lazy" style="object-position: 50% 85%" src="img/p7.jpg" alt="A couple in silhouette holding hands at sunset" width="1280" height="852"><p>The quiet, intimate glances</p></article>
+    <article data-stack-item><img loading="lazy" src="img/p9.jpg" alt="Groomsmen raising beer bottles in a toast" width="1280" height="855"><p>Love, laughter and a toast or two</p></article>
+    <article data-stack-item><img loading="lazy" src="img/p0.jpg" alt="A bride twirling her dress beneath a stone archway" width="1280" height="902"><p>Portraits of you both to keep</p></article>
+  </div>
+</section>
+<section class="style" id="style"><div class="container">
+  <h2 data-split="lines">A blend of two styles</h2>
+  <div data-reveal="up">
+    <div class="tabs" role="tablist" aria-label="Photography style">
+      <button role="tab" id="t1" aria-selected="true" aria-controls="s1">Documentary</button>
+      <button role="tab" id="t2" aria-selected="false" aria-controls="s2" tabindex="-1">Traditional</button>
+    </div>
+    <div class="panel" id="s1" role="tabpanel" aria-labelledby="t1"><p>Capturing the little moments you might have missed, so the photographs tell the story of your day.</p><p>A relaxed, friendly approach, so you and your guests feel comfortable and the emotion is genuine.</p></div>
+    <div class="panel" id="s2" role="tabpanel" aria-labelledby="t2" hidden><p>Stunning portraits of you both, to remember for the rest of your life together.</p><p>As a proud member of the National Bridal Service, Paul is dedicated to the highest standard of wedding photography.</p></div>
+  </div>
+</div></section>
+<section class="wow"><div class="container">
+  <p data-split="words" data-scrub>Capturing the moments of today that will <span class="o">wow your heart</span> tomorrow</p>
+</div></section>
+<div class="cover" data-marquee="36" aria-label="Areas covered"><p><span>Bury St Edmunds</span><span>Suffolk</span><span>Norwich</span><span>East Anglia</span><span>The rest of the UK</span><span>Bury St Edmunds</span><span>Suffolk</span><span>Norwich</span><span>East Anglia</span><span>The rest of the UK</span></p></div>
+<section class="contact" id="contact"><div class="container">
+  <div>
+    <h2 data-split="lines">Let’s talk about your day</h2>
+    <p data-reveal="up">For all enquiries and bookings, drop Paul an email.</p>
+  </div>
+  <div data-reveal="up">
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:paulefox@paulfoxphotography.net">paulefox@paulfoxphotography.net</a></dd>
+      <dt>Based</dt><dd>Bury St Edmunds, Suffolk</dd>
+      <dt>Member</dt><dd>National Bridal Service</dd>
+    </dl>
+    <div class="actions"><a class="btn" data-magnetic href="mailto:paulefox@paulfoxphotography.net">Email Paul</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="container">
+  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Paul Fox</p>
+  <div class="cols">
+    <p>Paul Fox Photography, Bury St Edmunds.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Paul Fox Photography; details are taken from its own site.</p>
+      <p>Photos from Pixabay, not by Paul Fox: <a href="https://pixabay.com/photos/woman-dance-dress-wedding-hindu-2178480/">Pexels</a>, <a href="https://pixabay.com/photos/couple-dance-love-people-ties-8880214/">Surprising_Media</a>, <a href="https://pixabay.com/photos/couple-wedding-park-newlyweds-443600/">toanmda</a>, <a href="https://pixabay.com/photos/sunset-wedding-silhouettes-marriage-698501/">StockSnap</a>.</p>
+    </div>
+  </div>
+</div></footer>
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const pick = t => tabs.forEach(b => { const on = b === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; document.getElementById(b.getAttribute('aria-controls')).hidden = !on; });
+  tabs.forEach((b, i) => { b.addEventListener('click', () => pick(b)); b.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; pick(n); n.focus(); } }); });
+  const deck = document.querySelector('[data-deck]');
+  if (deck && matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    deck.addEventListener('pointermove', e => { const r = deck.getBoundingClientRect(), k = (e.clientX - r.left) / r.width - 0.5; deck.style.transform = 'rotate(' + (k * 4).toFixed(2) + 'deg)'; });
+    deck.addEventListener('pointerleave', () => { deck.style.transform = ''; });
+    deck.style.transition = 'transform 600ms cubic-bezier(0.23, 1, 0.32, 1)';
+  }
+})();
+</script>
+</body>
+</html>
