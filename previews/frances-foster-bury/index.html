@@ -4,219 +4,464 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Frances Foster, Suffolk wedding photographer | Concept preview</title>
-<meta name="description" content="A concept preview for Frances Foster, a Suffolk wedding photographer based near Bury St Edmunds.">
-<meta name="theme-color" content="#f7efdc">
+<title>Frances Foster | Concept preview</title>
+<meta name="description" content="A concept preview for Frances Foster, a natural, joyful wedding photographer based near Bury St Edmunds, Suffolk.">
+<meta name="theme-color" content="#f5efe6">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Mulish:wght@400;500;700&display=swap" rel="stylesheet">
-<script>(r=>{r.classList.add('js','m-wait');setTimeout(()=>{if(!r.classList.contains('m-on'))r.classList.add('m-off');r.classList.remove('m-wait')},2500)})(document.documentElement)</script>
-<link rel="stylesheet" href="../kit/motion.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300;0,400;1,300&family=Mona+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-<script defer src="../kit/motion.js"></script>
 <style>
-/* Hallmark · shape: Love Letter · genre: playful · theme: custom (buttercream, poppy, garden green) · job: enquire by email · draw: manual
- * hero: a warm chunky serif head left, a tall oval photograph right ringed by a slowly turning seal of her own line · nav: cream bar · footer: green with a poppy mark · imagery: photographs (Pixabay stand-ins) · signature: the turning seal reading only twenty weddings a year, and a couple's thank-you note scrubbed in word by word
- * axes: light/soft-serif/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, the oval and seal lean decorative; both carry real copy from the site */
+/* Hallmark · shape: Keepsake · genre: editorial · theme: custom (warm paper, fireside ink, claret, blush) · job: enquire by email · draw: manual
+ * hero: her own line set huge in a light display serif, ringed by a loose scatter of prints; scrolling pulls the prints apart and opens one photograph from a slit to full bleed · nav: floating paper bar that tucks away on scroll · footer: ink with her name scrubbed in · imagery: one film grade across every photograph (Pixabay stand-ins) · signature: the scatter opening into a single photograph, and her grandma's two wedding photos told beside an old print
+ * axes: light/serif-display/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: none called out; every line of copy is hers, from her home, about, stories and FAQ pages */
 /* waive theme-motion: the client brief asks for a high-end motion site; all motion is transform, opacity and clip-path, off under reduced motion */
 :root {
   color-scheme: light;
-  --color-cream: #f7efdc; --color-cream-2: #efe2c4; --color-ink: #23402f; --color-ink-2: #3d4a3f; --color-muted: #6c7268; --color-rule: #dccfae;
-  --color-poppy: #c4313e; --color-poppy-ink: #fff6ef; --color-focus: #d9434f;
-  --font-display: "Caprasimo", ui-serif, Georgia, serif; --font-body: "Mulish", ui-sans-serif, system-ui, sans-serif;
-  --container: 1280px;
-  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 112px; --space-4xl: 160px;
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --gutter: clamp(18px, 4vw, 60px);
+  --paper: #f5efe6; --paper-2: #ece3d6; --ink: #2a1d1a; --ink-2: #5b4a44; --muted: #85736a; --rule: #ddd0bf;
+  --claret: #7a2836; --claret-ink: #fbf3ec; --blush: #e8c7bb; --night: #1f1614; --night-2: #2b201d; --focus: #7a2836;
+  --veil: rgb(31 22 20 / 0.42); --shadow: rgb(42 29 26 / 0.22);
+  --serif: "Noto Serif Display", ui-serif, Georgia, serif; --sans: "Mona Sans", ui-sans-serif, system-ui, sans-serif;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 144px; --s-11: 200px;
+  --gutter: clamp(16px, 4vw, 56px); --wide: 1440px; --mid: 1180px; --text: 640px;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1); --ease-io: cubic-bezier(0.77, 0, 0.175, 1);
 }
 *, *::before, *::after { box-sizing: border-box; }
 html, body { overflow-x: clip; }
 html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
-h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
-h1, h2, h3 { overflow-wrap: break-word; min-width: 0; }
-h1, h2 { text-wrap: balance; }
+body { margin: 0; background: var(--paper); color: var(--ink-2); font: 400 1.0625rem/1.65 var(--sans); }
+h1, h2, h3, p, figure, blockquote, ol, ul { margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 300; color: var(--ink); line-height: 1; letter-spacing: -0.02em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
 img { display: block; max-width: 100%; }
-a { color: inherit; text-underline-offset: 0.2em; }
+a { color: inherit; text-underline-offset: 0.22em; }
 a, button { touch-action: manipulation; }
-.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 var(--space-lg); font: 600 1rem/1 var(--font-body); text-decoration: none; white-space: nowrap; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 160ms var(--ease-out); user-select: none; }
+.wrap { width: 100%; max-width: var(--wide); margin-inline: auto; padding-inline: var(--gutter); }
+.mid { max-width: var(--mid); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2); min-height: 54px; padding: 0 var(--s-6); border-radius: 999px; font: 500 1rem/1 var(--sans); text-decoration: none; white-space: nowrap; background: var(--claret); color: var(--claret-ink); border: 0; cursor: pointer; user-select: none; transition: background-color 220ms var(--ease), color 220ms var(--ease), transform 160ms var(--ease); }
 .btn:active { transform: scale(0.97); }
-.btn.btn--line { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
-a:focus-visible, .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
-.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
-.cap { font-size: 0.75rem; }
-.top .container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); min-height: 80px; }
-.top nav { display: flex; gap: var(--space-xl); font-size: 0.9375rem; }
-.top nav a { text-decoration: none; }
-.logo { text-decoration: none; white-space: nowrap; }
-.contact .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); }
-.contact dl { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); }
-.contact dt, .contact dd { padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
-.contact dt { font-size: 0.9375rem; }
-.contact dd { overflow-wrap: anywhere; }
-footer { padding-block: var(--space-2xl) calc(var(--space-2xl) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
-footer .bigmark { line-height: 0.85; white-space: nowrap; margin-bottom: var(--space-2xl); }
-footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-xl); }
-footer p + p { margin-top: var(--space-xs); }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
-@media (max-width: 960px) { .top nav { display: none; } .contact .container, footer .cols { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 560px) {
-  .actions .btn { flex: 1 1 100%; }
-  .top .btn { min-height: 46px; padding: 0 var(--space-md); }
-  .hide-s { display: none; }
-  .contact dl { grid-template-columns: minmax(0, 1fr); }
-  .contact dt { border-bottom: 0; padding-bottom: 0; }
-  footer .bigmark { white-space: normal; }
+.btn.line { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px currentColor; }
+.btn.light { background: var(--paper); color: var(--ink); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; transition: none; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--ink); color: var(--paper); }
+  .btn.line:hover { background: var(--ink); color: var(--paper); box-shadow: none; }
+  .btn.light:hover { background: var(--blush); color: var(--ink); }
 }
-body { margin: 0; background: var(--color-cream); color: var(--color-ink-2); font: 400 1.0625rem/1.65 var(--font-body); }
-h1, h2, h3 { font-family: var(--font-display); font-weight: 400; color: var(--color-ink); line-height: 0.98; letter-spacing: -0.01em; }
-.banner { background: var(--color-ink); color: var(--color-cream); font-size: 0.8125rem; text-align: center; padding: var(--space-xs) var(--gutter); }
-.cap { color: var(--color-muted); }
-.btn { background: var(--color-poppy); color: var(--color-poppy-ink); border-radius: 999px; }
-.btn--line { color: var(--color-ink); }
-@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--color-ink); color: var(--color-cream); } .btn--line:hover { background: var(--color-ink); color: var(--color-cream); box-shadow: none; } a:not(.btn):hover { color: var(--color-poppy); } }
-.logo { font-family: var(--font-display); font-size: 1.5rem; color: var(--color-ink); }
-.hero .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: center; min-height: calc(100svh - 120px); padding-block: var(--space-xl); }
-.hero h1 { font-size: clamp(3rem, 6vw, 6.25rem); overflow-wrap: normal; }
-.hero p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 32ch; }
-.oval { position: relative; justify-self: center; width: min(100%, 440px); }
-.oval figure { border-radius: 50% / 50%; overflow: clip; aspect-ratio: 3 / 4.2; }
-.oval figure img { width: 100%; height: 112%; object-fit: cover; }
-.seal { position: absolute; width: 168px; height: 168px; left: -56px; bottom: 8%; background: var(--color-poppy); color: var(--color-poppy-ink); border-radius: 50%; display: grid; place-items: center; }
-.seal svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.seal text { font: 700 13.5px var(--font-body); fill: currentColor; }
-.seal b { font-family: var(--font-display); font-weight: 400; font-size: 3.25rem; line-height: 1; }
-.hi { padding-block: var(--space-3xl); }
-.hi .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
-.hi figure { overflow: clip; border-radius: 240px 240px 24px 24px; aspect-ratio: 4 / 5; }
-.hi figure img { width: 100%; height: 100%; object-fit: cover; }
-.hi h2 { font-size: clamp(2.75rem, 5.4vw, 5.25rem); }
-.hi h2 + p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 42ch; }
-.hi p + p { margin-top: var(--space-md); max-width: 42ch; }
-.note { background: var(--color-poppy); color: var(--color-poppy-ink); padding-block: var(--space-4xl); }
-.note blockquote p { font-family: var(--font-display); font-size: clamp(2.5rem, 7vw, 7rem); line-height: 1; color: var(--color-poppy-ink); max-width: 14ch; }
-.note blockquote p + p { font-family: var(--font-body); font-size: 1.25rem; line-height: 1.5; max-width: 40ch; margin-top: var(--space-xl); }
-.note cite { display: block; margin-top: var(--space-lg); font-style: normal; font-weight: 700; }
-.kind { padding-block: var(--space-3xl); }
-.kind .container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl); }
-.kind blockquote { border-top: 2px solid var(--color-ink); padding-top: var(--space-lg); }
-.kind blockquote p { font-family: var(--font-display); font-size: clamp(1.5rem, 2.4vw, 2.25rem); line-height: 1.15; color: var(--color-ink); }
-.kind cite { display: block; margin-top: var(--space-md); font-style: normal; color: var(--color-muted); }
-.where { padding-block: var(--space-3xl); background: var(--color-cream-2); }
-.where h2 { font-size: clamp(2.5rem, 5vw, 5rem); max-width: 16ch; margin-bottom: var(--space-xl); }
-.where ul { list-style: none; padding: 0; border-top: 1px solid var(--color-ink); }
-.where li { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); padding-block: var(--space-lg); border-bottom: 1px solid var(--color-rule); }
-.where li h3 { font-size: clamp(2rem, 4.6vw, 4.25rem); }
-.where li figure { width: clamp(96px, 14vw, 180px); aspect-ratio: 1; border-radius: 50%; overflow: clip; flex: none; }
-.where li figure img { width: 100%; height: 100%; object-fit: cover; }
-.twenty { padding-block: var(--space-4xl); }
-.twenty .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: center; }
-.twenty .num { font-family: var(--font-display); color: var(--color-poppy); font-size: clamp(9rem, 26vw, 24rem); line-height: 0.8; }
-.twenty h2 { font-size: clamp(2.25rem, 4vw, 3.75rem); }
-.twenty h2 + p { margin-top: var(--space-lg); font-size: 1.1875rem; max-width: 40ch; }
-.contact { padding-block: var(--space-3xl); background: var(--color-cream-2); }
-.contact h2 { font-size: clamp(2.75rem, 5.6vw, 5.5rem); }
-.contact h2 + p { margin-top: var(--space-md); max-width: 34ch; }
-.contact dl { border-top: 1px solid var(--color-ink); }
-.contact dt { color: var(--color-muted); } .contact dd { color: var(--color-ink); }
-footer { background: var(--color-ink); color: color-mix(in srgb, var(--color-cream) 72%, transparent); }
-footer .bigmark { font-family: var(--font-display); color: var(--color-poppy); font-size: clamp(3rem, 15vw, 15rem); }
-footer a:focus-visible { outline-color: var(--color-cream); }
-[data-intro] { --intro-bg: var(--color-poppy); --intro-ink: var(--color-poppy-ink); }
-.intro-word { font-family: var(--font-display); font-size: clamp(3rem, 10vw, 9rem); }
-body { --cursor: var(--color-poppy); --progress: var(--color-poppy); }
-@media (prefers-reduced-motion: no-preference) { .seal svg { animation: turn 28s linear infinite; } @keyframes turn { to { transform: rotate(360deg); } } }
+.note { background: var(--ink); color: var(--paper); font-size: 0.8125rem; text-align: center; padding: var(--s-2) var(--gutter); position: relative; z-index: 30; }
+
+/* nav */
+.nav { position: fixed; top: calc(var(--s-3) + 34px); left: 0; right: 0; z-index: 20; pointer-events: none; transition: transform 500ms var(--ease); }
+.nav.scrolled { transform: translateY(-34px); }
+.nav.away { transform: translateY(-180%); }
+.nav .bar { pointer-events: auto; display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); max-width: var(--mid); margin-inline: auto; padding: var(--s-2) var(--s-2) var(--s-2) var(--s-5); border-radius: 999px; background: color-mix(in srgb, var(--paper) 78%, transparent); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); box-shadow: 0 1px 0 var(--rule), 0 12px 40px -24px var(--shadow); }
+.nav .name { font: 400 1.375rem/1 var(--serif); color: var(--ink); text-decoration: none; white-space: nowrap; }
+.nav ul { list-style: none; padding: 0; display: flex; gap: var(--s-6); font-size: 0.9375rem; }
+.nav ul a { text-decoration: none; color: var(--ink-2); }
+.nav .btn { min-height: 44px; padding: 0 var(--s-5); }
+@media (hover: hover) and (pointer: fine) { .nav ul a:hover { color: var(--claret); } }
+
+/* hero */
+.hero { position: relative; min-height: 100svh; display: grid; place-items: center; overflow: clip; isolation: isolate; padding: var(--s-10) var(--gutter) var(--s-8); }
+.hero .copy { position: relative; z-index: 3; text-align: center; width: min(100%, 1100px); }
+.hero h1 { font-size: clamp(3.25rem, 8.6vw, 9.25rem); line-height: 0.94; }
+.hero h1 span { display: block; }
+.hero .copy p { margin: var(--s-5) auto 0; max-width: 36ch; font-size: 1.125rem; color: var(--ink-2); }
+.hero .acts { display: flex; flex-wrap: wrap; gap: var(--s-3); justify-content: center; margin-top: var(--s-6); }
+.scatter { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.scatter figure { position: absolute; overflow: clip; border-radius: 6px; box-shadow: 0 24px 60px -30px var(--shadow); }
+.scatter img { width: 100%; height: 100%; object-fit: cover; }
+.scatter .a { width: 15vw; aspect-ratio: 4 / 5; left: 4%; top: 18%; }
+.scatter .b { width: 11vw; aspect-ratio: 1; left: 15%; bottom: 8%; }
+.scatter .c { width: 13vw; aspect-ratio: 3 / 4; right: 5%; top: 14%; }
+.scatter .d { width: 16vw; aspect-ratio: 4 / 3; right: 9%; bottom: 7%; }
+.scatter .e { width: 9vw; aspect-ratio: 3 / 4; left: 27%; top: 9%; }
+.scatter .f { width: 9vw; aspect-ratio: 1; right: 23%; top: 7%; }
+.opening { position: relative; z-index: 2; }
+.opening figure { aspect-ratio: 16 / 9; overflow: clip; }
+.opening img { width: 100%; height: 100%; object-fit: cover; }
+.opening p { position: absolute; left: var(--gutter); bottom: var(--s-7); max-width: 20ch; font: 300 clamp(1.75rem, 3.4vw, 3.25rem)/1.05 var(--serif); color: var(--claret-ink); }
+.motion .opening { position: absolute; inset: 0; pointer-events: none; }
+.motion .opening figure { position: absolute; inset: 0; aspect-ratio: auto; clip-path: inset(50% 50% 50% 50% round 8px); }
+.motion .opening figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, var(--veil), transparent 55%); }
+.motion .opening p { z-index: 2; opacity: 0; }
+
+/* statement */
+.state { padding-block: var(--s-11) var(--s-10); }
+.state p { font: 300 clamp(1.875rem, 4.1vw, 3.875rem)/1.14 var(--serif); color: var(--ink); max-width: 26ch; letter-spacing: -0.015em; }
+.state .who { margin-top: var(--s-6); font: 500 0.9375rem/1.4 var(--sans); color: var(--muted); }
+
+/* feel */
+.feel { padding-bottom: var(--s-10); }
+.feel h2 { font-size: clamp(3.5rem, 11.5vw, 12rem); line-height: 0.98; letter-spacing: -0.035em; }
+.feel h2 > span { display: flex; align-items: center; gap: 0.18em; flex-wrap: nowrap; }
+.feel h2 > span:nth-child(2) { justify-content: flex-end; }
+.pill { display: inline-block; flex: none; width: 1.9em; height: 0.78em; border-radius: 999px; overflow: clip; translate: 0 0.04em; }
+.pill img { width: 100%; height: 100%; object-fit: cover; }
+.feel .touch { margin-top: var(--s-6); font: 300 italic clamp(1.5rem, 3vw, 2.75rem)/1.1 var(--serif); color: var(--claret); text-align: right; }
+
+/* stories */
+.stories { background: var(--night); color: color-mix(in srgb, var(--paper) 78%, transparent); overflow: clip; }
+.stories .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-7); align-items: end; padding-block: var(--s-10) var(--s-7); }
+.stories h2 { color: var(--paper); font-size: clamp(2.75rem, 6vw, 6rem); }
+.stories .head p { max-width: 40ch; }
+.rail { display: flex; gap: var(--s-5); padding: 0 var(--gutter) var(--s-9); width: max-content; }
+.story { flex: none; width: clamp(260px, 28vw, 420px); }
+.story:nth-child(even) { margin-top: var(--s-9); }
+.story figure { aspect-ratio: 4 / 5; overflow: clip; border-radius: 6px; }
+.story img { width: 100%; height: 112%; object-fit: cover; transition: transform 900ms var(--ease); }
+.story h3 { color: var(--paper); font-size: clamp(1.625rem, 2.2vw, 2.125rem); margin-top: var(--s-4); }
+.story p { font-size: 0.9375rem; margin-top: var(--s-1); }
+@media (hover: hover) and (pointer: fine) { .story:hover img { transform: scale(1.04); } }
+.stories .more { padding: 0 var(--gutter) var(--s-10); max-width: var(--wide); margin-inline: auto; font-size: 0.9375rem; }
+.stories .cap { color: color-mix(in srgb, var(--paper) 55%, transparent); font-size: 0.8125rem; }
+
+/* kind words */
+.words { padding-block: var(--s-10); text-align: center; }
+.words .stage { display: grid; max-width: 1000px; margin-inline: auto; min-height: 15em; align-items: center; }
+.words blockquote { grid-area: 1 / 1; transition: opacity 700ms var(--ease), filter 700ms var(--ease), transform 700ms var(--ease); }
+.words blockquote[aria-hidden="true"] { opacity: 0; filter: blur(8px); transform: translateY(12px); pointer-events: none; }
+.words blockquote p { font: 300 clamp(2rem, 4.6vw, 4.25rem)/1.08 var(--serif); color: var(--ink); letter-spacing: -0.02em; }
+.words cite { display: block; margin-top: var(--s-5); font: 500 0.9375rem/1 var(--sans); font-style: normal; color: var(--claret); }
+.words .ctl { display: flex; justify-content: center; align-items: center; gap: var(--s-4); margin-top: var(--s-7); }
+.words .ctl button { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--rule); background: transparent; color: var(--ink); font: 400 1.25rem/1 var(--sans); cursor: pointer; transition: background-color 200ms var(--ease), transform 160ms var(--ease); }
+.words .ctl button:active { transform: scale(0.94); }
+.words .ctl span { font-size: 0.875rem; color: var(--muted); min-width: 4ch; font-variant-numeric: tabular-nums; }
+@media (hover: hover) and (pointer: fine) { .words .ctl button:hover { background: var(--paper-2); } }
+
+/* grandma */
+.gran { background: var(--paper-2); padding-block: var(--s-10); }
+.gran .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--s-9); align-items: start; }
+.gran figure { position: sticky; top: var(--s-9); aspect-ratio: 4 / 5; overflow: clip; border-radius: 6px; }
+.gran figure img { width: 100%; height: 100%; object-fit: cover; }
+.gran .txt { padding-block: var(--s-9); }
+.gran h2 { font-size: clamp(2.75rem, 5.4vw, 5.25rem); }
+.gran .txt p { margin-top: var(--s-5); font-size: 1.1875rem; max-width: 38ch; }
+.gran .txt p.big { font: 300 clamp(1.625rem, 2.6vw, 2.375rem)/1.2 var(--serif); color: var(--ink); max-width: 22ch; margin-top: var(--s-8); }
+
+/* how */
+.how { padding-block: var(--s-10); }
+.how .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s-9); }
+.how h2 { font-size: clamp(2.75rem, 5.4vw, 5.25rem); position: sticky; top: var(--s-10); }
+.steps { list-style: none; padding: 0; position: relative; }
+.steps::before { content: ""; position: absolute; left: 22px; top: var(--s-2); bottom: var(--s-2); width: 1px; background: var(--rule); }
+.steps .line { position: absolute; left: 22px; top: var(--s-2); bottom: var(--s-2); width: 1px; background: var(--claret); transform-origin: top; }
+.steps li { position: relative; display: grid; grid-template-columns: 45px minmax(0, 1fr); gap: var(--s-5); padding-bottom: var(--s-8); }
+.steps li:last-child { padding-bottom: 0; }
+.steps .n { width: 45px; height: 45px; border-radius: 50%; background: var(--paper); border: 1px solid var(--claret); color: var(--claret); display: grid; place-items: center; font: 400 1rem/1 var(--serif); font-variant-numeric: tabular-nums; position: relative; }
+.steps h3 { font-size: clamp(1.75rem, 2.6vw, 2.5rem); }
+.steps p { margin-top: var(--s-2); max-width: 44ch; }
+
+/* twenty */
+.twenty { position: relative; min-height: 100svh; display: grid; align-items: end; overflow: clip; isolation: isolate; color: var(--claret-ink); }
+.twenty > img { position: absolute; inset: -8% 0; width: 100%; height: 116%; object-fit: cover; z-index: -2; }
+.twenty::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, color-mix(in srgb, var(--night) 82%, transparent), transparent 70%); }
+.twenty .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--s-7); align-items: end; padding-block: var(--s-9); }
+.twenty b { font: 300 clamp(10rem, 28vw, 26rem)/0.78 var(--serif); letter-spacing: -0.05em; color: var(--paper); font-variant-numeric: tabular-nums; }
+.twenty h2 { color: var(--paper); font-size: clamp(2.25rem, 4.2vw, 4rem); }
+.twenty p { margin-top: var(--s-4); max-width: 40ch; font-size: 1.125rem; }
+.twenty .btn { margin-top: var(--s-6); }
+
+/* about her */
+.her { padding-block: var(--s-10); }
+.her h2 { font-size: clamp(2.75rem, 5.4vw, 5.25rem); max-width: 14ch; }
+.her .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4); margin-top: var(--s-8); }
+.her article { background: var(--paper-2); border-radius: 18px; padding: var(--s-6) var(--s-5); min-height: 300px; display: flex; flex-direction: column; justify-content: space-between; transition: transform 500ms var(--ease), background-color 300ms var(--ease); }
+.her article b { font: 300 3rem/1 var(--serif); color: var(--claret); font-variant-numeric: tabular-nums; }
+.her article p { font: 300 clamp(1.25rem, 1.6vw, 1.5rem)/1.25 var(--serif); color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .her article:hover { transform: translateY(-6px) rotate(-0.6deg); background: var(--blush); } }
+
+/* contact */
+.hello { background: var(--night); color: color-mix(in srgb, var(--paper) 78%, transparent); padding-block: var(--s-11) var(--s-10); text-align: center; position: relative; overflow: clip; isolation: isolate; }
+.hello > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.28; z-index: -1; }
+.hello h2 { color: var(--paper); font-size: clamp(3rem, 9vw, 9rem); max-width: 12ch; margin-inline: auto; }
+.hello p { margin: var(--s-5) auto 0; max-width: 40ch; font-size: 1.125rem; }
+.hello .acts { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-3); margin-top: var(--s-7); }
+.hello .btn.line { color: var(--paper); }
+.hello .mail { margin-top: var(--s-6); font-size: 1rem; overflow-wrap: anywhere; }
+.hello a:focus-visible, footer a:focus-visible { outline-color: var(--paper); }
+@media (hover: hover) and (pointer: fine) { .hello .btn.line:hover { background: var(--paper); color: var(--ink); } }
+
+footer { background: var(--night-2); color: color-mix(in srgb, var(--paper) 62%, transparent); padding-block: var(--s-8) calc(var(--s-7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .mark { font: 300 clamp(3.5rem, 13.5vw, 14rem)/0.85 var(--serif); color: var(--blush); letter-spacing: -0.045em; white-space: nowrap; margin-bottom: var(--s-7); }
+footer .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--s-6); }
+footer p + p { margin-top: var(--s-2); }
+
+/* pointer follower */
+.dot { display: none; position: fixed; left: 0; top: 0; z-index: 40; width: 84px; height: 84px; translate: -50% -50%; border-radius: 50%; background: var(--claret); color: var(--claret-ink); place-items: center; font: 500 0.875rem/1 var(--sans); pointer-events: none; }
+.motion .dot { display: grid; opacity: 0; scale: 0.4; transition: opacity 250ms var(--ease), scale 350ms var(--ease); }
+.motion .dot.on { opacity: 1; scale: 1; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* loader */
+.curtain { position: fixed; inset: 0; z-index: 50; background: var(--claret); display: grid; place-items: center; color: var(--claret-ink); pointer-events: none; }
+.curtain span { font: 300 clamp(2.5rem, 7vw, 6rem)/1 var(--serif); letter-spacing: -0.03em; }
+html:not(.motion) .curtain { display: none; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; } .curtain, .dot { display: none; } }
+@media (max-width: 1100px) { .her .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 960px) {
-  .hero .container, .hi .container, .twenty .container { grid-template-columns: minmax(0, 1fr); min-height: 0; }
-  .kind .container { grid-template-columns: minmax(0, 1fr); }
-  .oval { width: min(78%, 400px); }
+  .nav ul { display: none; }
+  .stories .head, .gran .wrap, .how .wrap, .twenty .wrap { grid-template-columns: minmax(0, 1fr); }
+  .rail { width: auto; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: var(--s-8); }
+  .rail::-webkit-scrollbar { display: none; }
+  .story { width: 74vw; scroll-snap-align: center; }
+  .story:nth-child(even) { margin-top: 0; }
+  .gran figure { position: relative; top: 0; }
+  .gran .txt { padding-block: 0; }
+  .how h2 { position: static; }
+  .scatter .a { width: 26vw; left: -4%; top: 12%; } .scatter .c { width: 24vw; right: -5%; top: 10%; }
+  .scatter .b, .scatter .e, .scatter .f { display: none; }
+  .scatter .d { width: 30vw; right: -6%; bottom: 5%; }
 }
-@media (max-width: 560px) { .hero h1 { font-size: 12vw; } .seal { width: 128px; height: 128px; left: -28px; } .seal b { font-size: 2.5rem; } .seal text { font-size: 12px; } footer .bigmark { font-size: 21vw; } .where li figure { width: 76px; } }
+@media (max-width: 560px) {
+  .hero { padding-top: 132px; }
+  .hero h1 { font-size: 15vw; }
+  .hero .acts .btn { flex: 1 1 100%; }
+  .scatter .a { width: 30vw; top: 6%; left: -10%; } .scatter .c { width: 28vw; top: 5%; right: -10%; } .scatter .d { width: 36vw; bottom: 2%; right: -12%; }
+  .feel h2 { font-size: 15.5vw; }
+  .her .grid { grid-template-columns: minmax(0, 1fr); } .her article { min-height: 0; gap: var(--s-6); }
+  footer .cols { grid-template-columns: minmax(0, 1fr); } footer .mark { font-size: 19vw; white-space: normal; line-height: 0.9; }
+  .nav .bar { padding-left: var(--s-4); }
+  .nav .name { font-size: 1.125rem; }
+  .nav .btn { padding: 0 var(--s-4); font-size: 0.9375rem; }
+}
 </style>
 </head>
-<body data-cursor>
-<div data-progress></div>
-<div data-intro aria-hidden="true"><span class="intro-word" data-intro-word>Frances Foster</span></div>
-<div class="banner">Concept preview made by LOLCorp PVT LTD. Not the official website of Frances Foster Photography.</div>
-<header class="top"><div class="container">
-  <a class="logo" href="#top">Frances Foster</a>
-  <nav aria-label="Sections"><a href="#hi">About</a><a href="#words">Kind words</a><a href="#contact">Contact</a></nav>
-  <a class="btn" href="#contact">Let’s chat</a>
-</div></header>
+<body>
+<div class="curtain" aria-hidden="true"><span>Frances Foster</span></div>
+<div class="dot" aria-hidden="true">View</div>
+<div class="note">Concept preview made by LOLCorp PVT LTD. Not the official website of Frances Foster Photography.</div>
+
+<header class="nav"><div class="wrap"><div class="bar">
+  <a class="name" href="#top">Frances Foster</a>
+  <ul><li><a href="#stories">Stories</a></li><li><a href="#words">Kind words</a></li><li><a href="#how">How it works</a></li><li><a href="#hello">Contact</a></li></ul>
+  <a class="btn" href="#hello">Check my date</a>
+</div></div></header>
+
 <main id="top">
-<section class="hero"><div class="container" data-hero>
-  <div>
-    <h1 data-split="lines">Joyful, heartwarming and timeless photos</h1>
-    <p data-reveal="up">A Suffolk wedding photographer, based near Bury St Edmunds.</p>
-    <div class="actions" data-reveal="up"><a class="btn" data-magnetic href="#contact">Let’s chat</a><a class="btn btn--line" href="#words">Kind words</a></div>
+<section class="hero" data-hero>
+  <div class="scatter" aria-hidden="true">
+    <figure class="a" data-depth="1.2"><img src="img/toast.jpg" alt="" width="1280" height="854"></figure>
+    <figure class="b" data-depth="0.7"><img src="img/hands.jpg" alt="" width="1280" height="853"></figure>
+    <figure class="c" data-depth="1"><img src="img/ready.jpg" alt="" width="853" height="1280"></figure>
+    <figure class="d" data-depth="1.4"><img src="img/stream.jpg" alt="" width="853" height="1280"></figure>
+    <figure class="e" data-depth="0.6"><img src="img/street.jpg" alt="" width="901" height="1280"></figure>
+    <figure class="f" data-depth="0.8"><img src="img/kiss.jpg" alt="" width="1280" height="853"></figure>
   </div>
-  <div class="oval" data-reveal="scale">
-    <figure><img fetchpriority="high" data-parallax="4" src="img/p0.jpg" alt="A bride and groom walking hand in hand down a leafy path" width="853" height="1280"></figure>
-    <div class="seal" aria-label="Only 20 weddings a year">
-      <svg viewBox="0 0 168 168" aria-hidden="true"><defs><path id="ring" d="M84,84 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/></defs><text><textPath href="#ring">only twenty weddings a year, only twenty weddings a year,</textPath></text></svg>
-      <b aria-hidden="true">20</b>
+  <div class="copy">
+    <h1><span>You have fun.</span><span>I’ll capture it.</span></h1>
+    <p>Joyful, natural wedding photography by Frances Foster, based near Bury St Edmunds.</p>
+    <div class="acts"><a class="btn" data-magnetic href="#hello">Check my availability</a><a class="btn line" href="#stories">See real weddings</a></div>
+  </div>
+  <div class="opening">
+    <figure><img src="img/hero.jpg" alt="A couple laughing together in a field of tall summer grass" width="1280" height="854" fetchpriority="high"></figure>
+    <p>Suffolk based, and always happy to be talked into a road trip.</p>
+  </div>
+</section>
+
+<section class="state"><div class="wrap mid">
+  <p data-words>One of my favourite things in the world is making people feel completely at ease. It’s been my superpower for over a decade of weddings across Suffolk, Norfolk, Essex and beyond.</p>
+  <p class="who">Frances</p>
+</div></section>
+
+<section class="feel" aria-label="Natural, fun, relaxed"><div class="wrap">
+  <h2>
+    <span>Natural <span class="pill"><img src="img/road.jpg" alt="" width="1280" height="853" loading="lazy"></span></span>
+    <span><span class="pill"><img src="img/close.jpg" alt="" width="1280" height="853" loading="lazy"></span> fun,</span>
+    <span>relaxed <span class="pill"><img src="img/maids.jpg" alt="" width="1280" height="852" loading="lazy"></span></span>
+  </h2>
+  <p class="touch" data-up>with an elegant touch</p>
+</div></section>
+
+<section class="stories" id="stories">
+  <div class="wrap head">
+    <h2 data-lines>Real stories of love and laughter</h2>
+    <p data-up>Country houses, barns, marquees and gardens, in Suffolk, Norfolk, Cambridge, London and beyond.</p>
+  </div>
+  <div class="track-wrap" data-horizontal>
+    <div class="rail" data-track>
+      <article class="story" data-view><figure><img src="img/estate.jpg" alt="A couple on the grand stone steps of a country house" width="1280" height="762" loading="lazy"></figure><h3>Hengrave Hall</h3><p>Suffolk</p></article>
+      <article class="story" data-view><figure><img src="img/barn.jpg" alt="A thatched barn venue with lights glowing in its windows" width="1280" height="853" loading="lazy"></figure><h3>Boxted Hall</h3><p>Suffolk</p></article>
+      <article class="story" data-view><figure><img src="img/lake.jpg" alt="Guests gathered at an outdoor ceremony by the water" width="1280" height="853" loading="lazy"></figure><h3>Woolverstone Hall</h3><p>Suffolk</p></article>
+      <article class="story" data-view><figure><img src="img/brow.jpg" alt="A bride and groom resting their foreheads together" width="1280" height="1265" loading="lazy"></figure><h3>Downing College</h3><p>Cambridge</p></article>
+      <article class="story" data-view><figure><img src="img/wheat.jpg" alt="A couple sitting together in a field of wheat" width="1280" height="853" loading="lazy"></figure><h3>Norfolk marquee</h3><p>Norfolk</p></article>
+      <article class="story" data-view><figure><img src="img/lane.jpg" alt="A couple laughing on a winding country lane" width="1280" height="853" loading="lazy"></figure><h3>Kentwell Hall</h3><p>Suffolk</p></article>
+      <article class="story" data-view><figure><img src="img/meadow.jpg" alt="A bride and groom walking through a sunlit meadow" width="1280" height="853" loading="lazy"></figure><h3>Easton Grange</h3><p>Suffolk</p></article>
     </div>
   </div>
+  <div class="more"><p>Also the Ickworth Hotel, Suffolk barns, tipis, gardens, Mayfair and the Bury St Edmunds registry office.</p><p class="cap">Stand-in photographs for this concept, not from these weddings.</p></div>
+</section>
+
+<section class="words" id="words"><div class="wrap">
+  <div class="stage" data-quotes aria-live="polite">
+    <blockquote><p>“Oh Frances, these are bloody brilliant!! You are a golden goddess!”</p><cite>Maria &amp; Joel</cite></blockquote>
+    <blockquote aria-hidden="true"><p>“She was superb and inconspicuous fitting in around us, capturing just the best moments on film.”</p><cite>Amy &amp; Freddie</cite></blockquote>
+    <blockquote aria-hidden="true"><p>“She spent her time blending in as if she were part of our family.”</p><cite>A couple Frances photographed</cite></blockquote>
+    <blockquote aria-hidden="true"><p>“Oh wow these are so amazing!!! We love love love them!!”</p><cite>Isabella &amp; Will</cite></blockquote>
+  </div>
+  <div class="ctl"><button type="button" data-prev aria-label="Previous kind words"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><span data-pos>1 / 4</span><button type="button" data-next aria-label="Next kind words"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
 </div></section>
-<section class="hi" id="hi"><div class="container">
-  <figure data-reveal="clip"><img loading="lazy" src="img/p7.jpg" alt="A bride and groom sitting close together on a wooden jetty" width="1280" height="850"></figure>
-  <div>
-    <h2 data-split="lines">Hi, I’m Frances</h2>
-    <p data-reveal="up">A soft spot for genuine laughter, real emotion, and the moments that happen when nobody’s looking at the camera.</p>
-    <p data-reveal="up">You’re throwing a wedding, not putting on a performance, and I’ll make sure you’re in the room with the people you love.</p>
+
+<section class="gran"><div class="wrap">
+  <figure data-clip><img src="img/old.jpg" alt="Old black and white photographs scattered on a wooden table" width="1280" height="848" loading="lazy"></figure>
+  <div class="txt">
+    <h2 data-lines>Two wedding photos</h2>
+    <p data-up>My grandma was my world. She had the beautiful ability to make anyone she met feel special.</p>
+    <p data-up>My grandparents only had two wedding photos taken, because that’s all they could afford. Those two photos now have pride of place in my home.</p>
+    <p class="big" data-up>Wedding photos aren’t just for today. One day they’ll be treasured by someone who loves them just as much as you do.</p>
   </div>
 </div></section>
-<section class="note" id="words"><div class="container">
-  <blockquote>
-    <p data-split="words" data-scrub>“Oh Frances, these are bloody brilliant!!”</p>
-    <p data-reveal="up">“Your big beautiful heart was present with us all day but it’s also absolutely evident in these.”</p>
-    <cite>Maria &amp; Joel</cite>
-  </blockquote>
+
+<section class="how" id="how"><div class="wrap">
+  <h2 data-lines>From hello to your gallery</h2>
+  <ol class="steps">
+    <i class="line" aria-hidden="true"></i>
+    <li><span class="n">1</span><div><h3>Say hello</h3><p>Tell me about your day and I’ll get back to you within 24 hours to let you know if I’m free.</p></div></li>
+    <li><span class="n">2</span><div><h3>A video call</h3><p>If you love what you see, we’ll have a chat on video to make sure we’re a great fit.</p></div></li>
+    <li><span class="n">3</span><div><h3>You’re in the diary</h3><p>A signed digital contract and a booking fee officially puts you on my calendar.</p></div></li>
+    <li><span class="n">4</span><div><h3>The day itself</h3><p>Mostly documentary and candid, with a little time carved out for relaxed, natural portraits.</p></div></li>
+    <li><span class="n">5</span><div><h3>Previews within 24 hours</h3><p>A few to share with family and friends straight away.</p></div></li>
+    <li><span class="n">6</span><div><h3>Your gallery</h3><p>Usually around 700+ images for a full day, in 6 to 8 weeks, with prints and handmade Henley albums if you’d like.</p></div></li>
+  </ol>
 </div></section>
-<section class="kind"><div class="container" data-reveal="up" data-stagger>
-  <blockquote><p>“She was superb and inconspicuous fitting in around us, capturing just the best moments on film.”</p><cite>Amy &amp; Freddie</cite></blockquote>
-  <blockquote><p>“Oh wow these are so amazing!!! We love love love them!!”</p><cite>Isabella &amp; Will</cite></blockquote>
-</div></section>
-<section class="where"><div class="container">
-  <h2 data-split="lines">Wherever your story takes me</h2>
-  <ul data-reveal="up" data-stagger>
-    <li><h3>Grand estates</h3><figure><img loading="lazy" src="img/p6.jpg" alt="A couple on a bench in front of a grand country house" width="1280" height="853"></figure></li>
-    <li><h3>Intimate registry offices</h3><figure><img loading="lazy" src="img/p4.jpg" alt="A pink bouquet with two wedding rings" width="1280" height="853"></figure></li>
-    <li><h3>Marquees in a field</h3><figure><img loading="lazy" src="img/p3.jpg" alt="A bride and groom beside a rustic wooden sign that spells love" width="1280" height="853"></figure></li>
-  </ul>
-</div></section>
-<section class="twenty"><div class="container">
-  <p class="num" data-reveal="up" aria-hidden="true">20</p>
-  <div>
-    <h2 data-split="lines">Only twenty weddings a year</h2>
-    <p data-reveal="up">So every couple gets my full attention, and I capture what makes your day yours. Dates do fill up, so it’s worth reaching out sooner rather than later.</p>
-  </div>
-</div></section>
-<section class="contact" id="contact"><div class="container">
-  <div>
-    <h2 data-split="lines">Let’s chat</h2>
-    <p data-reveal="up">I’d love to hear about your day, whenever you’re ready to start planning.</p>
-  </div>
-  <div data-reveal="up">
-    <dl>
-      <dt>Email</dt><dd><a href="mailto:frances@frances-foster.co.uk">frances@frances-foster.co.uk</a></dd>
-      <dt>Based</dt><dd>Near Bury St Edmunds, Suffolk</dd>
-    </dl>
-    <div class="actions"><a class="btn" data-magnetic href="mailto:frances@frances-foster.co.uk">Email Frances</a></div>
-  </div>
-</div></section>
-</main>
-<footer><div class="container">
-  <p class="bigmark" data-split="chars" data-scrub aria-hidden="true">Frances</p>
-  <div class="cols">
-    <p>Frances Foster, Suffolk wedding photographer.</p>
+
+<section class="twenty">
+  <img src="img/dance.jpg" alt="A couple sharing their first dance" width="1269" height="1280" loading="lazy" data-drift>
+  <div class="wrap">
+    <b data-count aria-hidden="true">20</b>
     <div>
-      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Frances Foster; details and kind words are taken from her own site.</p>
-      <p>Photos from Pixabay, not by Frances Foster: <a href="https://pixabay.com/photos/wedding-indonesia-tradition-muslim-10402213/">bayarts7</a>, <a href="https://pixabay.com/photos/wedding-newlyweds-couple-7353626/">OlcayErtem</a>, <a href="https://pixabay.com/photos/flowers-rings-bouquet-260894/">Olessya</a>, <a href="https://pixabay.com/photos/bride-and-groom-couple-wedding-sit-768594/">scottwebb</a>.</p>
+      <h2 data-lines>Only twenty weddings a year</h2>
+      <p data-up>So I can give you my full attention and capture what makes your day yours. Dates do fill up, so it’s worth reaching out sooner rather than later.</p>
+      <a class="btn light" data-magnetic href="#hello">Check my availability</a>
+    </div>
+  </div>
+</section>
+
+<section class="her"><div class="wrap">
+  <h2 data-lines>A few things about me</h2>
+  <div class="grid" data-stagger>
+    <article><b>1</b><p>I once moved to France for five years, on a whim.</p></article>
+    <article><b>2</b><p>I love a real, belly-aching, tears-streaming laugh.</p></article>
+    <article><b>3</b><p>I love to dance, which is exactly how I get the best dance floor shots.</p></article>
+    <article><b>4</b><p>A very proud mum of two, with a husband who climbs mountains.</p></article>
+  </div>
+</div></section>
+
+<section class="hello" id="hello">
+  <img src="img/glow.jpg" alt="" width="853" height="1280" loading="lazy">
+  <div class="wrap">
+    <h2 data-lines>I’d love to hear about your day</h2>
+    <p data-up>Based near Bury St Edmunds, and happy to travel across Suffolk and the UK.</p>
+    <div class="acts" data-up><a class="btn light" data-magnetic href="mailto:frances@frances-foster.co.uk">Email Frances</a><a class="btn line" href="https://instagram.com/francesfosterphoto">Instagram</a></div>
+    <p class="mail"><a href="mailto:frances@frances-foster.co.uk">frances@frances-foster.co.uk</a></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p class="mark" data-scrubchars aria-hidden="true">Frances Foster</p>
+  <div class="cols">
+    <p>Frances Foster, Suffolk wedding photographer. You have fun. I’ll capture it.</p>
+    <div>
+      <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Frances Foster; all words are taken from her own site.</p>
+      <p>Stand-in photographs from Pixabay, not by Frances Foster: <a href="https://pixabay.com/photos/couple-happy-laughing-lovers-man-1838940/">Pexels</a>, <a href="https://pixabay.com/photos/newlyweds-party-wedding-marriage-7201462/">ohalek00</a>, <a href="https://pixabay.com/photos/wedding-wedding-dress-wedding-makeup-4876463/">Photosbychalo</a>, <a href="https://pixabay.com/photos/wedding-couple-newlyweds-5929947/">racjunior</a>, <a href="https://pixabay.com/photos/couple-dance-love-people-ties-8880214/">Surprising_Media</a>, <a href="https://pixabay.com/photos/woman-bridal-party-lineup-wedding-4081760/">hitro4ka</a>, <a href="https://pixabay.com/photos/wedding-bride-groom-beach-love-10320741/">Julia_Malcher</a>, <a href="https://pixabay.com/photos/portrait-bride-woman-wedding-dress-4615561/">OlcayErtem</a>, <a href="https://pixabay.com/photos/bride-groom-wedding-6552057/">rakinmorjaria</a>, <a href="https://pixabay.com/photos/house-reception-wedding-winter-2073420/">French_Touch_Photography</a>, <a href="https://pixabay.com/photos/wedding-wedding-ceremony-5584003/">ketut_seriasa</a>, <a href="https://pixabay.com/photos/wedding-couple-marriage-groom-4445670/">sonamabcd</a>, <a href="https://pixabay.com/photos/wedding-couple-nature-outdoors-7550227/">fabiofacciolifoto</a>, <a href="https://pixabay.com/photos/photo-pictures-memory-nostalgia-256861/">jarmoluk</a>.</p>
     </div>
   </div>
 </div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const R = document.documentElement, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const $ = (s, c = document) => [...c.querySelectorAll(s)];
+
+  /* kind words carousel works without GSAP */
+  const qs = $('[data-quotes] blockquote'), pos = document.querySelector('[data-pos]'); let qi = 0, qt;
+  const show = n => { qi = (n + qs.length) % qs.length; qs.forEach((q, k) => q.setAttribute('aria-hidden', k !== qi)); pos.textContent = (qi + 1) + ' / ' + qs.length; };
+  const auto = () => { clearInterval(qt); if (!reduce) qt = setInterval(() => show(qi + 1), 6500); };
+  document.querySelector('[data-next]').addEventListener('click', () => { show(qi + 1); auto(); });
+  document.querySelector('[data-prev]').addEventListener('click', () => { show(qi - 1); auto(); });
+  auto();
+
+  /* nav tuck */
+  const nav = document.querySelector('.nav'); let last = 0;
+  addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('scrolled', y > 30); nav.classList.toggle('away', y > 500 && y > last); last = y; }, { passive: true });
+
+  if (reduce || !window.gsap || !window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger, ...(window.SplitText ? [SplitText] : []));
+  R.classList.add('motion');
+
+  const lenis = window.Lenis ? new Lenis({ lerp: 0.09 }) : null;
+  if (lenis) { lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0); $('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -20 }); } })); }
+
+  /* intro */
+  const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
+  tl.from('.curtain span', { yPercent: 60, opacity: 0, duration: 0.9 })
+    .to('.curtain', { clipPath: 'inset(0 0 100% 0)', duration: 1, ease: 'expo.inOut' }, '+=0.15')
+    .set('.curtain', { display: 'none' });
+  const h1 = window.SplitText ? new SplitText('.hero h1 span', { type: 'lines,words', mask: 'lines' }) : null;
+  if (h1) tl.from(h1.words, { yPercent: 110, duration: 1.2, stagger: 0.06 }, '-=0.55');
+  tl.from('.hero .copy p, .hero .acts', { y: 24, opacity: 0, duration: 1, stagger: 0.1 }, '-=0.9')
+    .from('.scatter figure', { scale: 0.6, opacity: 0, y: 60, duration: 1.4, stagger: 0.07 }, '-=1.1');
+
+  /* hero: scatter flies apart, one photograph opens to full bleed */
+  const hero = document.querySelector('.hero');
+  const ht = gsap.timeline({ scrollTrigger: { trigger: hero, start: 'top top', end: '+=140%', pin: true, scrub: 0.7, anticipatePin: 1 } });
+  $('.scatter figure').forEach(f => { const r = f.getBoundingClientRect(), cx = r.left + r.width / 2 - innerWidth / 2, cy = r.top + r.height / 2 - innerHeight / 2, d = +f.dataset.depth; ht.to(f, { x: cx * 0.9 * d, y: cy * 0.9 * d, scale: 1 + 0.35 * d, opacity: 0, ease: 'power1.in' }, 0); });
+  ht.to('.hero .copy', { scale: 0.86, opacity: 0, y: -40, ease: 'power1.in', duration: 0.6 }, 0)
+    .to('.opening figure', { clipPath: 'inset(0% 0% 0% 0% round 0px)', ease: 'power2.inOut', duration: 1 }, 0.05)
+    .fromTo('.opening img', { scale: 1.25 }, { scale: 1, ease: 'none', duration: 1 }, 0.05)
+    .to('.opening p', { opacity: 1, y: 0, duration: 0.3 }, 0.8);
+
+  /* pointer parallax on the scatter */
+  if (fine) { const figs = $('.scatter figure').map(f => ({ f, d: +f.dataset.depth, x: gsap.quickTo(f, 'xPercent', { duration: 1.2, ease: 'power3' }), y: gsap.quickTo(f, 'yPercent', { duration: 1.2, ease: 'power3' }) }));
+    hero.addEventListener('pointermove', e => { const kx = e.clientX / innerWidth - 0.5, ky = e.clientY / innerHeight - 0.5; figs.forEach(o => { o.x(-kx * 12 * o.d); o.y(-ky * 12 * o.d); }); }); }
+
+  /* statement: words light up as you read */
+  if (window.SplitText) { const sw = new SplitText('[data-words]', { type: 'words' }); gsap.fromTo(sw.words, { opacity: 0.14 }, { opacity: 1, stagger: 0.05, ease: 'none', scrollTrigger: { trigger: '[data-words]', start: 'top 80%', end: 'bottom 45%', scrub: true } }); }
+
+  /* headings rise line by line */
+  if (window.SplitText) $('[data-lines]').forEach(el => { const s = new SplitText(el, { type: 'lines', mask: 'lines' }); gsap.from(s.lines, { yPercent: 105, duration: 1.1, ease: 'expo.out', stagger: 0.08, scrollTrigger: { trigger: el, start: 'top 85%' } }); });
+  $('[data-up]').forEach(el => gsap.from(el, { y: 28, opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 88%' } }));
+  $('[data-stagger]').forEach(el => gsap.from(el.children, { y: 40, opacity: 0, duration: 1, ease: 'expo.out', stagger: 0.08, scrollTrigger: { trigger: el, start: 'top 85%' } }));
+
+  /* feel: the word line slides, photo pills open */
+  $('.feel h2 > span').forEach((s, k) => gsap.fromTo(s, { xPercent: k % 2 ? -8 : 8 }, { xPercent: 0, ease: 'none', scrollTrigger: { trigger: s, start: 'top bottom', end: 'top 40%', scrub: true } }));
+  $('.pill').forEach(p => gsap.fromTo(p, { clipPath: 'inset(0 50% 0 50% round 999px)' }, { clipPath: 'inset(0 0% 0 0% round 999px)', ease: 'power2.out', scrollTrigger: { trigger: p, start: 'top 85%', end: 'top 50%', scrub: true } }));
+
+  /* stories: sideways on wide screens */
+  ScrollTrigger.matchMedia({ '(min-width: 961px)': () => {
+    const sec = document.querySelector('[data-horizontal]'), tr = sec.querySelector('[data-track]'), dist = () => tr.scrollWidth - innerWidth;
+    const tw = gsap.to(tr, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: sec, start: 'top 12%', end: () => '+=' + dist(), pin: true, scrub: 0.8, invalidateOnRefresh: true, anticipatePin: 1 } });
+    $('.story img').forEach(img => gsap.fromTo(img, { yPercent: -6 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: img, containerAnimation: tw, start: 'left right', end: 'right left', scrub: true } }));
+  } });
+
+  /* grandma photo opens; timeline line draws */
+  $('[data-clip]').forEach(el => gsap.fromTo(el, { clipPath: 'inset(12% 12% 12% 12% round 6px)' }, { clipPath: 'inset(0% 0% 0% 0% round 6px)', ease: 'none', scrollTrigger: { trigger: el, start: 'top 90%', end: 'top 30%', scrub: true } }));
+  gsap.fromTo('.steps .line', { scaleY: 0 }, { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '.steps', start: 'top 70%', end: 'bottom 70%', scrub: true } });
+  $('.steps .n').forEach(n => gsap.from(n, { scale: 0.6, opacity: 0, duration: 0.7, ease: 'back.out(2)', scrollTrigger: { trigger: n, start: 'top 72%' } }));
+
+  /* twenty: photo drifts, number counts */
+  gsap.to('[data-drift]', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.twenty', start: 'top bottom', end: 'bottom top', scrub: true } });
+  const c = document.querySelector('[data-count]'), o = { v: 0 };
+  gsap.to(o, { v: 20, duration: 1.6, ease: 'power3.out', scrollTrigger: { trigger: c, start: 'top 85%' }, onUpdate: () => { c.textContent = Math.round(o.v); } });
+
+  /* footer name scrubs in */
+  if (window.SplitText) { const fm = new SplitText('[data-scrubchars]', { type: 'chars' }); gsap.from(fm.chars, { yPercent: 100, opacity: 0, stagger: 0.03, ease: 'none', scrollTrigger: { trigger: 'footer', start: 'top bottom', end: 'top 30%', scrub: true } }); }
+
+  /* fine pointer: magnetic buttons and a View dot over photographs */
+  if (fine) {
+    $('[data-magnetic]').forEach(m => { const x = gsap.quickTo(m, 'x', { duration: 0.6, ease: 'elastic.out(1, 0.4)' }), y = gsap.quickTo(m, 'y', { duration: 0.6, ease: 'elastic.out(1, 0.4)' });
+      m.addEventListener('pointermove', e => { const r = m.getBoundingClientRect(); x((e.clientX - r.left - r.width / 2) * 0.3); y((e.clientY - r.top - r.height / 2) * 0.4); });
+      m.addEventListener('pointerleave', () => { x(0); y(0); }); });
+    const dot = document.querySelector('.dot'), dx = gsap.quickTo(dot, 'x', { duration: 0.5, ease: 'power3' }), dy = gsap.quickTo(dot, 'y', { duration: 0.5, ease: 'power3' });
+    addEventListener('pointermove', e => { dx(e.clientX); dy(e.clientY); }, { passive: true });
+    $('[data-view]').forEach(v => { v.addEventListener('pointerenter', () => dot.classList.add('on')); v.addEventListener('pointerleave', () => dot.classList.remove('on')); });
+  }
+  addEventListener('load', () => ScrollTrigger.refresh());
+});
+</script>
 </body>
 </html>
