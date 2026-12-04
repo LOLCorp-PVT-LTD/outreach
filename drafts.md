@@ -142,3 +142,17 @@ Subject: A free website concept for Bethany Smith Photography
 Hi Beth, I'm with LOLCorp, a small web studio. I read that you've worked on over 150 weddings in the last five years, which is brilliant. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/bethany-smith-bury/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 6 drafts (Stamford restaurants and cafés)
+
+## Candlesticks (email only, for you to send: info@candlestickshotel.co.uk)
+Subject: A free website concept for Candlesticks
+
+Hi Nelio, I'm with LOLCorp, a small web studio. I noticed your site only loads over plain http, so browsers mark it "Not secure" for visitors. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/candlesticks-stamford/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Café au Chocolat (mobile 07825 543538, may be on WhatsApp; or email contact@cafeauchocolat.co.uk; form without CAPTCHA: only with your go-ahead)
+Subject: A free website concept for Café au Chocolat
+
+Hi Krystyna, I'm with LOLCorp, a small web studio. I noticed the "é" in Café shows as "CafÃ©" in your page title and About heading, a small character-encoding glitch. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/cafe-au-chocolat-stamford/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031

@@ -293,5 +293,54 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Preview: https://outreach.lolcorp.co.uk/previews/bethany-smith-bury/
 - Status: preview built, draft ready (form or Instagram, so it's for the user)
 
+## Run 6: 2026-12-04, Restaurants and cafés, Stamford (Lincolnshire)
+
+**Checked:** Candlesticks, Café au Chocolat, Mama Liz's, Lambert's, Zada, The Slanted Door, Bull & Swan, Cloisters, Mr Pang's, Tobie Norris. None of the pages checked said "no solicitations".
+
+**Left out:**
+- The Slanted Door: the site is current (© 2026) and works well.
+- Bull & Swan: part of a group with a central site.
+- Cloisters (403), Mr Pang's and Tobie Norris (wouldn't connect): no facts to use.
+
+### 1. Candlesticks Hotel & Restaurant (the Pinto family)
+- Website: http://www.candlestickshotel.co.uk/
+- Found:
+  - An old ASP site that only loads over http (https returns an error) and still carries a very old Urchin tracker.
+  - Five 1730s cottages restored in 1974, a restaurant since 1975 under the same family. Manuel Pinto trained at The Savoy and Reid's in Madeira; his son Nelio now runs it.
+  - French, English and Portuguese cooking; lobster, tiger prawns and Dover sole; 8 en-suite rooms.
+- Contact: info@candlestickshotel.co.uk, 01780 764033. No form. **Email only: for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/candlesticks-stamford/
+
+### 2. Café au Chocolat
+- Website: https://www.cafeauchocolat.co.uk/
+- Found:
+  - The page title and About heading show "CafÃ©": the é is broken by a character-encoding fault.
+  - Run by Krystyna, a linguist of Polish descent. The town's only crêperie (gluten-free Brittany flour), Valrhona and Comptoir du Cacao chocolate, a different single-origin coffee each month on the brew bar. 2 Ironmonger Street, plus a café on Green Street, Cambridge.
+  - The menu headings also show the fault ("CrÃªpes").
+- Contact: contact@cafeauchocolat.co.uk, 07825 543538 (may be on WhatsApp). Contact form, no CAPTCHA.
+- Preview: https://outreach.lolcorp.co.uk/previews/cafe-au-chocolat-stamford/
+
+### 3. Mama Liz's & Voodoo Lounge
+- Website: https://mamaliz.co.uk/
+- Found:
+  - The email link on the site is "email@bookings@mamaliz.co.uk", so tapping it fails. The Voodoo page shows "nothing was found".
+  - Southern US and soul food since 2008, cocktails, live music, three floors.
+- Contact: bookings@mamaliz.co.uk, 01780 765888. Form has a CAPTCHA.
+- Preview: pending (1–2 deep builds per run).
+
+### 4. Lambert's Kitchen, Deli & Coffee (Steve and Sally)
+- Website: https://lamberts-stamford.co.uk/
+- Found:
+  - Footer says © 2023, the History page is a 404, a typo ("beatufull") and no tap-to-call number.
+  - Opened in 2016 after nearly 30 years in hospitality; Shibui leaf tea, nearly twenty wines.
+- Contact: contact form, no CAPTCHA.
+- Preview: pending.
+
+### 5. Zada Restaurant (Turkish, St Mary's Hill)
+- Website: https://zadarestaurant.co.uk/ (check)
+- Found: the homepage still shows template filler text ("Your content goes here. Edit or remove this text inline…").
+- Contact: zadarestaurant@gmail.com. Form has a CAPTCHA.
+- Preview: pending.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.

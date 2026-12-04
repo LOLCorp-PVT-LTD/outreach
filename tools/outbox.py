@@ -21,6 +21,8 @@ EXTRA = {
  'Sharon Cudworth': dict(mobile='07912 091533', town='Bury St Edmunds'), 'Frances Foster': dict(town='Bury St Edmunds'),
  'Paul Fox': dict(form='https://www.paulfoxphotography.net/', town='Bury St Edmunds'),
  'Bethany Smith': dict(form='https://bethanysmithphotography.co.uk/contact', town='Bury St Edmunds'),
+ 'Candlesticks': dict(phone='01780 764033', town='Stamford'),
+ 'Café au Chocolat': dict(mobile='07825 543538', form='https://www.cafeauchocolat.co.uk/contact', town='Stamford'),
 }
 leads = []
 for sec in re.split(r'^## ', open('drafts.md').read(), flags=re.M)[1:]:
