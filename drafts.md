@@ -156,3 +156,17 @@ Subject: A free website concept for Café au Chocolat
 Hi Krystyna, I'm with LOLCorp, a small web studio. I noticed the "é" in Café shows as "CafÃ©" in your page title and About heading, a small character-encoding glitch. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/cafe-au-chocolat-stamford/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 7 drafts (Ludlow independent food shops)
+
+## Myriad Organics (email only, for you to send: myriadorganics@gmail.com; form has a CAPTCHA)
+Subject: A free website concept for Myriad Organics
+
+Hi Nancie and Pete, I'm with LOLCorp, a small web studio. I noticed your website footer still says "Copyright 2016", which can make a busy shop look quieter than it is. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/myriad-organics-ludlow/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Andrew Francis Butchers (email only, for you to send: andrewfrancisbutchers@hotmail.co.uk; form has a CAPTCHA)
+Subject: A free website concept for Andrew Francis Butchers
+
+Hi Andrew, I'm with LOLCorp, a small web studio. I noticed the title on your website, the one shown in browser tabs and on Google, reads "Andrew Franics Butchers". I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/andrew-francis-ludlow/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031

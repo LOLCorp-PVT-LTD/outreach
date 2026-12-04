@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Myriad Organics | Concept preview</title>
+<meta name="description" content="A concept preview for Myriad Organics, the organic grocer on Corve Street, Ludlow, for 25 years.">
+<meta name="theme-color" content="#e8ebdc">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Familjen+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Market Board · genre: editorial · theme: custom (sage paper, moss ink, one carrot orange) · job: visit the shop or join Curry Club by email · draw: manual
+ * hero: "Organic in Ludlow for 25 years." beside a tall photo of hands full of fresh veg · nav: wordmark, three links, one pill to email · footer: moss with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned map where lines draw in to Ludlow from each farm named on this week's veg list, nearest first
+ * axes: light/serif-display/earthy · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of their own; every fact is from their home, about, products, veg and Vegan Eats pages */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform, opacity and stroke-dashoffset only, reduced under prefers-reduced-motion */
+:root {
+  --paper: #e8ebdc; --paper-2: #dde2cc; --moss: #1f2a1c; --moss-2: #4c5a45; --deep: #1b2618; --deep-2: #283523; --leaf: #eef1e3; --leaf-2: #b6c0a8; --carrot: #d2561e; --carrot-ink: #fff8f0;
+  --line: rgba(31, 42, 28, 0.18); --line-d: rgba(238, 241, 227, 0.18); --grid: rgba(31, 42, 28, 0.08); --shade: rgba(31, 42, 28, 0.2);
+  --display: "DM Serif Display", Georgia, serif; --sans: "Familjen Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 28px; --gap: var(--s7);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--paper); }
+body { margin: 0; background: var(--paper); color: var(--moss); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 50px; padding: 0 var(--s5); border-radius: 999px; border: 1.5px solid var(--moss); color: var(--moss); text-decoration: none; font: 600 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.go { background: var(--carrot); border-color: var(--carrot); color: var(--carrot-ink); }
+.btn.pale { border-color: var(--leaf-2); color: var(--leaf); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--carrot); outline-offset: 3px; transition: none; }
+button:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--moss); color: var(--paper); } .btn.go:hover { background: var(--moss); border-color: var(--moss); } .btn.pale:hover { background: var(--leaf); color: var(--deep); } }
+
+/* nav */
+.nav { position: fixed; inset: 0 0 auto; z-index: 20; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease); }
+.nav.tuck { transform: translateY(-110%); }
+.nav .bar { position: absolute; inset: 0; background: var(--paper); opacity: 0; transition: opacity 300ms ease; z-index: -1; }
+.nav.solid .bar { opacity: 0.94; }
+.nav .wrap { display: flex; align-items: center; gap: var(--s5); min-height: 76px; }
+.mark { font: 400 1.5rem/1 var(--display); text-decoration: none; margin-right: auto; }
+.nav nav { display: flex; gap: var(--s5); }
+.nav nav a { text-decoration: none; color: var(--moss-2); font-size: 0.9375rem; font-weight: 500; }
+.nav .btn { min-height: 42px; padding: 0 var(--s4); font-size: 0.9375rem; }
+@media (hover: hover) and (pointer: fine) { .nav nav a:hover { color: var(--moss); } }
+@media (max-width: 760px) { .nav nav { display: none; } }
+
+/* hero */
+.hero { min-height: 100svh; display: grid; align-items: center; padding: calc(96px + var(--s5)) 0 var(--s8); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.hero h1 { font-size: clamp(3.25rem, 8vw, 7.75rem); }
+.hero p { margin-top: var(--s5); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); max-width: 34ch; color: var(--moss-2); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.tall { position: relative; border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 5; box-shadow: 0 30px 60px -24px var(--shade); }
+.tall img { width: 100%; height: 115%; object-fit: cover; will-change: transform; }
+.motion .tall { animation: rise 1200ms var(--ease) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(40px) scale(0.98); } }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } .tall { aspect-ratio: 4 / 3; order: -1; } .hero { padding-top: calc(76px + var(--s4)); } }
+
+/* map stage */
+.map { position: relative; background: var(--paper-2); }
+.map .pin { padding: var(--s9) 0; }
+.map .board { display: none; }
+.farm { padding: var(--s5) 0; border-top: 1px solid var(--line); }
+.farm .where { color: var(--carrot); font-weight: 600; }
+.farm h3 { font-size: clamp(2rem, 4vw, 3.5rem); margin: var(--s2) 0; }
+.farm p { color: var(--moss-2); max-width: 34ch; }
+.map .intro h2 { font-size: clamp(2.25rem, 4.5vw, 4rem); max-width: 14ch; }
+.map .intro p { margin-top: var(--s3); color: var(--moss-2); }
+.js .map { height: 620svh; }
+.js .map .pin { position: sticky; top: 0; height: 100svh; padding: 0; overflow: hidden; }
+.js .map .grid { height: 100%; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.js .map .board { display: block; position: relative; height: min(84svh, 820px); aspect-ratio: 0.62; justify-self: center; }
+.board svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.board .graticule { stroke: var(--grid); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.board .route { fill: none; stroke: var(--carrot); stroke-width: 0.45; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.pt { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; }
+.pt i { width: 12px; height: 12px; border-radius: 50%; background: var(--paper-2); border: 2px solid var(--moss); transition: background-color 300ms ease, border-color 300ms ease, transform 300ms var(--ease); }
+.pt.on i { background: var(--carrot); border-color: var(--carrot); transform: scale(1.25); }
+.pt span { position: absolute; left: 18px; white-space: nowrap; font-size: 0.875rem; font-weight: 500; color: var(--moss-2); }
+.pt.left span { left: auto; right: 18px; }
+.pt.home i { width: 22px; height: 22px; background: var(--moss); border-color: var(--moss); box-shadow: 0 0 0 8px var(--paper-2), 0 0 0 9px var(--moss); }
+.pt.home span { font: 400 1.5rem/1 var(--display); color: var(--moss); left: 34px; }
+.js .copy { position: relative; display: grid; gap: var(--s6); }
+.js .farms { position: relative; min-height: 15rem; }
+.js .farm { position: absolute; inset: 0 0 auto; border: 0; padding: 0; opacity: 0; visibility: hidden; }
+.tally { font: 400 clamp(4rem, 7vw, 6.5rem)/0.9 var(--display); color: var(--carrot); font-variant-numeric: tabular-nums; }
+.tally small { font: 500 1rem/1.4 var(--sans); color: var(--moss-2); margin-left: var(--s2); }
+@media (max-width: 860px) {
+  .js .map .grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); align-content: start; gap: var(--s3); padding-top: calc(76px + var(--s2)); }
+  .js .map .board { order: -1; height: 46svh; }
+  .js .copy { gap: var(--s3); }
+  .map .intro p, .tally { display: none; }
+  .map .intro h2 { font-size: 1.75rem; }
+  .js .farms { min-height: 11rem; }
+  .farm h3 { font-size: 1.875rem; }
+  .pt span { font-size: 0.75rem; }
+}
+
+/* range */
+.range { padding: var(--s10) 0; }
+.range .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--gap); align-items: end; }
+.range h2 { font-size: clamp(2.75rem, 7vw, 6.5rem); }
+.range .head p { color: var(--moss-2); }
+.shelf { list-style: none; margin: var(--s8) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s3); }
+.shelf li { padding: var(--s3) var(--s5); border-radius: 999px; border: 1.5px solid var(--moss); font-size: clamp(1rem, 1.6vw, 1.375rem); }
+.shelf li:nth-child(4n + 1) { background: var(--moss); color: var(--paper); }
+.shelf li:nth-child(5n + 3) { background: var(--carrot); border-color: var(--carrot); color: var(--carrot-ink); }
+.pics { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 4fr); gap: var(--s5); margin-top: var(--s8); align-items: end; }
+.pics .ph { border-radius: var(--r); overflow: hidden; }
+.pics .ph:nth-child(1) { aspect-ratio: 4 / 3; }
+.pics .ph:nth-child(2) { aspect-ratio: 3 / 4; }
+.pics .ph:nth-child(3) { aspect-ratio: 1; }
+.pics img { width: 100%; height: 100%; object-fit: cover; }
+.note { margin-top: var(--s4); font-size: 0.8125rem; color: var(--moss-2); }
+@media (max-width: 760px) { .range .head { grid-template-columns: minmax(0, 1fr); } .pics { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .pics .ph:nth-child(1) { grid-column: 1 / -1; } }
+
+/* curry club */
+.club { background: var(--deep); color: var(--leaf); padding: var(--s10) 0; overflow: hidden; }
+.club .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap); align-items: center; }
+.club .ph { border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 5; }
+.club .ph img { width: 100%; height: 118%; object-fit: cover; will-change: transform; }
+.club h2 { font-size: clamp(2.75rem, 6vw, 5.5rem); }
+.club .lede { margin-top: var(--s5); color: var(--leaf-2); max-width: 40ch; }
+.steps { list-style: none; margin: var(--s7) 0 0; padding: 0; counter-reset: s; }
+.steps li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--s4); padding: var(--s5) 0; border-top: 1px solid var(--line-d); }
+.steps li::before { counter-increment: s; content: counter(s); font: 400 2.25rem/1 var(--display); color: var(--carrot); }
+.steps h3 { font: 600 1.125rem/1.3 var(--sans); }
+.steps p { color: var(--leaf-2); margin-top: var(--s1); }
+.club .acts { margin-top: var(--s6); }
+@media (max-width: 860px) { .club .grid { grid-template-columns: minmax(0, 1fr); } .club .ph { aspect-ratio: 4 / 3; } }
+
+/* visit */
+.visit { padding: var(--s10) 0 var(--s9); }
+.visit .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); }
+.visit h2 { font-size: clamp(3rem, 8vw, 7.5rem); }
+.status { display: inline-flex; margin-top: var(--s5); padding: var(--s2) var(--s4); border-radius: 999px; background: var(--moss); color: var(--paper); font-weight: 600; }
+.facts { display: grid; gap: 0; align-content: start; }
+.facts div { padding: var(--s4) 0; border-top: 1px solid var(--line); }
+.facts h3 { font: 600 1rem/1.3 var(--sans); color: var(--carrot); margin-bottom: var(--s1); }
+.facts p, .facts a { overflow-wrap: anywhere; }
+@media (max-width: 760px) { .visit .grid { grid-template-columns: minmax(0, 1fr); } }
+
+footer { background: var(--deep); color: var(--leaf-2); padding: var(--s8) 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s4); }
+footer .big { font: 400 clamp(3rem, 13vw, 11rem)/0.9 var(--display); color: var(--leaf); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .nav, .pt i { transition: none; }
+}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <span class="bar"></span>
+  <div class="wrap">
+    <a class="mark" href="#top">Myriad Organics</a>
+    <nav aria-label="Sections"><a href="#farms">Farms</a><a href="#club">Curry Club</a><a href="#visit">Visit</a></nav>
+    <a class="btn go" href="mailto:myriadorganics@gmail.com">Email us</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Myriad Organics">
+    <div class="wrap">
+      <div>
+        <h1>Organic in Ludlow for 25 years.</h1>
+        <p>Nancie and Pete’s organic grocer on Corve Street, with over 2,000 products.</p>
+        <div class="acts">
+          <a class="btn go" href="#farms">This week’s farms</a>
+          <a class="btn" href="#visit">Find us <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+      </div>
+      <div class="tall"><img src="img/hands.jpg" alt="Hands holding freshly pulled carrots, tomatoes and beans" fetchpriority="high" data-speed="-0.08"></div>
+    </div>
+  </section>
+
+  <section class="map" id="farms" aria-labelledby="map-h">
+    <div class="pin">
+      <div class="wrap grid">
+        <div class="copy">
+          <div class="intro"><h2 id="map-h">Where this week’s veg comes from.</h2><p>From the list for the week of 30 November.</p></div>
+          <div class="tally" aria-hidden="true"><span id="tally">0</span><small>of 6 farms</small></div>
+          <div class="farms">
+            <article class="farm"><span class="where">Tenbury Wells</span><h3>Cadmore Valley</h3><p>Coriander, parsley and lettuce.</p></article>
+            <article class="farm"><span class="where">Kington</span><h3>Malholam Farm</h3><p>Hispi cabbage and dirty carrots.</p></article>
+            <article class="farm"><span class="where">Bishops Castle</span><h3>Linley Hall</h3><p>Kale and lettuce.</p></article>
+            <article class="farm"><span class="where">Arlingham</span><h3>Overton</h3><p>Eggs, by the half dozen.</p></article>
+            <article class="farm"><span class="where">North Berwick</span><h3>Chapel Farm</h3><p>Red and white cabbage, celeriac and leeks.</p></article>
+            <article class="farm"><span class="where">Armagh</span><h3>McArdle Mushrooms</h3><p>Chestnut mushrooms.</p></article>
+          </div>
+        </div>
+        <div class="board" id="board" aria-hidden="true"><svg id="mapsvg" preserveAspectRatio="xMidYMid meet"></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="range" aria-labelledby="r-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="r-h" data-reveal>Over 2,000 things, all organic where they can be.</h2>
+        <p data-reveal>Myriad only stocks organic food, unless it can’t be had organically or it meets a special diet.</p>
+      </div>
+      <ul class="shelf">
+        <li data-reveal>Seasonal fruit and veg</li><li data-reveal>Organic groceries</li><li data-reveal>Frozen meat and fish</li><li data-reveal>Dairy</li><li data-reveal>Eggs</li><li data-reveal>Gluten free, vegetarian and vegan</li><li data-reveal>Wines and beers</li><li data-reveal>Body care</li><li data-reveal>Baby care and baby food</li><li data-reveal>Household cleaning</li><li data-reveal>Vitamins and natural remedies</li><li data-reveal>Pet food</li><li data-reveal>Permaculture, Resurgence and Positive News</li>
+      </ul>
+      <div class="pics">
+        <div class="ph" data-reveal><img src="img/crate.jpg" alt="A crate of mixed vegetables and greens" loading="lazy"></div>
+        <div class="ph" data-reveal><img src="img/kale.jpg" alt="Curly kale" loading="lazy"></div>
+        <div class="ph" data-reveal><img src="img/beetroot.jpg" alt="Beetroot on a wooden board" loading="lazy"></div>
+      </div>
+      <p class="note">Stand-in photographs, not from the shop.</p>
+    </div>
+  </section>
+
+  <section class="club" id="club" aria-labelledby="c-h">
+    <div class="wrap grid">
+      <div class="ph" data-reveal><img src="img/spices.jpg" alt="Boxes of ground spices" loading="lazy" data-speed="-0.1"></div>
+      <div>
+        <h2 id="c-h" data-reveal>Curry Club, every week.</h2>
+        <p class="lede" data-reveal>The team cook a curry to take home, inspired by Middle Eastern, North African, Indian and South Asian food. You warm it through.</p>
+        <ol class="steps">
+          <li data-reveal><div><h3>Curry Club</h3><p>A main dish, and sometimes a side, a salad, bread or a chutney.</p></div></li>
+          <li data-reveal><div><h3>Meal kits</h3><p>Everything to cook a seasonal dish from scratch, with full instructions.</p></div></li>
+          <li data-reveal><div><h3>Spice blends</h3><p>Made by the same cooks, to take home.</p></div></li>
+        </ol>
+        <div class="acts" data-reveal><a class="btn go" href="mailto:myriadorganics@gmail.com?subject=Curry%20Club">Sign up by email</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="v-h" data-reveal>22 Corve Street.</h2>
+        <span class="status" id="status">Monday to Friday 9 to 5.15, Saturday 9 to 5</span>
+        <div class="acts" data-reveal><a class="btn go" href="tel:+441584872665">Call 01584 872665</a><a class="btn" href="mailto:myriadorganics@gmail.com">Email us</a></div>
+      </div>
+      <div class="facts">
+        <div data-reveal><h3>Address</h3><p>22 Corve Street, Ludlow, SY8 1DA</p></div>
+        <div data-reveal><h3>Hours</h3><p>Monday to Friday, 9am to 5.15pm<br>Saturday, 9am to 5pm<br>Closed bank holidays, except Good Friday</p></div>
+        <div data-reveal><h3>Getting here</h3><p>Free parking for customers, full disabled access and a toilet.</p></div>
+        <div data-reveal><h3>Email</h3><a href="mailto:myriadorganics@gmail.com">myriadorganics@gmail.com</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Myriad</div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Myriad Organics; every fact is taken from their own site.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/vegetables-garden-harvest-organic-790022/" rel="noopener" target="_blank">crate</a> by JillWellington</li><li><a href="https://pixabay.com/photos/vegetables-carrots-tomatoes-10542982/" rel="noopener" target="_blank">hands</a> by MUSIC_AND_WALLPAPER</li><li><a href="https://pixabay.com/photos/green-cabbage-kale-agriculture-7769954/" rel="noopener" target="_blank">kale</a> by jhenning</li><li><a href="https://pixabay.com/photos/beetroot-food-diet-vegetable-687251/" rel="noopener" target="_blank">beetroot</a> by Desertrose7</li><li><a href="https://pixabay.com/photos/assortment-boxes-spices-powdered-1868297/" rel="noopener" target="_blank">spices</a> by Pexels</li></ul></details>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const range = (v, a, b) => clamp((v - a) / (b - a));
+  const ease = t => 1 - (1 - t) ** 3;
+  const subs = new Set();
+  let lenis = null;
+  if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  const drive = (el, render) => { let last = -1; subs.add(() => { const r = el.getBoundingClientRect(), vh = innerHeight; if (r.bottom < 0 || r.top > vh) return; const p = clamp(-r.top / Math.max(1, r.height - vh)); if (Math.abs(p - last) < 0.00005) return; last = p; render(p); }); };
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => { const vh = innerHeight; par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return; el.style.transform = `translate3d(0, ${((r.top + r.height / 2 - vh / 2) * +el.dataset.speed).toFixed(1)}px, 0)`; }); });
+
+  // map: real positions (longitude, latitude), projected flat with a cos(lat) squeeze
+  const home = { name: 'Ludlow', lon: -2.72, lat: 52.37 };
+  const farms = [
+    { name: 'Tenbury Wells', lon: -2.60, lat: 52.31 }, { name: 'Kington', lon: -3.03, lat: 52.20, left: 1 }, { name: 'Bishops Castle', lon: -3.00, lat: 52.49, left: 1 },
+    { name: 'Arlingham', lon: -2.42, lat: 51.79 }, { name: 'North Berwick', lon: -2.72, lat: 56.06 }, { name: 'Armagh', lon: -6.65, lat: 54.35 }
+  ];
+  // direction stays true; distance is square-rooted so the near farms get room
+  const k = Math.cos(54 * Math.PI / 180), W = 62, H = 100, cx = W * 0.74, cy = H * 0.68, R = 58;
+  const vec = p => ({ dx: (p.lon - home.lon) * k, dy: (p.lat - home.lat) });
+  const dmax = Math.max(...farms.map(f => Math.hypot(vec(f).dx, vec(f).dy)));
+  const px = p => { if (p === home) return { x: cx, y: cy }; const v = vec(p), d = Math.hypot(v.dx, v.dy), r = R * Math.sqrt(d / dmax); return { x: cx + v.dx / d * r, y: cy - v.dy / d * r }; };
+  const board = document.getElementById('board'), svg = document.getElementById('mapsvg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  let g = ''; [0.25, 0.5, 0.75, 1].forEach(f => { g += `<circle class="graticule" fill="none" cx="${cx}" cy="${cy}" r="${(R * Math.sqrt(f)).toFixed(2)}"/>`; });
+  const h = px(home);
+  farms.forEach(f => { const a = px(f); const mx = (a.x + h.x) / 2 + (a.y - h.y) * 0.12, my = (a.y + h.y) / 2 - (a.x - h.x) * 0.12; g += `<path class="route" pathLength="1" d="M${a.x.toFixed(2)} ${a.y.toFixed(2)} Q${mx.toFixed(2)} ${my.toFixed(2)} ${h.x.toFixed(2)} ${h.y.toFixed(2)}"/>`; });
+  svg.innerHTML = g;
+  const mk = (p, cls) => { const d = document.createElement('div'); const q = px(p); d.className = 'pt ' + cls + (p.left ? ' left' : ''); d.style.left = (q.x / W * 100) + '%'; d.style.top = (q.y / H * 100) + '%'; d.innerHTML = `<i></i><span>${p.name}</span>`; board.append(d); return d; };
+  mk(home, 'home'); const pts = farms.map(f => mk(f, ''));
+  const routes = [...svg.querySelectorAll('.route')], cards = [...document.querySelectorAll('.farm')], tally = document.getElementById('tally');
+  // 0.06–0.94: one farm per window of 0.148; each route draws in its first half, its card holds the rest
+  let shown = -1;
+  drive(document.getElementById('farms'), p => {
+    const step = 0.88 / 6;
+    farms.forEach((f, i) => {
+      const s = 0.06 + i * step, t = ease(range(p, s, s + step * 0.6));
+      routes[i].style.strokeDashoffset = (1 - t).toFixed(4);
+      pts[i].classList.toggle('on', t > 0.98);
+      const o = i === 5 ? range(p, s, s + step * 0.4) : range(p, s, s + step * 0.4) * (1 - range(p, s + step * 0.85, s + step));
+      cards[i].style.opacity = o.toFixed(3); cards[i].style.visibility = o < 0.01 ? 'hidden' : 'visible';
+      cards[i].style.transform = reduced ? '' : `translate3d(0, ${((1 - o) * 24).toFixed(1)}px, 0)`;
+    });
+    const n = farms.filter((f, i) => p >= 0.06 + i * 0.88 / 6 + 0.88 / 6 * 0.6).length;
+    if (n !== shown) { tally.textContent = n; shown = n; }
+  });
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/London' }));
+  const d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  const hrs = d === 0 ? null : d === 6 ? [540, 1020] : [540, 1035];
+  const fmt = v => `${Math.floor(v / 60) % 12 || 12}${v % 60 ? '.' + String(v % 60).padStart(2, '0') : ''}${v >= 720 ? 'pm' : 'am'}`;
+  document.getElementById('status').textContent = !hrs ? 'Closed today, open Monday at 9am' : m >= hrs[0] && m < hrs[1] ? `Open now, until ${fmt(hrs[1])}` : m < hrs[0] ? 'Opens today at 9am' : d === 6 ? 'Closed now, open Monday at 9am' : 'Closed now, opens tomorrow at 9am';
+})();
+</script>
+</body>
+</html>
