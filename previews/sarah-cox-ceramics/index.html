@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Sarah Cox Ceramics | Concept preview</title>
+<meta name="description" content="A concept preview for Sarah Cox Ceramics: colourful, humorous ceramic sculptures, garden fountains and commissions.">
+<meta name="theme-color" content="#fff3df">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Flight Path · genre: playful · theme: custom (sand, lagoon, coral, blue bird, sunshine) · job: commission a piece or ask about one · draw: manual
+ * hero: "Ceramics to raise a smile." beside a tilted sculpture print with a blue bird perched on its corner · nav: wordmark, three links, one pill to email · footer: blue bird with credits · imagery: one bright grade (Pixabay stand-ins) · signature: a pinned flight where the Blue Bird flies a looping path from the 1991 degree show to tropical seas, elephants and the moon, the sky changing colour at each stop
+ * axes: light/display script/playful · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of her own sculptures; every fact is from her home, gallery, outdoor, commissions and contact pages */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform, opacity and stroke-dashoffset only, reduced under prefers-reduced-motion */
+:root {
+  --sand: #fff3df; --sand-2: #ffe6bf; --card: #fffaf1; --lagoon: #19b3a8; --lagoon-d: #0e7c74; --coral: #ff6a4d; --bird: #2b59d9; --bird-d: #1a3a9c; --sun: #ffc93c; --night: #1c2340; --ink: #1c2340; --ink-2: #55597a; --white: #fffdf8;
+  --line: rgba(28, 35, 64, 0.16); --line-d: rgba(255, 255, 255, 0.24); --shade: rgba(28, 35, 64, 0.22);
+  --display: "Shrikhand", "Cooper Black", Georgia, serif; --sans: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 28px; --gap: var(--s7);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--sand); }
+body { margin: 0; background: var(--sand); color: var(--ink); font: 400 1.125rem/1.55 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.02; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 52px; padding: 0 var(--s5); border-radius: 999px; border: 2px solid var(--ink); background: var(--card); color: var(--ink); text-decoration: none; font: 600 1.0625rem/1 var(--sans); box-shadow: 0 4px 0 var(--ink); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), box-shadow 160ms var(--ease-out), background-color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.coral { background: var(--coral); color: var(--white); }
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid var(--bird); outline-offset: 3px; transition: none; }
+button:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--ink); } .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); } }
+
+/* nav */
+.nav { position: fixed; inset: 0 0 auto; z-index: 30; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease); }
+.nav.tuck { transform: translateY(-110%); }
+.nav .bar { position: absolute; inset: 0; background: var(--sand); opacity: 0; transition: opacity 300ms ease; z-index: -1; }
+.nav.solid .bar { opacity: 0.95; }
+.nav .wrap { display: flex; align-items: center; gap: var(--s5); min-height: 80px; }
+.mark { font: 400 1.5rem/1 var(--display); color: var(--bird); text-decoration: none; margin-right: auto; }
+.nav nav { display: flex; gap: var(--s5); }
+.nav nav a { text-decoration: none; color: var(--ink-2); font-weight: 500; }
+.nav .btn { min-height: 44px; padding: 0 var(--s4); font-size: 1rem; }
+@media (hover: hover) and (pointer: fine) { .nav nav a:hover { color: var(--bird); } }
+@media (max-width: 760px) { .nav nav { display: none; } }
+
+/* hero */
+.hero { min-height: 100svh; display: grid; align-items: center; padding: calc(100px + var(--s5)) 0 var(--s8); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.hero h1 { font-size: clamp(3.25rem, 8vw, 7.75rem); color: var(--ink); }
+.hero p { margin-top: var(--s5); font-size: clamp(1.125rem, 1.6vw, 1.375rem); max-width: 32ch; color: var(--ink-2); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s4); margin-top: var(--s6); }
+.print { position: relative; justify-self: center; width: min(100%, 400px); }
+.print .ph { border: 2px solid var(--ink); border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 5; transform: rotate(3deg); box-shadow: 10px 10px 0 var(--lagoon); background: var(--card); }
+.print img { width: 100%; height: 100%; object-fit: cover; }
+.print .perch { position: absolute; top: -46px; left: 18px; width: 96px; transform: rotate(-6deg); }
+.motion .print .ph { animation: drop 1100ms var(--spring) both; }
+.motion .print .perch { animation: hop 900ms var(--spring) 700ms both; }
+@keyframes drop { from { opacity: 0; transform: rotate(-6deg) translateY(40px) scale(0.94); } }
+@keyframes hop { from { opacity: 0; transform: rotate(-6deg) translate(-30px, -40px); } }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } .print { width: min(62vw, 250px); order: -1; margin-top: var(--s7); } .print .perch { width: 70px; top: -36px; } .hero { padding-top: calc(80px + var(--s4)); } }
+
+/* flight */
+.flight { position: relative; }
+.js .flight { height: 560svh; }
+.sky { position: relative; min-height: 100svh; overflow: hidden; }
+.js .sky { position: sticky; top: 0; height: 100svh; }
+.sky .bg { position: absolute; inset: 0; opacity: 0; }
+.sky .bg:first-child { opacity: 1; }
+.bg.b0 { background: var(--sand-2); }
+.bg.b1 { background: var(--lagoon); }
+.bg.b2 { background: var(--sun); }
+.bg.b3 { background: var(--night); }
+.moon { position: absolute; width: 22vmin; aspect-ratio: 1; border-radius: 50%; background: var(--sand); right: 10%; top: 14%; box-shadow: inset -2.4vmin -1.6vmin 0 var(--sand-2); opacity: 0; }
+.route { position: absolute; inset: 0; width: 100%; height: 100%; }
+.route path { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-dasharray: 0.006 0.012; stroke-linecap: round; opacity: 0.4; }
+.flyer { position: absolute; left: 0; top: 0; width: 84px; z-index: 3; will-change: transform; }
+.stop { position: absolute; z-index: 2; width: min(360px, 44vw); opacity: 0; }
+.js .stop { transform: translateY(24px) rotate(var(--rot)); }
+.stop .card { background: var(--card); border: 2px solid var(--ink); border-radius: var(--r); padding: var(--s3); box-shadow: 8px 8px 0 var(--ink); }
+.stop .ph { border-radius: calc(var(--r) - var(--s3)); overflow: hidden; aspect-ratio: 4 / 3; }
+.stop .ph img { width: 100%; height: 100%; object-fit: cover; }
+.stop .yr { display: inline-block; margin: var(--s3) var(--s2) 0; font: 600 1rem/1 var(--sans); color: var(--coral); }
+.stop h2 { font-size: clamp(1.5rem, 2.6vw, 2.25rem); margin: var(--s2) var(--s2) 0; }
+.stop p { margin: var(--s2) var(--s2) var(--s2); color: var(--ink-2); font-size: 1rem; }
+.s0 { --rot: -3deg; left: 8%; top: 18%; }
+.s1 { --rot: 2deg; right: 8%; top: 14%; }
+.s2 { --rot: -2deg; left: 10%; top: 22%; }
+.s3 { --rot: 3deg; left: 8%; top: 22%; }
+.s3 .card { background: var(--night); color: var(--sand); border-color: var(--sand); box-shadow: 8px 8px 0 var(--sun); }
+.s3 p { color: var(--sand-2); }
+.flight-h { position: absolute; z-index: 2; left: 50%; bottom: calc(var(--s6) + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); font: 600 1rem/1 var(--sans); color: var(--ink-2); white-space: nowrap; }
+@media (max-width: 760px) {
+  .stop { width: calc(100% - var(--gut) * 2); left: var(--gut); right: auto; top: auto; bottom: 16svh; }
+  .stop .ph { aspect-ratio: 16 / 9; }
+  .flyer { width: 60px; }
+  .moon { width: 30vmin; top: 10%; }
+}
+
+/* garden */
+.garden { padding: var(--s10) 0; }
+.garden .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.garden h2 { font-size: clamp(2.75rem, 6vw, 5.25rem); color: var(--lagoon-d); }
+.garden .lede { margin-top: var(--s4); color: var(--ink-2); max-width: 40ch; }
+.chips { list-style: none; margin: var(--s6) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s3); }
+.chips li { border: 2px solid var(--ink); border-radius: 999px; padding: var(--s2) var(--s4); font-weight: 500; background: var(--card); }
+.chips li:nth-child(2n) { background: var(--sun); }
+.chips li:nth-child(3n) { background: var(--lagoon); color: var(--white); }
+.garden .price { margin-top: var(--s5); font-weight: 600; }
+.garden .ph { border: 2px solid var(--ink); border-radius: 999px 999px var(--r) var(--r); overflow: hidden; aspect-ratio: 4 / 5; box-shadow: -10px 10px 0 var(--coral); }
+.garden .ph img { width: 100%; height: 115%; object-fit: cover; will-change: transform; }
+@media (max-width: 760px) { .garden .grid { grid-template-columns: minmax(0, 1fr); } .garden .ph { aspect-ratio: 1; } }
+
+/* smile */
+.smile { background: var(--coral); color: var(--white); padding: var(--s10) 0; text-align: center; overflow: hidden; }
+.smile .say { margin: 0 auto; max-width: 18ch; font: 400 clamp(2.25rem, 5.6vw, 5rem)/1.1 var(--display); }
+.smile .say + p { margin-top: var(--s5); font-weight: 500; }
+
+/* commissions */
+.comm { padding: var(--s10) 0; }
+.comm .head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: end; }
+.comm h2 { font-size: clamp(2.75rem, 6vw, 5.25rem); color: var(--bird); }
+.comm .head p { color: var(--ink-2); max-width: 38ch; }
+.notes { list-style: none; margin: var(--s8) 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--s4); }
+.note { grid-column: span 2; border: 2px solid var(--ink); border-radius: var(--r); padding: var(--s5); background: var(--card); transform: rotate(var(--rot, 0deg)); }
+.note:nth-child(1) { --rot: -1.5deg; background: var(--sun); }
+.note:nth-child(2) { --rot: 1deg; }
+.note:nth-child(3) { --rot: -0.5deg; background: var(--lagoon); color: var(--white); }
+.note:nth-child(4) { --rot: 1.5deg; grid-column: 2 / span 2; }
+.note:nth-child(5) { --rot: -1deg; background: var(--sand-2); }
+.note b { display: block; font: 400 1.5rem/1.15 var(--display); margin-bottom: var(--s2); }
+.motion .note { transition: transform 500ms var(--spring); }
+@media (hover: hover) and (pointer: fine) { .motion .note:hover { transform: rotate(0deg) translateY(-6px); } }
+@media (max-width: 860px) { .comm .head { grid-template-columns: minmax(0, 1fr); } .notes { grid-template-columns: minmax(0, 1fr); } .note, .note:nth-child(4) { grid-column: auto; } }
+
+/* contact */
+.contact { background: var(--bird); color: var(--white); padding: var(--s10) 0 var(--s9); }
+.contact .grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--gap); align-items: end; }
+.contact h2 { font-size: clamp(3rem, 7.4vw, 7rem); }
+.contact .lede { margin-top: var(--s4); max-width: 36ch; color: var(--sand-2); }
+.contact .mail { font-size: clamp(1.125rem, 2vw, 1.5rem); overflow-wrap: anywhere; }
+.contact .grid > div:last-child { display: grid; gap: var(--s4); }
+@media (max-width: 760px) { .contact .grid { grid-template-columns: minmax(0, 1fr); } }
+
+footer { background: var(--bird-d); color: var(--sand-2); padding: var(--s8) 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.9375rem; }
+footer .wrap { display: grid; gap: var(--s4); }
+footer .big { font: 400 clamp(2.75rem, 11vw, 9.5rem)/1 var(--display); color: var(--sand); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 800ms var(--ease), transform 800ms var(--spring); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+.js .note[data-reveal].in { transform: rotate(var(--rot, 0deg)); }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .nav { transition: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bluebird" viewBox="0 0 120 90">
+    <path d="M14 56 C 18 30, 44 18, 66 24 C 80 12, 98 12, 108 22 C 98 24, 92 30, 90 38 C 96 56, 82 76, 56 78 C 36 80, 20 72, 14 56 Z" fill="#2b59d9" stroke="#1c2340" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M40 46 C 52 30, 72 32, 78 48 C 66 46, 54 50, 40 46 Z" fill="#1a3a9c" stroke="#1c2340" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M108 22 L 120 26 L 106 30 Z" fill="#ffc93c" stroke="#1c2340" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="94" cy="24" r="3.5" fill="#1c2340"/>
+    <path d="M14 56 L 0 50 L 6 64 Z" fill="#2b59d9" stroke="#1c2340" stroke-width="3" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<header class="nav" id="nav">
+  <span class="bar"></span>
+  <div class="wrap">
+    <a class="mark" href="#top">Sarah Cox</a>
+    <nav aria-label="Sections"><a href="#flight">The Blue Bird</a><a href="#garden">For the garden</a><a href="#commissions">Commissions</a></nav>
+    <a class="btn coral" href="mailto:sarahcoxceramics@aol.com">Email Sarah</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Sarah Cox Ceramics">
+    <div class="wrap">
+      <div>
+        <h1>Ceramics to raise a smile.</h1>
+        <p>Colourful, humorous sculptures for your home and garden, by Sarah Cox.</p>
+        <div class="acts">
+          <a class="btn coral" href="#commissions">Commission a piece</a>
+          <a class="btn" href="#flight">Follow the Blue Bird <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+      </div>
+      <figure class="print" style="margin:0"><div class="ph"><img src="img/sculpture.jpg" alt="A brightly glazed ceramic cat sculpture in a garden" fetchpriority="high"></div><svg class="perch" viewBox="0 0 120 90" aria-hidden="true"><use href="#bluebird"/></svg></figure>
+    </div>
+  </section>
+
+  <section class="flight" id="flight" aria-label="The adventures of the Blue Bird">
+    <div class="sky" id="sky">
+      <div class="bg b0"></div><div class="bg b1"></div><div class="bg b2"></div><div class="bg b3"><span class="moon" id="moon"></span></div>
+      <svg class="route" id="route" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><path id="path" pathLength="1" d="M 0 470 C 120 380, 220 520, 360 420 S 560 200, 640 300 S 760 520, 860 380 S 940 120, 820 110 S 640 160, 700 60 S 900 40, 1000 120"/></svg>
+      <svg class="flyer" id="flyer" viewBox="0 0 120 90" aria-hidden="true"><use href="#bluebird"/></svg>
+      <article class="stop s0"><div class="card"><div class="ph"><img src="img/bird.jpg" alt="A small blue bird on a branch" loading="lazy"></div><span class="yr">1991</span><h2>A debut at the degree show.</h2><p>A single Blue Bird, at Central Saint Martins.</p></div></article>
+      <article class="stop s1"><div class="card"><div class="ph"><img src="img/fish.jpg" alt="Yellow fish over a coral reef" loading="lazy"></div><span class="yr">Tropical seas</span><h2>Sea creatures and far islands.</h2><p>Sarah is a keen diver, inspired by tropical seas.</p></div></article>
+      <article class="stop s2"><div class="card"><div class="ph"><img src="img/elephant.jpg" alt="An elephant walking through dry grass" loading="lazy"></div><span class="yr">Thailand</span><h2>Then came the elephants.</h2><p>An obsession that began on a bus trip through Thailand.</p></div></article>
+      <article class="stop s3"><div class="card"><span class="yr">And beyond</span><h2>He has even been to the moon!</h2><p>The Blue Bird’s adventures have always been about escapism.</p></div></article>
+    </div>
+  </section>
+
+  <section class="garden" id="garden" aria-labelledby="g-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="g-h" data-reveal>Joyous things for the garden.</h2>
+        <p class="lede" data-reveal>Unique fountains, water features, bird baths and sculptures, with glazes reformulated for the outdoors. A focal point for a courtyard or a large open space.</p>
+        <ul class="chips">
+          <li data-reveal>Fountains</li>
+          <li data-reveal>Water features</li>
+          <li data-reveal>Bird baths</li>
+          <li data-reveal>Blue Birds Meeting Place</li>
+          <li data-reveal>Leafy Glade</li>
+          <li data-reveal>Red Hare commission</li>
+        </ul>
+        <p class="price" data-reveal>Outdoor pieces from £100 to £1,000. Gallery pieces from £70 to £450.</p>
+      </div>
+      <div class="ph" data-reveal><img src="img/fountain.jpg" alt="A formal garden with a fountain at its centre" loading="lazy" data-speed="0.08"></div>
+    </div>
+  </section>
+
+  <section class="smile" aria-label="How Sarah works">
+    <div class="wrap">
+      <p class="say" data-reveal>If it doesn’t make her smile, it goes to one side.</p>
+      <p data-reveal>Each piece has to speak to her first.</p>
+    </div>
+  </section>
+
+  <section class="comm" id="commissions" aria-labelledby="c-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="c-h" data-reveal>Your wildest dreams, in clay.</h2>
+        <p data-reveal>Private commissions take four to eight weeks, depending on scale. A few Sarah has made before:</p>
+      </div>
+      <ul class="notes">
+        <li class="note" data-reveal><b>A squid</b>For a marine biologist from Cape Cod, USA.</li>
+        <li class="note" data-reveal><b>Sixty-four pieces</b>For a hotel in the British Virgin Islands.</li>
+        <li class="note" data-reveal><b>Clients’ pets</b>Sculpted for their owners.</li>
+        <li class="note" data-reveal><b>Frost-proof palms</b>Large palm trees with Blue Birds flying over, for a garden.</li>
+        <li class="note" data-reveal><b>A copper elephant</b>A Mother Elephant bathing her baby, to match a copper roof.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="ct-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="ct-h" data-reveal>Say hello to Sarah.</h2>
+        <p class="lede" data-reveal>For commissions, a piece you’ve spotted, or news of where she’s exhibiting next.</p>
+      </div>
+      <div data-reveal>
+        <a class="mail" href="mailto:sarahcoxceramics@aol.com">sarahcoxceramics@aol.com</a>
+        <a class="btn coral" href="mailto:sarahcoxceramics@aol.com?subject=A%20commission">Start a commission</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Sarah Cox Ceramics</div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Sarah Cox Ceramics; every fact is taken from her own site. Stand-in photographs, not her work.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/cat-stone-cat-multicoloured-1500572/" rel="noopener" target="_blank">sculpture</a> by pixel2013</li><li><a href="https://pixabay.com/photos/bird-blue-tit-ornithology-species-7016926/" rel="noopener" target="_blank">bird</a> by schauhi</li><li><a href="https://pixabay.com/photos/elephant-animal-safari-mammal-114543/" rel="noopener" target="_blank">elephant</a> by ajoheyho</li><li><a href="https://pixabay.com/photos/lemon-butterflyfish-fishes-exotic-380037/" rel="noopener" target="_blank">fish</a> by joakant</li><li><a href="https://pixabay.com/photos/garden-park-castle-landscaping-art-2040714/" rel="noopener" target="_blank">fountain</a> by Tama66</li></ul></details>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const subs = new Set();
+  let lenis = null;
+  if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+
+  // flight: the Blue Bird follows the path; skies and postcards change at each stop
+  const flight = document.getElementById('flight'), sky = document.getElementById('sky'), path = document.getElementById('path'), flyer = document.getElementById('flyer'), moon = document.getElementById('moon');
+  const bgs = [...sky.querySelectorAll('.bg')], stops = [...sky.querySelectorAll('.stop')];
+  const L = path.getTotalLength();
+  path.style.strokeDashoffset = '0';
+  const win = (q, i, n) => { const l = q - i; return i === 0 ? clamp(1 - (l - 0.8) / 0.2) : i === n - 1 ? clamp(l / 0.2) : clamp(l / 0.2) * clamp(1 - (l - 0.8) / 0.2); };
+  subs.add(t => {
+    const r = flight.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
+    const W = sky.clientWidth, H = sky.clientHeight, sx = W / 1000, sy = H / 600;
+    const fp = reduced ? 0.5 : p;
+    const a = path.getPointAtLength(fp * L), b = path.getPointAtLength(Math.min(L, fp * L + 4));
+    const ang = Math.atan2((b.y - a.y) * sy, (b.x - a.x) * sx) * 180 / Math.PI;
+    const bob = reduced ? 0 : Math.sin(t / 220) * 6;
+    flyer.style.transform = `translate3d(${(a.x * sx - flyer.clientWidth / 2).toFixed(1)}px, ${(a.y * sy - flyer.clientHeight / 2 + bob).toFixed(1)}px, 0) rotate(${ang.toFixed(1)}deg)`;
+    const n = stops.length, q = p * n;
+    stops.forEach((s, i) => { const v = win(q, i, n); s.style.opacity = v.toFixed(3); s.style.transform = `translate3d(0, ${reduced ? 0 : ((1 - v) * 24).toFixed(1)}px, 0) rotate(var(--rot))`; s.style.pointerEvents = v > 0.5 ? 'auto' : 'none'; });
+    bgs.forEach((g, i) => { if (i) g.style.opacity = clamp((q - i) / 0.25 + 1).toFixed(3); });
+    moon.style.opacity = clamp((q - 3) / 0.3 + 0.6).toFixed(3);
+    moon.style.transform = reduced ? 'none' : `translate3d(0, ${((1 - clamp(q - 2.6)) * 40).toFixed(1)}px, 0)`;
+  });
+
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); const c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = `translate3d(0, ${(-c * el.dataset.speed - r.height * 0.07).toFixed(1)}px, 0)`; }));
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 5) * 70}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
+</body>
+</html>

@@ -184,3 +184,17 @@ Subject: A free website concept for Francis Edwards
 Hi Greg, I'm with LOLCorp, a small web studio. I noticed your website isn't set up for phones, so on a mobile it runs wider than the screen and visitors have to scroll sideways to read it. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/francis-edwards-hay/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 9 drafts (Rye potteries, galleries and antiques)
+
+## Rye Pottery (email for you to send: sales@ryepottery.co.uk; or phone 01797 223038; form has a CAPTCHA)
+Subject: A free website concept for Rye Pottery
+
+Hi Josh and Tabby, I'm with LOLCorp, a small web studio. I noticed your website isn't set up for phones, so on a mobile it runs well past the edge of the screen and visitors have to scroll sideways. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/rye-pottery/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Sarah Cox Ceramics (email only, for you to send: sarahcoxceramics@aol.com)
+Subject: A free website concept for Sarah Cox Ceramics
+
+Hi Sarah, I'm with LOLCorp, a small web studio. I noticed your website has no secure (https) version, so browsers show it as "Not secure" to visitors. I made a free concept of a refreshed site, with help from AI, using only details from yours, starring the Blue Bird: https://outreach.lolcorp.co.uk/previews/sarah-cox-ceramics/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031

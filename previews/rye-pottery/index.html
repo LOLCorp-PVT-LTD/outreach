@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Rye Pottery | Concept preview</title>
+<meta name="description" content="A concept preview for Rye Pottery, hand-made and hand-painted English Delftware in Rye, East Sussex, since 1793.">
+<meta name="theme-color" content="#f6f2ea">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Banding Wheel · genre: editorial · theme: custom (tin-glaze white, Delft cobalt, antimony yellow, copper green) · job: visit the showroom in Rye or buy a piece · draw: manual
+ * hero: "Hand-painted in Rye since 1793." over a plate that spins as you arrive · nav: wordmark, three links, one pill to call · footer: cobalt with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned banding wheel where a plate turns with the scroll and its Delft pattern is painted on stroke by stroke across four beats
+ * axes: light/display serif/crafted · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of their own pieces; every fact is from their home, about and contact pages */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform, opacity and stroke-dashoffset only, reduced under prefers-reduced-motion */
+:root {
+  --tin: #f6f2ea; --tin-2: #ece5d6; --card: #fbf9f4; --cobalt: #1f3c88; --cobalt-2: #2c52b0; --deep: #13224d; --yellow: #e0a526; --green: #3f7d5c; --ink: #1a1d2b; --ink-2: #545869; --pale: #e9ecf7; --pale-2: #aab4d6;
+  --line: rgba(26, 29, 43, 0.14); --line-d: rgba(233, 236, 247, 0.2); --shade: rgba(19, 34, 77, 0.18);
+  --serif: "Yeseva One", "Didot", Georgia, serif; --sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 18px; --gap: var(--s7);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--tin); }
+body { margin: 0; background: var(--tin); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.04; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 50px; padding: 0 var(--s5); border-radius: 999px; border: 1.5px solid var(--cobalt); color: var(--cobalt); text-decoration: none; font: 700 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.solid { background: var(--cobalt); color: var(--tin); }
+.btn.pale { border-color: var(--pale-2); color: var(--pale); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; transition: none; }
+button:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--cobalt); color: var(--tin); } .btn.solid:hover { background: var(--deep); border-color: var(--deep); } .btn.pale:hover { background: var(--pale); color: var(--deep); border-color: var(--pale); } }
+
+/* nav */
+.nav { position: fixed; inset: 0 0 auto; z-index: 30; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease); }
+.nav.tuck { transform: translateY(-110%); }
+.nav .bar { position: absolute; inset: 0; background: var(--tin); opacity: 0; transition: opacity 300ms ease; z-index: -1; }
+.nav.solid .bar { opacity: 0.95; }
+.nav .wrap { display: flex; align-items: center; gap: var(--s5); min-height: 76px; }
+.mark { font: 400 1.5rem/1 var(--serif); color: var(--cobalt); text-decoration: none; margin-right: auto; }
+.nav nav { display: flex; gap: var(--s5); }
+.nav nav a { text-decoration: none; color: var(--ink-2); font-size: 0.9375rem; }
+.nav .btn { min-height: 42px; padding: 0 var(--s4); font-size: 0.9375rem; }
+@media (hover: hover) and (pointer: fine) { .nav nav a:hover { color: var(--cobalt); } }
+@media (max-width: 760px) { .nav nav { display: none; } }
+
+/* hero */
+.hero { min-height: 100svh; display: grid; align-items: center; padding: calc(96px + var(--s5)) 0 var(--s8); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.hero h1 { font-size: clamp(3.25rem, 7.6vw, 7.5rem); color: var(--cobalt); }
+.hero p { margin-top: var(--s5); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); max-width: 34ch; color: var(--ink-2); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.disc { position: relative; justify-self: center; width: min(100%, 460px); aspect-ratio: 1; }
+.disc .ph { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; border: 10px solid var(--card); box-shadow: 0 30px 60px -30px var(--shade); }
+.disc img { width: 100%; height: 100%; object-fit: cover; }
+.disc .rim { position: absolute; inset: -18px; border-radius: 50%; border: 1.5px solid var(--cobalt); }
+.disc .rim::after { content: ""; position: absolute; inset: 8px; border-radius: 50%; border: 1px solid var(--cobalt); opacity: 0.4; }
+.motion .disc .ph { animation: spinin 1600ms var(--ease) both; }
+@keyframes spinin { from { opacity: 0; transform: rotate(-40deg) scale(0.92); } }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } .disc { width: min(64vw, 270px); order: -1; margin-top: var(--s4); } .hero { padding-top: calc(76px + var(--s4)); } }
+
+/* banding wheel */
+.wheel { position: relative; background: var(--tin-2); }
+.js .wheel { height: 540svh; }
+.pin { position: relative; min-height: 100svh; display: grid; align-items: center; overflow: hidden; }
+.js .pin { position: sticky; top: 0; height: 100svh; }
+.pin .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap); align-items: center; }
+.beats { position: relative; display: grid; }
+.beat { grid-area: 1 / 1; }
+.js .beat { opacity: 0; transform: translateY(20px); }
+.js .beat:first-child { opacity: 1; transform: none; }
+.beat .big { display: block; font: 400 clamp(4.5rem, 11vw, 10rem)/0.9 var(--serif); color: var(--cobalt); }
+.beat h2 { font-size: clamp(1.75rem, 3.2vw, 2.75rem); margin-top: var(--s4); }
+.beat p { margin-top: var(--s3); color: var(--ink-2); max-width: 36ch; }
+.plate { justify-self: center; width: min(100%, 580px); }
+.plate svg { display: block; width: 100%; height: auto; aspect-ratio: 1; overflow: visible; }
+.plate .spin { transform-origin: 300px 300px; will-change: transform; }
+.plate .base { fill: var(--card); }
+.plate .shadow { fill: var(--shade); }
+.plate .st { fill: none; stroke: var(--cobalt); stroke-linecap: round; stroke-linejoin: round; }
+.plate .fy { fill: var(--yellow); }
+.plate .fg { fill: var(--green); }
+.plate .fb { fill: var(--cobalt); }
+.pips { display: flex; gap: var(--s2); margin-top: var(--s6); }
+.pips i { width: 36px; height: 3px; border-radius: 2px; background: var(--line); overflow: hidden; display: block; }
+.pips b { display: block; height: 100%; background: var(--cobalt); transform-origin: 0 50%; transform: scaleX(0); }
+@media (max-width: 860px) {
+  .pin .wrap { grid-template-columns: minmax(0, 1fr); gap: var(--s5); align-content: center; }
+  .plate { width: min(80vw, 46svh); order: -1; }
+  .beat .big { font-size: clamp(3.5rem, 16vw, 5rem); }
+  .beat h2 { font-size: 1.5rem; margin-top: var(--s2); }
+  .pips { margin-top: var(--s4); }
+}
+
+/* collections: a wall of tiles */
+.wall { padding: var(--s10) 0; }
+.wall .head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: end; }
+.wall h2 { font-size: clamp(2.75rem, 6vw, 5.5rem); color: var(--cobalt); }
+.wall .head p { color: var(--ink-2); max-width: 40ch; }
+.tiles { list-style: none; margin: var(--s8) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s3); }
+.tile { position: relative; aspect-ratio: 1; border-radius: var(--r); overflow: hidden; background: var(--card); border: 1.5px solid var(--cobalt); padding: var(--s5); display: flex; flex-direction: column; justify-content: flex-end; }
+.tile::before { content: ""; position: absolute; inset: var(--s3); border: 1px solid var(--cobalt); border-radius: calc(var(--r) - var(--s2)); opacity: 0.35; pointer-events: none; }
+.tile h3 { position: relative; font-size: clamp(1.375rem, 2.2vw, 2rem); color: var(--cobalt); }
+.tile p { position: relative; margin-top: var(--s2); font-size: 0.9375rem; color: var(--ink-2); }
+.tile.photo { padding: 0; border: 0; }
+.tile.photo::before { display: none; }
+.tile.photo img { width: 100%; height: 100%; object-fit: cover; }
+.tile.wide { grid-column: span 2; aspect-ratio: auto; }
+.tile.blue { background: var(--cobalt); }
+.tile.blue h3 { color: var(--tin); }
+.tile.blue p { color: var(--pale-2); }
+.tile.blue::before { border-color: var(--pale); }
+.motion .tile { transition: transform 500ms var(--ease); }
+@media (hover: hover) and (pointer: fine) { .motion .tile:hover { transform: rotate(-1.5deg) translateY(-4px); } }
+@media (max-width: 860px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wall .head { grid-template-columns: minmax(0, 1fr); } .tile { padding: var(--s4); } .tile h3 { font-size: 1.25rem; } .tile p { font-size: 0.8125rem; } }
+@media (max-width: 420px) { .tile p { display: none; } }
+
+/* museums */
+.museums { background: var(--cobalt); color: var(--pale); padding: var(--s10) 0; overflow: hidden; }
+.museums h2 { font-size: clamp(2.25rem, 5.4vw, 5rem); max-width: 18ch; color: var(--tin); }
+.museums .list { list-style: none; margin: var(--s8) 0 0; padding: 0; border-top: 1px solid var(--line-d); }
+.museums li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s5); padding: var(--s5) 0; border-bottom: 1px solid var(--line-d); }
+.museums li b { font: 400 clamp(1.75rem, 4vw, 3.5rem)/1.05 var(--serif); color: var(--tin); }
+.museums li span { color: var(--pale-2); text-align: right; }
+@media (max-width: 760px) { .museums li { flex-direction: column; gap: var(--s1); } .museums li span { text-align: left; } }
+
+/* showroom */
+.show { padding: var(--s10) 0; }
+.show .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap); align-items: center; }
+.show .ph { border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 5; }
+.show .ph img { width: 100%; height: 112%; object-fit: cover; will-change: transform; }
+.show h2 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); color: var(--cobalt); }
+.show .lede { margin-top: var(--s4); color: var(--ink-2); max-width: 40ch; }
+.show ul { margin: var(--s6) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.show li { padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 760px) { .show .grid { grid-template-columns: minmax(0, 1fr); } .show .ph { aspect-ratio: 4 / 3; } }
+
+/* visit */
+.visit { background: var(--deep); color: var(--pale); padding: var(--s10) 0 var(--s9); }
+.visit .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); }
+.visit h2 { font-size: clamp(3rem, 7vw, 6.5rem); color: var(--tin); }
+.visit .lede { margin-top: var(--s4); color: var(--pale-2); max-width: 36ch; }
+.status { margin-top: var(--s5); font-weight: 700; color: var(--yellow); }
+.facts div { padding: var(--s4) 0; border-top: 1px solid var(--line-d); }
+.facts h3 { font: 700 1rem/1.3 var(--sans); color: var(--yellow); margin-bottom: var(--s1); }
+.facts p, .facts a { overflow-wrap: anywhere; }
+@media (max-width: 760px) { .visit .grid { grid-template-columns: minmax(0, 1fr); } }
+
+footer { background: var(--deep); color: var(--pale-2); padding: 0 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s4); border-top: 1px solid var(--line-d); padding-top: var(--s7); }
+footer .big { font: 400 clamp(3.5rem, 15vw, 13rem)/0.9 var(--serif); color: var(--tin); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .nav { transition: none; }
+}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <span class="bar"></span>
+  <div class="wrap">
+    <a class="mark" href="#top">Rye Pottery</a>
+    <nav aria-label="Sections"><a href="#wheel">How we make</a><a href="#collections">Collections</a><a href="#visit">Visit</a></nav>
+    <a class="btn solid" href="tel:+441797223038">Call us</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Rye Pottery">
+    <div class="wrap">
+      <div>
+        <h1>Hand-painted in Rye since 1793.</h1>
+        <p>English Delftware, made and painted by hand in our Sussex workshops.</p>
+        <div class="acts">
+          <a class="btn solid" href="#collections">See the collections</a>
+          <a class="btn" href="#visit">Visit the showroom <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+      </div>
+      <div class="disc"><span class="rim" aria-hidden="true"></span><div class="ph"><img src="img/delft.jpg" alt="Blue and white hand-painted Delft tiles" fetchpriority="high" id="heroimg"></div></div>
+    </div>
+  </section>
+
+  <section class="wheel" id="wheel" aria-label="How a piece is made">
+    <div class="pin">
+      <div class="wrap">
+        <div>
+          <div class="beats" id="beats">
+            <div class="beat"><span class="big">1793</span><h2>Hand-made and painted in Sussex.</h2><p>Pottery has been made here since the late 1700s, by just three families in over 200 years.</p></div>
+            <div class="beat"><span class="big">1947</span><h2>The Cole family reopen the pottery.</h2><p>After the war. Today the third generation, Josh and Tabby, run it.</p></div>
+            <div class="beat"><span class="big">12</span><h2>Hand processes, at the least.</h2><p>Every piece passes through at least twelve before it is finished.</p></div>
+            <div class="beat"><span class="big">Delft</span><h2>A 17th-century technique, painted freehand.</h2><p>Known as faience, majolica or Delft. We call it English Delftware.</p></div>
+          </div>
+          <div class="pips" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+        </div>
+        <div class="plate" aria-hidden="true">
+          <svg viewBox="0 0 600 600">
+            <ellipse class="shadow" cx="300" cy="560" rx="220" ry="18" opacity="0.5"/>
+            <g class="spin" id="spin">
+              <circle class="base" cx="300" cy="300" r="270"/>
+              <circle class="st draw" cx="300" cy="300" r="258" stroke-width="6" pathLength="1"/>
+              <circle class="st draw" cx="300" cy="300" r="240" stroke-width="2" pathLength="1"/>
+              <circle class="st draw" cx="300" cy="300" r="172" stroke-width="3" pathLength="1"/>
+              <g id="rimleaves"></g>
+              <g id="flower">
+                <path class="st draw" stroke-width="5" pathLength="1" d="M300 300 C 296 250, 292 200, 300 150"/>
+                <path class="st draw" stroke-width="4" pathLength="1" d="M300 240 C 270 230, 245 205, 240 175 C 268 182, 290 205, 300 240"/>
+                <path class="st draw" stroke-width="4" pathLength="1" d="M298 270 C 330 262, 356 240, 362 208 C 334 214, 310 238, 298 270"/>
+                <path class="st draw" stroke-width="4" pathLength="1" d="M300 150 C 280 140, 270 116, 282 96 C 292 110, 300 128, 300 150 C 300 128, 308 110, 318 96 C 330 116, 320 140, 300 150"/>
+                <path class="fill fg" d="M300 240 C 270 230, 245 205, 240 175 C 268 182, 290 205, 300 240"/>
+                <path class="fill fg" d="M298 270 C 330 262, 356 240, 362 208 C 334 214, 310 238, 298 270"/>
+                <path class="fill fy" d="M300 150 C 280 140, 270 116, 282 96 C 292 110, 300 128, 300 150 C 300 128, 308 110, 318 96 C 330 116, 320 140, 300 150"/>
+                <path class="st draw" stroke-width="3" pathLength="1" d="M252 330 C 270 352, 330 352, 348 330 M230 380 C 260 410, 340 410, 370 380"/>
+                <circle class="fill fy" cx="300" cy="300" r="14"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wall" id="collections" aria-labelledby="c-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="c-h" data-reveal>A wall of collections.</h2>
+        <p data-reveal>Each one conceived, designed and modelled by our team of sculptors, decorators and ceramicists, then made piece by piece here in Sussex.</p>
+      </div>
+      <ul class="tiles">
+        <li class="tile photo" data-reveal><img src="img/vase.jpg" alt="A blue and white painted vase by a window" loading="lazy"></li>
+        <li class="tile" data-reveal><h3>Animals and birds</h3><p>Our unique range of majolica creatures.</p></li>
+        <li class="tile blue" data-reveal><h3>The Rye Unicorn</h3><p>One of our animal figures.</p></li>
+        <li class="tile" data-reveal><h3>Mid-Century Modern</h3><p>Re-workings of past classics from the 50s and 60s.</p></li>
+        <li class="tile blue" data-reveal><h3>The Canterbury Tales</h3><p>Thirty-eight pilgrims, designed by Tony Bennett.</p></li>
+        <li class="tile" data-reveal><h3>Bayeux Tapestry 1066</h3><p>Now stocked by the British Museum.</p></li>
+        <li class="tile wide photo" data-reveal><img src="img/tiles.jpg" alt="Hand-painted patterned wall tiles" loading="lazy"></li>
+        <li class="tile wide blue" data-reveal><h3>Kitchen and bathroom tiles</h3><p>Hand-painted wall tiles: flowers, dragonflies and graphic patterns.</p></li>
+        <li class="tile wide" data-reveal><h3>Bespoke designs</h3><p>One-off pieces, made to order.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="museums" aria-labelledby="m-h">
+    <div class="wrap">
+      <h2 id="m-h" data-reveal>Past pieces now live in museum collections.</h2>
+      <ul class="list">
+        <li data-reveal><b>The V&amp;A</b><span>Ceramics collection</span></li>
+        <li data-reveal><b>The Fitzwilliam Museum</b><span>Cambridge University</span></li>
+        <li data-reveal><b>The Museum of the Home</b><span>Formerly the Geffrye Museum</span></li>
+        <li data-reveal><b>The British Museum</b><span>Stocking our 1066 Collection</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="show" aria-labelledby="sh-h">
+    <div class="wrap grid">
+      <div class="ph" data-reveal><img src="img/painter.jpg" alt="A decorator painting a ceramic tile by hand" loading="lazy" data-speed="0.08"></div>
+      <div>
+        <h2 id="sh-h" data-reveal>Watch the painters at work.</h2>
+        <p class="lede" data-reveal>Visit our showroom in the centre of Rye and you can often see our decorating team painting freehand.</p>
+        <ul>
+          <li data-reveal>The entire collection under one roof</li>
+          <li data-reveal>Occasional seconds and samples</li>
+          <li data-reveal>One-off studio pieces</li>
+          <li data-reveal>We sell direct and ship worldwide</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="v-h" data-reveal>Open every day.</h2>
+        <p class="lede" data-reveal>In the Old Brewery on Wish Ward, Rye, perched on its hill above the English Channel.</p>
+        <p class="status" id="status" aria-live="polite"></p>
+        <div class="acts" data-reveal><a class="btn pale" href="tel:+441797223038">Call 01797 223038</a><a class="btn pale" href="mailto:sales@ryepottery.co.uk">Email us</a></div>
+      </div>
+      <div class="facts">
+        <div data-reveal><h3>Monday to Saturday</h3><p>10am to 5pm</p></div>
+        <div data-reveal><h3>Sundays and bank holidays</h3><p>11am to 4pm</p></div>
+        <div data-reveal><h3>Address</h3><p>Rye Pottery Ltd, Wish Ward, Rye, East Sussex, TN31 7DH</p></div>
+        <div data-reveal><h3>Email</h3><a href="mailto:sales@ryepottery.co.uk">sales@ryepottery.co.uk</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Rye Pottery</div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Rye Pottery; every fact is taken from their own site. Stand-in photographs, not their pieces.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/vases-ceramics-terracotta-7417040/" rel="noopener" target="_blank">vase</a> by tiemaoanh</li><li><a href="https://pixabay.com/photos/painting-ceramics-colour-box-336024/" rel="noopener" target="_blank">painter</a> by MargaritaMorales</li><li><a href="https://pixabay.com/photos/portugal-ceramic-tiles-wall-4710328/" rel="noopener" target="_blank">tiles</a> by 2427999</li><li><a href="https://pixabay.com/photos/portugal-ceramic-tiles-wall-4710327/" rel="noopener" target="_blank">delft</a> by 2427999</li></ul></details>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const range = (p, a, b) => clamp((p - a) / (b - a));
+  const subs = new Set();
+  let lenis = null;
+  if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+
+  // hero disc turns as you leave it
+  const hi = document.getElementById('heroimg');
+  if (!reduced) subs.add(() => { const y = Math.min(scrollY, innerHeight); hi.style.transform = `rotate(${(y * 0.06).toFixed(2)}deg) scale(1.08)`; });
+
+  // rim leaves, drawn in code so the ring is even
+  const ns = 'http://www.w3.org/2000/svg', rim = document.getElementById('rimleaves');
+  for (let i = 0; i < 16; i++) {
+    const a = i / 16 * Math.PI * 2, x = 300 + Math.cos(a) * 206, y = 300 + Math.sin(a) * 206, deg = a * 180 / Math.PI + 90;
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', 'M0 -22 C 12 -10, 12 10, 0 22 C -12 10, -12 -10, 0 -22');
+    p.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${deg.toFixed(1)})`);
+    p.setAttribute('class', i % 2 ? 'fill fb' : 'fill fy');
+    rim.appendChild(p);
+  }
+
+  // banding wheel: the plate turns, the brush draws, then the colours go on
+  const wheel = document.getElementById('wheel'), spin = document.getElementById('spin');
+  const strokes = [...wheel.querySelectorAll('.draw')], fills = [...wheel.querySelectorAll('.fill')];
+  const beats = [...wheel.querySelectorAll('.beat')], pips = [...wheel.querySelectorAll('.pips b')];
+  strokes.forEach(s => { s.style.strokeDasharray = '1 1'; });
+  const drive = (el, fn) => subs.add(() => { const r = el.getBoundingClientRect(); fn(clamp(-r.top / (r.height - innerHeight))); });
+  drive(wheel, p => {
+    if (!reduced) spin.style.transform = `rotate(${(p * 300).toFixed(2)}deg)`;
+    strokes.forEach((s, i) => { const a = i < 3 ? -0.12 + i * 0.03 : 0.02 + i / strokes.length * 0.56; s.style.strokeDashoffset = (reduced ? 0 : 1 - range(p, a, a + 0.12)).toFixed(4); });
+    fills.forEach((f, i) => { f.style.opacity = (reduced ? 1 : range(p, (i < 16 ? 0.08 : 0.62) + i * 0.012, (i < 16 ? 0.16 : 0.7) + i * 0.012)).toFixed(3); });
+    const n = beats.length, q = p * n;
+    beats.forEach((b, i) => {
+      const local = q - i;
+      const vis = i === 0 ? clamp(1 - (local - 0.85) / 0.15) : i === n - 1 ? clamp(local / 0.15) : clamp(local / 0.15) * clamp(1 - (local - 0.85) / 0.15);
+      b.style.opacity = vis.toFixed(3);
+      b.style.transform = reduced ? 'none' : `translate3d(0, ${((1 - vis) * 20).toFixed(1)}px, 0)`;
+      pips[i].style.transform = `scaleX(${clamp(local).toFixed(3)})`;
+    });
+  });
+
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); const c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = `translate3d(0, ${(-c * el.dataset.speed - r.height * 0.06).toFixed(1)}px, 0)`; }));
+
+  // open now, Europe/London
+  const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+  const g = k => parts.find(x => x.type === k).value;
+  const day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(g('weekday')), mins = +g('hour') * 60 + +g('minute');
+  const [o, c] = day === 0 ? [660, 960] : [600, 1020];
+  document.getElementById('status').textContent = mins >= o && mins < c ? `Open now, until ${day === 0 ? '4pm' : '5pm'}.` : mins < o ? `Opens today at ${day === 0 ? '11am' : '10am'}.` : 'Closed for today. Bank holiday hours are 11am to 4pm.';
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
+</body>
+</html>
