@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Arden Books | Concept preview</title>
+<meta name="description" content="A concept preview for Arden Books, natural history, gardening, botany and beekeeping booksellers in Hay-on-Wye since 1980.">
+<meta name="theme-color" content="#f3efe4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Specimen Cabinet · genre: editorial · theme: custom (herbarium paper, cabinet ink, one honey amber) · job: browse the stock, ask for a catalogue, or sell a collection · draw: manual
+ * hero: "Natural history books since 1980." beside a honey bee held in an oval specimen frame · nav: wordmark, three links, one pill to email · footer: cabinet ink with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned cabinet where seven subject drawers slide up one over another, each listing its real shelves
+ * axes: light/old-style serif/natural · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of the bookroom; every fact is from their home, about and contact pages */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform and opacity only, reduced under prefers-reduced-motion */
+:root {
+  --paper: #f3efe4; --paper-2: #e9e3d3; --card: #faf7ef; --ink: #1f1e1a; --ink-2: #5a564b; --cab: #22241d; --cab-2: #2f3228; --pale: #efe9da; --pale-2: #b9b3a2; --amber: #b9770e; --amber-ink: #fffaf0;
+  --line: rgba(31, 30, 26, 0.16); --line-d: rgba(239, 233, 218, 0.18); --shade: rgba(31, 30, 26, 0.2);
+  --serif: "EB Garamond", Garamond, Georgia, serif; --sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 28px; --gap: var(--s7);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--paper); }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1; letter-spacing: -0.015em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 50px; padding: 0 var(--s5); border-radius: 999px; border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none; font: 500 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.amber { background: var(--amber); border-color: var(--amber); color: var(--amber-ink); }
+.btn.pale { border-color: var(--pale-2); color: var(--pale); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; transition: none; }
+button:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--ink); color: var(--paper); } .btn.amber:hover { background: var(--ink); border-color: var(--ink); } .btn.pale:hover { background: var(--pale); color: var(--cab); } }
+
+/* nav */
+.nav { position: fixed; inset: 0 0 auto; z-index: 20; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease); }
+.nav.tuck { transform: translateY(-110%); }
+.nav .bar { position: absolute; inset: 0; background: var(--paper); opacity: 0; transition: opacity 300ms ease; z-index: -1; }
+.nav.solid .bar { opacity: 0.95; }
+.nav .wrap { display: flex; align-items: center; gap: var(--s5); min-height: 76px; }
+.mark { font: 500 1.625rem/1 var(--serif); text-decoration: none; margin-right: auto; }
+.nav nav { display: flex; gap: var(--s5); }
+.nav nav a { text-decoration: none; color: var(--ink-2); font-size: 0.9375rem; }
+.nav .btn { min-height: 42px; padding: 0 var(--s4); font-size: 0.9375rem; }
+@media (hover: hover) and (pointer: fine) { .nav nav a:hover { color: var(--ink); } }
+@media (max-width: 760px) { .nav nav { display: none; } }
+
+/* hero */
+.hero { min-height: 100svh; display: grid; align-items: center; padding: calc(96px + var(--s5)) 0 var(--s8); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.hero h1 { font-size: clamp(3.5rem, 8.6vw, 8.5rem); }
+.hero p { margin-top: var(--s5); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); max-width: 34ch; color: var(--ink-2); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.oval { position: relative; justify-self: center; width: min(100%, 440px); }
+.oval .frame { aspect-ratio: 4 / 5; border-radius: 50%; overflow: hidden; border: 1.5px solid var(--ink); padding: var(--s3); background: var(--card); }
+.oval .frame div { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; }
+.oval img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.15); will-change: transform; }
+.oval figcaption { margin-top: var(--s4); text-align: center; font: 400 1.125rem/1.3 var(--serif); color: var(--ink-2); }
+.motion .oval { animation: lift 1300ms var(--ease) both; }
+@keyframes lift { from { opacity: 0; transform: translateY(36px) rotate(-2deg); } }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } .oval { width: min(70vw, 300px); order: -1; } .hero { padding-top: calc(76px + var(--s4)); } }
+
+/* cabinet */
+.cabinet { position: relative; background: var(--cab); color: var(--pale); }
+.cabinet .intro { padding: var(--s9) 0 var(--s7); }
+.cabinet .intro h2 { font-size: clamp(2.75rem, 6vw, 5.5rem); max-width: 14ch; }
+.cabinet .intro p { margin-top: var(--s4); color: var(--pale-2); max-width: 40ch; }
+.drawers { list-style: none; margin: 0; padding: 0 0 var(--s9); }
+.drawer { width: min(100% - var(--gut) * 2, var(--wrap)); margin: 0 auto var(--s5); background: var(--card); color: var(--ink); border-radius: var(--r); padding: var(--s6); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap); align-items: center; box-shadow: 0 -20px 50px -30px var(--shade); }
+.drawer .ph { border-radius: calc(var(--r) - var(--s3)); overflow: hidden; aspect-ratio: 4 / 3; }
+.drawer .ph img { width: 100%; height: 100%; object-fit: cover; }
+.drawer .no { font: 500 0.9375rem/1 var(--sans); color: var(--amber); }
+.drawer h3 { font-size: clamp(2.5rem, 5vw, 4.5rem); margin: var(--s3) 0 var(--s5); }
+.drawer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s2); }
+.drawer li { border: 1px solid var(--line); border-radius: 999px; padding: var(--s1) var(--s3); font-size: 0.9375rem; color: var(--ink-2); }
+.js .drawer { position: sticky; top: calc(76px + var(--s4)); height: min(72svh, 620px); transform-origin: 50% 0; will-change: transform; }
+.js .drawers { padding-bottom: 30svh; }
+@media (max-width: 860px) {
+  .drawer { grid-template-columns: minmax(0, 1fr); padding: var(--s4); gap: var(--s4); align-content: start; }
+  .js .drawer { height: auto; min-height: min(78svh, 640px); top: calc(64px + var(--s2)); }
+  .drawer .ph { aspect-ratio: 16 / 10; }
+  .drawer h3 { font-size: 2.25rem; margin: var(--s2) 0 var(--s3); }
+  .drawer li { font-size: 0.8125rem; }
+}
+
+/* ages */
+.ages { padding: var(--s10) 0; }
+.ages h2 { font-size: clamp(2.5rem, 6vw, 5.5rem); max-width: 16ch; }
+.ages .lede { margin-top: var(--s4); color: var(--ink-2); max-width: 44ch; }
+.era { list-style: none; margin: var(--s8) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1.5px solid var(--ink); }
+.era li { padding: var(--s5) var(--s5) 0 0; }
+.era b { display: block; font: 400 clamp(2.25rem, 4.4vw, 4rem)/1 var(--serif); font-weight: 400; }
+.era span { display: block; margin-top: var(--s2); color: var(--ink-2); }
+@media (max-width: 760px) { .era { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s5); } }
+
+/* trade */
+.trade { padding: 0 0 var(--s10); }
+.trade .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); }
+.panel { border-radius: var(--r); padding: var(--s7); display: grid; gap: var(--s4); align-content: start; }
+.panel.a { background: var(--paper-2); }
+.panel.b { background: var(--amber); color: var(--amber-ink); }
+.panel h3 { font-size: clamp(2rem, 3.6vw, 3.25rem); }
+.panel p { max-width: 38ch; }
+.panel.a p { color: var(--ink-2); }
+.panel .ph { border-radius: calc(var(--r) - var(--s3)); overflow: hidden; aspect-ratio: 16 / 9; margin-top: var(--s3); }
+.panel .ph img { width: 100%; height: 100%; object-fit: cover; }
+.panel .btn { justify-self: start; }
+.panel.b .btn { border-color: var(--amber-ink); color: var(--amber-ink); }
+@media (hover: hover) and (pointer: fine) { .panel.b .btn:hover { background: var(--amber-ink); color: var(--amber); } }
+@media (max-width: 760px) { .trade .grid { grid-template-columns: minmax(0, 1fr); } .panel { padding: var(--s5); } }
+
+/* visit */
+.visit { background: var(--cab); color: var(--pale); padding: var(--s10) 0 var(--s9); }
+.visit .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); }
+.visit h2 { font-size: clamp(3rem, 7vw, 6.5rem); }
+.visit .lede { margin-top: var(--s4); color: var(--pale-2); max-width: 36ch; }
+.facts div { padding: var(--s4) 0; border-top: 1px solid var(--line-d); }
+.facts h3 { font: 500 1rem/1.3 var(--sans); color: var(--amber); margin-bottom: var(--s1); }
+.facts p, .facts a { overflow-wrap: anywhere; }
+@media (max-width: 760px) { .visit .grid { grid-template-columns: minmax(0, 1fr); } }
+
+footer { background: var(--cab); color: var(--pale-2); padding: 0 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s4); border-top: 1px solid var(--line-d); padding-top: var(--s7); }
+footer .big { font: 400 clamp(3.5rem, 15vw, 13rem)/0.85 var(--serif); color: var(--pale); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .nav { transition: none; }
+}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <span class="bar"></span>
+  <div class="wrap">
+    <a class="mark" href="#top">Arden Books</a>
+    <nav aria-label="Sections"><a href="#cabinet">Subjects</a><a href="#trade">Catalogues</a><a href="#visit">Visit</a></nav>
+    <a class="btn amber" href="mailto:ardenbooks@btinternet.com">Email us</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Arden Books">
+    <div class="wrap">
+      <div>
+        <h1>Natural history books since 1980.</h1>
+        <p>Around 15,000 books on botany, birds, bees and gardens, in Hay-on-Wye.</p>
+        <div class="acts">
+          <a class="btn amber" href="#cabinet">Open the cabinet</a>
+          <a class="btn" href="#visit">Find the bookroom <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+      </div>
+      <figure class="oval"><div class="frame"><div><img src="img/bee.jpg" alt="A honey bee on a yellow flower" fetchpriority="high" id="heroimg"></div></div><figcaption>A family business in the Town of Books</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cabinet" id="cabinet" aria-labelledby="cab-h">
+    <div class="wrap intro">
+      <h2 id="cab-h" data-reveal>Seven drawers, from field guides to fine antiquarian.</h2>
+      <p data-reveal>Each subject runs from guides and monographs to finely illustrated and antiquarian books.</p>
+    </div>
+    <ol class="drawers" id="drawers">
+      <li class="drawer"><div class="ph"><img src="img/hive.jpg" alt="Honey bees on a comb" loading="lazy"></div><div><span class="no">Drawer 1 of 7</span><h3>Bees and beekeeping</h3><ul><li>Beekeeping booklets</li><li>Study notes</li><li>Before 1800</li><li>1801 to 1900</li><li>1901 to 1999</li><li>Since 2000</li></ul></div></li>
+      <li class="drawer"><div class="ph"><img src="img/fern.jpg" alt="A fern frond" loading="lazy"></div><div><span class="no">Drawer 2 of 7</span><h3>Botany</h3><ul><li>British floras</li><li>Foreign floras</li><li>Ferns, mosses and lichens</li><li>Fungi</li><li>Orchids</li><li>Trees, shrubs and forestry</li><li>Plant hunting</li></ul></div></li>
+      <li class="drawer"><div class="ph"><img src="img/butterfly.jpg" alt="A red and black butterfly" loading="lazy"></div><div><span class="no">Drawer 3 of 7</span><h3>Entomology</h3><ul><li>Butterflies and moths</li><li>Other insects</li><li>Guides and keys</li><li>Monographs</li></ul></div></li>
+      <li class="drawer"><div class="ph"><img src="img/aster.jpg" alt="A bee on a purple aster" loading="lazy"></div><div><span class="no">Drawer 4 of 7</span><h3>Gardening</h3><ul><li>Design and landscape</li><li>History of gardening</li><li>Fruit and vegetables</li><li>Monographs</li></ul></div></li>
+      <li class="drawer"><div class="ph"><img src="img/nest.jpg" alt="Speckled eggs in a bird’s nest" loading="lazy"></div><div><span class="no">Drawer 5 of 7</span><h3>Natural history</h3><ul><li>New Naturalists</li><li>Darwin and evolution</li><li>Ecology</li><li>Mammals</li><li>Reptiles and amphibians</li><li>Fish</li></ul></div></li>
+      <li class="drawer"><div class="ph"><img src="img/wagtail.jpg" alt="A yellow wagtail perched on a stem" loading="lazy"></div><div><span class="no">Drawer 6 of 7</span><h3>Ornithology</h3><ul><li>County avifaunas</li><li>Foreign avifaunas</li><li>Poyser</li><li>Guides</li><li>Illustrated</li></ul></div></li>
+      <li class="drawer"><div class="ph"><img src="img/old.jpg" alt="A stack of old leather-bound books" loading="lazy"></div><div><span class="no">Drawer 7 of 7</span><h3>Zoology</h3><ul><li>Mammals</li><li>Mollusca</li><li>Other invertebrates</li><li>Darwin and evolution</li><li>New publications</li></ul></div></li>
+    </ol>
+  </section>
+
+  <section class="ages" aria-labelledby="a-h">
+    <div class="wrap">
+      <h2 id="a-h" data-reveal>Four centuries on the shelves.</h2>
+      <p class="lede" data-reveal>Even the beekeeping shelves run from books published before 1800 to this year’s new titles.</p>
+      <ol class="era">
+        <li data-reveal><b>Before 1800</b><span>Early works</span></li>
+        <li data-reveal><b>1801 to 1900</b><span>The nineteenth century</span></li>
+        <li data-reveal><b>1901 to 1999</b><span>The twentieth century</span></li>
+        <li data-reveal><b>Since 2000</b><span>New and recent</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="trade" id="trade" aria-labelledby="t-h">
+    <div class="wrap">
+      <h2 id="t-h" class="sr">Catalogues and selling</h2>
+      <div class="grid">
+        <div class="panel a" data-reveal><h3>Free catalogues</h3><p>As a good old-fashioned printed catalogue, or as an attachment to an email. Free of charge either way.</p><a class="btn" href="mailto:ardenbooks@btinternet.com?subject=Catalogue%20request">Ask for a catalogue</a><div class="ph"><img src="img/books.jpg" alt="A pile of old books" loading="lazy"></div></div>
+        <div class="panel b" data-reveal><h3>Selling a collection?</h3><p>We buy large or small collections in our subjects, view them here in Hay-on-Wye, and can travel to see them.</p><a class="btn" href="mailto:ardenbooks@btinternet.com?subject=Selling%20books">Tell us about it</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="v-h" data-reveal>The bookroom on Forest Road.</h2>
+        <p class="lede" data-reveal>Members of the Antiquarian Booksellers’ Association. The main town car park is a 150m walk, and there are a couple of spaces at The Nursery.</p>
+        <div class="acts" data-reveal><a class="btn amber" href="tel:+441497820471">Call 01497 820471</a><a class="btn pale" href="mailto:ardenbooks@btinternet.com">Email us</a></div>
+      </div>
+      <div class="facts">
+        <div data-reveal><h3>Address</h3><p>C. Arden (Bookseller), The Nursery, Forest Road, Hay-on-Wye, HR3 5DT</p></div>
+        <div data-reveal><h3>Opening hours</h3><p>Monday to Friday, 9.30am to 5pm<br>Saturday, 9.30am to noon</p></div>
+        <div data-reveal><h3>Email</h3><a href="mailto:ardenbooks@btinternet.com">ardenbooks@btinternet.com</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Arden Books</div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Arden Books; every fact is taken from their own site. Stand-in photographs.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/bee-insect-flower-honey-bee-animal-170551/" rel="noopener" target="_blank">bee</a> by katja</li><li><a href="https://pixabay.com/photos/bee-insect-flower-honey-bee-5618012/" rel="noopener" target="_blank">aster</a> by mariya_m</li><li><a href="https://pixabay.com/photos/nature-animals-butterfly-insect-2834078/" rel="noopener" target="_blank">butterfly</a> by garten-gg</li><li><a href="https://pixabay.com/photos/books-read-knowledge-literature-4305459/" rel="noopener" target="_blank">books</a> by 4262159</li><li><a href="https://pixabay.com/photos/books-old-antique-literature-4812032/" rel="noopener" target="_blank">old</a> by bohdanchreptak</li><li><a href="https://pixabay.com/photos/fern-macro-green-leaves-nature-10349666/" rel="noopener" target="_blank">fern</a> by neelam279</li><li><a href="https://pixabay.com/photos/nest-bird-nest-bird-eggs-speckled-3225997/" rel="noopener" target="_blank">nest</a> by ulleo</li><li><a href="https://pixabay.com/photos/wild-bird-yellow-wagtail-7314255/" rel="noopener" target="_blank">wagtail</a> by Kanenori</li><li><a href="https://pixabay.com/photos/bees-hive-insects-macro-honey-bees-326337/" rel="noopener" target="_blank">hive</a> by PollyDot</li></ul></details>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const subs = new Set();
+  let lenis = null;
+  if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+
+  // hero: the bee drifts inside its frame
+  const hi = document.getElementById('heroimg');
+  if (!reduced) subs.add(() => { const y = Math.min(scrollY, innerHeight); hi.style.transform = `scale(${(1.15 + y / innerHeight * 0.1).toFixed(4)}) translate3d(0, ${(y * 0.06).toFixed(1)}px, 0)`; });
+
+  // cabinet: each sticky drawer sinks back and dims as the next one slides over it
+  const drawers = [...document.querySelectorAll('.drawer')];
+  if (!reduced) subs.add(() => {
+    const vh = innerHeight;
+    drawers.forEach((d, i) => {
+      const next = drawers[i + 1]; if (!next) return;
+      const r = next.getBoundingClientRect(), top = d.getBoundingClientRect().top;
+      const k = clamp(1 - (r.top - top) / (vh * 0.8));
+      d.style.transform = `scale(${(1 - k * 0.06).toFixed(4)}) translate3d(0, ${(-k * 18).toFixed(1)}px, 0)`;
+      d.style.opacity = (1 - k * 0.8).toFixed(3);
+    });
+  });
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
+</body>
+</html>
