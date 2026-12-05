@@ -25,6 +25,8 @@ EXTRA = {
  'Café au Chocolat': dict(mobile='07825 543538', form='https://www.cafeauchocolat.co.uk/contact', town='Stamford'),
  'Myriad Organics': dict(phone='01584 872665', town='Ludlow'),
  'Andrew Francis Butchers': dict(phone='01584 874572', town='Ludlow'),
+ 'Arden Books': dict(phone='01497 820471', town='Hay-on-Wye'),
+ 'Francis Edwards': dict(phone='01497 820071', form='https://www.francisedwards.co.uk/contact.php', town='Hay-on-Wye'),
 }
 leads = []
 for sec in re.split(r'^## ', open('drafts.md').read(), flags=re.M)[1:]:

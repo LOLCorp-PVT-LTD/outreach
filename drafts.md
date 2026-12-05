@@ -170,3 +170,17 @@ Subject: A free website concept for Andrew Francis Butchers
 Hi Andrew, I'm with LOLCorp, a small web studio. I noticed the title on your website, the one shown in browser tabs and on Google, reads "Andrew Franics Butchers". I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/andrew-francis-ludlow/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 8 drafts (Hay-on-Wye bookshops)
+
+## Arden Books (email only, for you to send: ardenbooks@btinternet.com)
+Subject: A free website concept for Arden Books
+
+Hi Darren, I'm with LOLCorp, a small web studio. I noticed your website isn't set up for phones, so on a mobile it shows wider than the screen and visitors have to pinch and scroll sideways. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/arden-books-hay/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Francis Edwards (phone 01497 820071; contact form only with your go-ahead)
+Subject: A free website concept for Francis Edwards
+
+Hi Greg, I'm with LOLCorp, a small web studio. I noticed your website isn't set up for phones, so on a mobile it runs wider than the screen and visitors have to scroll sideways to read it. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/francis-edwards-hay/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031

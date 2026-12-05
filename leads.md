@@ -385,5 +385,46 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact: contact page with no form found.
 - Preview: pending.
 
+## Run 8: 2026-12-05, Secondhand and antiquarian bookshops, Hay-on-Wye (Powys)
+
+**Checked:** Arden Books, Francis Edwards, Addyman Books, Hay Cinema Bookshop, The Children's Bookshop, Green Ink, Bookshop451, Mostlymaps, Hay-on-Wye Comics and Tom's Records (all from the town's own bookshop list). None of the pages checked said "no solicitations".
+
+**Left out:** Green Ink, Mostlymaps and Tom's Records have current sites in good order. Bookshop451 and the comics shop were checked but are lower priority.
+
+### 1. Arden Books (C. Arden, Bookseller, Darren Bloodworth)
+- Website: https://www.ardenbooks.co.uk/
+- Found:
+  - No mobile viewport tag, so on a phone the page is about 395px wider than the screen and you have to scroll sideways.
+  - The contact page says "Sorry, you need Javascript on to email me".
+  - Established 1980, a family business and ABA member. Natural history, gardening, botany and beekeeping, around 15,000 books, a bookroom at The Nursery, Forest Road, and free catalogues.
+- Contact: ardenbooks@btinternet.com, 01497 820471. Form has a CAPTCHA. **Email: for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/arden-books-hay/
+
+### 2. Francis Edwards (antiquarian, part of Hay Cinema Bookshop Ltd)
+- Website: https://www.francisedwards.co.uk/
+- Found:
+  - No mobile viewport tag, so on a phone the page is about 387px wider than the screen.
+  - Established 1855 in London's West End. Now on the top floor of the Hay Cinema Bookshop (The Old Cinema): four showrooms, over 6,000 volumes. Open every day except Christmas Day and Easter Sunday.
+- Contact: Greg Coombes, 01497 820071. Contact form, no CAPTCHA (only with your go-ahead). No email shown in the page.
+- Preview: https://outreach.lolcorp.co.uk/previews/francis-edwards-hay/
+
+### 3. Addyman Books
+- Website: https://www.hay-on-wyebooks.com/
+- Found: the homepage footer reads "� 2009" (a broken © and an old year). The About Us page shows "Requested page not found!".
+- Contact: hey@addymanbooks.com. 39 Lion Street.
+- Preview: pending.
+
+### 4. Hay Cinema Bookshop (sister to Francis Edwards)
+- Website: https://www.haycinemabookshop.co.uk/
+- Found: no mobile viewport tag. The homepage shows almost no text beyond its title.
+- Contact: 01497 820071 (shared with Francis Edwards).
+- Preview: pending. It's the same company as no. 2, so one message covers both.
+
+### 5. The Children's Bookshop (Toll Cottage)
+- Website: https://childrensbookshop.com/
+- Found: the About link failed to load during the audit. Footer says © 2026.
+- Contact: sales@childrensbookshop.com.
+- Preview: pending.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.
