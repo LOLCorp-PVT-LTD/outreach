@@ -27,6 +27,8 @@ EXTRA = {
  'Andrew Francis Butchers': dict(phone='01584 874572', town='Ludlow'),
  'Arden Books': dict(phone='01497 820471', town='Hay-on-Wye'),
  'Francis Edwards': dict(phone='01497 820071', form='https://www.francisedwards.co.uk/contact.php', town='Hay-on-Wye'),
+ 'Rye Pottery': dict(phone='01797 223038', town='Rye'),
+ 'Halcyon Days Rye': dict(mobile='07968 625130', town='Rye'),
 }
 leads = []
 for sec in re.split(r'^## ', open('drafts.md').read(), flags=re.M)[1:]:

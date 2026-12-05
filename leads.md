@@ -426,5 +426,46 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact: sales@childrensbookshop.com.
 - Preview: pending.
 
+## Run 9: 2026-12-05, Potteries, galleries and antiques shops, Rye (East Sussex)
+
+**Checked:** Rye Pottery, Sarah Cox Ceramics, Rye Art Gallery, Ethel Loves Me, Purdie Gallery, McCully & Crane, Puckhaber Decorative Antiques, Bad Marriage Retro, Halcyon Days Rye and The Rye Emporium (found through visitryebay.com and web search; ryesussex.uk sits behind a Cloudflare check, so I didn't use it). None of the pages checked said "no solicitations".
+
+**Left out:** Rye Art Gallery, Ethel Loves Me, Purdie Gallery, McCully & Crane and Puckhaber have current sites in good order.
+
+### 1. Rye Pottery (Josh and Tabby Cole)
+- Website: https://www.ryepottery.co.uk/
+- Found:
+  - No mobile viewport tag, so on a phone the page is about 614px wider than the screen.
+  - Footer still says "© Rye Pottery 2015".
+  - Hand-made and painted in Sussex since 1793; re-opened by the Cole family in 1947; English Delftware (faience/majolica); at least 12 hand processes per piece; showroom open every day (Mon to Sat 10 to 5, Sun and bank holidays 11 to 4); 1066 collection stocked by the British Museum.
+- Contact: 01797 223038, sales@ryepottery.co.uk. Contact form has a CAPTCHA. **Email: for you to send** (or phone).
+- Preview: https://outreach.lolcorp.co.uk/previews/rye-pottery/
+
+### 2. Sarah Cox Ceramics (Rye Harbour listing; her site says Hastings)
+- Website: http://www.sarahcoxceramics.co.uk/
+- Found:
+  - No https: the secure address returns a 502 error, and browsers mark the http page "Not secure".
+  - Central Saint Martins graduate (1991). Colourful, humorous sculptures: Blue Birds, elephants, sea creatures; outdoor fountains, water features and birdbaths; commissions take 4 to 8 weeks.
+- Contact: sarahcoxceramics@aol.com (no phone or form shown). **Email: for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/sarah-cox-ceramics/
+
+### 3. Bad Marriage Retro
+- Website: https://www.badmarriageretro.co.uk/
+- Found: the domain shows a Wix "ConnectYourDomain Error" page, so the site is offline. Mid-century and French industrial furniture, started 2016.
+- Contact: none on the site. Listing on visitryebay.com.
+- Preview: pending.
+
+### 4. Halcyon Days Rye (The Strand)
+- Website: https://halcyondaysrye.co.uk/
+- Found: the site opens on a Shopify "This store is password protected" page.
+- Contact: 07968 625130 (mobile, may have WhatsApp), halcyondaysrye@gmail.com.
+- Preview: pending.
+
+### 5. The Rye Emporium (Jonathan Simpson-Boyall)
+- Website: https://theryeemporium.com/
+- Found: the site didn't load at all during the audit (connection failed twice).
+- Contact: none found yet.
+- Preview: pending.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.
