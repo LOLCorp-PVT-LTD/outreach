@@ -29,6 +29,8 @@ EXTRA = {
  'Francis Edwards': dict(phone='01497 820071', form='https://www.francisedwards.co.uk/contact.php', town='Hay-on-Wye'),
  'Rye Pottery': dict(phone='01797 223038', town='Rye'),
  'Halcyon Days Rye': dict(mobile='07968 625130', town='Rye'),
+ 'Paw Prints Cattery': dict(phone='01278 722252', town='Burtle'),
+ 'Muchelney Cattery': dict(mobile='07521 261437', phone='01458 250080', form='https://muchelneycattery.co.uk/#contact', town='Muchelney'),
 }
 leads = []
 for sec in re.split(r'^## ', open('drafts.md').read(), flags=re.M)[1:]:

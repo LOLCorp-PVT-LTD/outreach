@@ -467,5 +467,47 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact: none found yet.
 - Preview: pending.
 
+## Run 10: 2026-12-05, Boarding catteries, Taunton and the Somerset Levels (Somerset)
+
+**Checked:** Paw Prints Cattery, Muchelney Cattery, Orchard End Cattery, Waterside Mill Cattery, Little Downs Cattery, Fiveoak Boarding Cattery, Greystones Cattery and St Giles Kennels (found through findpetboarding.com and web search). Before that I checked 7 Tenby boat-trip and activity operators, but most of their sites were in good order, so I switched. None of the pages checked said "no solicitations".
+
+**Left out:** Orchard End and Little Downs have current sites in good order. St Giles sits behind a Cloudflare check. Hartshill Kennels' old domain now shows a casino site.
+
+### 1. Paw Prints Cattery (Burtle, near Bridgwater)
+- Website: https://pawprintscattery.co.uk/
+- Found:
+  - No mobile viewport tag, so on a phone the page is about 385px wider than the screen.
+  - The homepage shows builder text that was meant to be hidden: "The following text will not be seen after you upload your website…".
+  - The map link points to Multimap, a service that closed years ago. One image is broken, and "�" symbols appear in the text.
+  - 5-star licence (Animal Activity Star Rating), licence M:041919 to 3 March 2029. Single, double, large and extra-large family chalets, all heated. Collection and delivery service. FAB cattery management trained. Real testimonials on the site.
+- Contact: 01278 722252, pawprintscattery@ymail.com. No form. **Phone, or email for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/paw-prints-cattery/
+
+### 2. Muchelney Cattery (near Langport)
+- Website: https://muchelneycattery.co.uk/
+- Found:
+  - Footer says © 2024.
+  - One broken image on the homepage.
+  - 5-star rated, family run. Heated units for 1 to 4 cats overlooking a garden and pond. Prices, drop-off times and FAQs are on the page. Payment by cash or BACS only.
+- Contact: 01458 250080, 07521 261437 (mobile, may have WhatsApp), much.cattery@gmail.com. Contact form, no CAPTCHA (only with your go-ahead).
+- Preview: https://outreach.lolcorp.co.uk/previews/muchelney-cattery/
+
+### 3. Waterside Mill Cattery (Heatherton Park)
+- Website: https://watersidemillcattery.co.uk/
+- Found: a template site from Search4local; the page has no text until scripts load, and the footer credits Search4local rather than the cattery.
+- Contact: 01823 461588, watersidemillcattery@outlook.com.
+- Preview: pending.
+
+### 4. Fiveoak Boarding Cattery (Hillfarrance)
+- Website: https://fiveoakboardingcattery.co.uk/
+- Found: the site refused my automated check (403), so not audited. Licensed by Somerset Council, per search results.
+- Contact: not checked yet.
+- Preview: pending.
+
+### 5. Greystones Cattery (Creech St Michael)
+- Website: greystonescattery.co.uk (not confirmed as theirs)
+- Found: the domain shows a "404 Error" page. Phone 01823 442697 from a directory listing.
+- Preview: pending. Check that the domain is theirs before mentioning it.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.

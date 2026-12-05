@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Muchelney Cattery | Concept preview</title>
+<meta name="description" content="A concept preview for Muchelney Cattery, a five-star rated, family-run cattery in the Somerset countryside.">
+<meta name="theme-color" content="#eef1e0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petrona:wght@500;600&family=Varela+Round&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Sundial Day · genre: editorial · theme: custom (meadow, pond green, sun gold, dusk) · job: book a stay by phone or email · draw: manual
+ * hero: "A five-star stay in the country." over a cat stretching on a garden wall, with a live drop-off status · nav: wordmark, three links, one pill to call · footer: pond green with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned garden day where the sun arcs over the pond from 9am to 6pm, the sky shifts from dawn to dusk and a clock reads out the cattery's real day
+ * axes: light/old-style serif/pastoral · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of their units; every fact is from their single-page site */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform and opacity only, reduced under prefers-reduced-motion */
+:root {
+  --meadow: #eef1e0; --meadow-2: #e1e7cc; --card: #fafbf3; --pond: #1f4d45; --pond-2: #2d6a5f; --sun: #f2b441; --dawn: #f7d9b5; --noon: #cfe6ec; --dusk: #2a2f4a; --hill: #6f8f5a; --hill-2: #4f7046; --ink: #1d2a26; --ink-2: #56645e; --pale: #e6efe9; --pale-2: #a9c2b8;
+  --line: rgba(29, 42, 38, 0.15); --line-d: rgba(230, 239, 233, 0.2); --shade: rgba(29, 42, 38, 0.22); --halo: rgba(242, 180, 65, 0.25);
+  --serif: "Petrona", Georgia, serif; --sans: "Varela Round", ui-rounded, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 20px; --gap: var(--s7);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--meadow); }
+body { margin: 0; background: var(--meadow); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; margin: 0; line-height: 1.02; letter-spacing: -0.02em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 50px; padding: 0 var(--s5); border-radius: 999px; border: 1.5px solid var(--pond); color: var(--pond); text-decoration: none; font: 400 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.pond { background: var(--pond); color: var(--meadow); }
+.btn.sun { background: var(--sun); border-color: var(--sun); color: var(--ink); }
+.btn.pale { border-color: var(--pale-2); color: var(--pale); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--sun); outline-offset: 3px; transition: none; }
+button:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--pond); color: var(--meadow); } .btn.pond:hover { background: var(--pond-2); border-color: var(--pond-2); } .btn.sun:hover { background: var(--meadow); border-color: var(--meadow); } .btn.pale:hover { background: var(--pale); color: var(--pond); border-color: var(--pale); } }
+
+.nav { position: fixed; inset: 0 0 auto; z-index: 30; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease); }
+.nav.tuck { transform: translateY(-110%); }
+.nav .bar { position: absolute; inset: 0; background: var(--meadow); opacity: 0; transition: opacity 300ms ease; z-index: -1; }
+.nav.solid .bar { opacity: 0.95; }
+.nav .wrap { display: flex; align-items: center; gap: var(--s5); min-height: 76px; }
+.mark { font: 600 1.5rem/1 var(--serif); color: var(--pond); text-decoration: none; margin-right: auto; }
+.nav nav { display: flex; gap: var(--s5); }
+.nav nav a { text-decoration: none; color: var(--ink-2); font-size: 0.9375rem; }
+.nav .btn { min-height: 42px; padding: 0 var(--s4); font-size: 0.9375rem; }
+@media (hover: hover) and (pointer: fine) { .nav nav a:hover { color: var(--pond); } }
+@media (max-width: 760px) { .nav nav { display: none; } }
+
+.hero { min-height: 100svh; display: grid; align-items: center; padding: calc(96px + var(--s5)) 0 var(--s8); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.hero h1 { font-size: clamp(3.25rem, 7.8vw, 7.5rem); color: var(--pond); }
+.hero p { margin-top: var(--s5); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); max-width: 34ch; color: var(--ink-2); }
+.live { margin-top: var(--s5); display: inline-flex; align-items: center; gap: var(--s2); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: var(--s2) var(--s4); font-size: 0.9375rem; }
+.live svg { width: 18px; height: 18px; color: var(--sun); flex: none; }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.pane { justify-self: center; width: min(100%, 460px); }
+.pane .ph { aspect-ratio: 4 / 5; border-radius: var(--r); overflow: hidden; }
+.pane img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); will-change: transform; }
+.motion .pane { animation: up 1300ms var(--ease) both; }
+@keyframes up { from { opacity: 0; transform: translateY(36px); } }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } .pane { width: min(66vw, 270px); order: -1; } .hero { padding-top: calc(76px + var(--s4)); } }
+
+/* the day */
+.day { position: relative; }
+.js .day { height: 520svh; }
+.scene { position: relative; min-height: 100svh; overflow: hidden; background: var(--dawn); }
+.js .scene { position: sticky; top: 0; height: 100svh; }
+.sky { position: absolute; inset: 0; opacity: 0; }
+.sky.noon { background: var(--noon); }
+.sky.dusk { background: var(--dusk); }
+.land { position: absolute; inset: auto 0 0; width: 100%; height: 46%; }
+.land .h1 { fill: var(--hill); }
+.land .h2 { fill: var(--hill-2); }
+.land .water { fill: var(--pond-2); }
+.land .glint { fill: var(--sun); opacity: 0.5; }
+.sunbody { position: absolute; left: 0; top: 0; width: 13vmin; aspect-ratio: 1; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 2.4vmin var(--halo); will-change: transform; }
+.clock { position: absolute; z-index: 2; left: max(var(--gut), calc((100vw - var(--wrap)) / 2)); top: calc(76px + var(--s5)); font: 600 clamp(3.5rem, 10vw, 8.5rem)/1 var(--serif); color: var(--pond); font-variant-numeric: tabular-nums; }
+.clock.night { color: var(--pale); }
+.beats { position: absolute; z-index: 2; right: max(var(--gut), calc((100vw - var(--wrap)) / 2)); top: calc(76px + var(--s6)); width: min(400px, 44vw); display: grid; }
+.beat { grid-area: 1 / 1; background: var(--card); border-radius: var(--r); padding: var(--s5); box-shadow: 0 20px 40px -24px var(--shade); }
+.js .beat { opacity: 0; }
+.js .beat:first-child { opacity: 1; }
+.beat h2 { font-size: clamp(1.5rem, 2.6vw, 2.25rem); color: var(--pond); }
+.beat p { margin-top: var(--s2); color: var(--ink-2); }
+@media (max-width: 760px) {
+  .clock { top: calc(70px + var(--s3)); }
+  .beats { left: var(--gut); right: var(--gut); width: auto; top: auto; bottom: calc(var(--s6) + env(safe-area-inset-bottom, 0px)); }
+  .land { height: 40%; }
+  .sunbody { width: 18vmin; }
+}
+
+/* prices */
+.prices { padding: var(--s10) 0; }
+.prices .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap); align-items: start; }
+.prices h2 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); color: var(--pond); }
+.prices .lede { margin-top: var(--s4); color: var(--ink-2); max-width: 38ch; }
+.tbl { width: 100%; border-collapse: collapse; }
+.tbl th, .tbl td { text-align: left; padding: var(--s4) 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+.tbl thead th { font-size: 0.9375rem; color: var(--ink-2); border-bottom: 1.5px solid var(--pond); }
+.tbl td { text-align: right; font: 600 clamp(1.5rem, 3vw, 2.25rem)/1 var(--serif); color: var(--pond); }
+.tbl tbody th { font-size: 1.125rem; }
+.small { margin-top: var(--s5); display: grid; gap: var(--s2); color: var(--ink-2); font-size: 0.9375rem; }
+@media (max-width: 760px) { .prices .grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* rooms */
+.units { background: var(--pond); color: var(--pale); padding: var(--s10) 0; }
+.units .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.units h2 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); color: var(--meadow); }
+.units .lede { margin-top: var(--s4); color: var(--pale-2); max-width: 40ch; }
+.units .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s4); }
+.units .pair div { border-radius: var(--r); overflow: hidden; aspect-ratio: 3 / 4; }
+.units .pair div:last-child { margin-top: var(--s8); }
+.units .pair img { width: 100%; height: 112%; object-fit: cover; will-change: transform; }
+@media (max-width: 760px) { .units .grid { grid-template-columns: minmax(0, 1fr); } .units .pair div:last-child { margin-top: var(--s6); } }
+
+/* faq */
+.faq { padding: var(--s10) 0; }
+.faq .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap); }
+.faq h2 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); color: var(--pond); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq details:first-child { border-top: 1.5px solid var(--pond); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: var(--s4); min-height: 64px; font: 600 1.25rem/1.3 var(--serif); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary svg { width: 18px; height: 18px; flex: none; transition: transform 250ms var(--ease-out); }
+.faq details[open] summary svg { transform: rotate(45deg); }
+.faq details ul, .faq details p { margin: 0 0 var(--s5); color: var(--ink-2); }
+.faq details ul { padding-left: var(--s5); }
+@media (max-width: 760px) { .faq .grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* visit */
+.visit { background: var(--dusk); color: var(--pale); padding: var(--s10) 0 var(--s9); }
+.visit .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); }
+.visit h2 { font-size: clamp(3rem, 7vw, 6.5rem); color: var(--meadow); }
+.visit .lede { margin-top: var(--s4); color: var(--pale-2); max-width: 36ch; }
+.status { margin-top: var(--s5); color: var(--sun); }
+.hours { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-d); }
+.hours li { display: flex; justify-content: space-between; gap: var(--s4); padding: var(--s3) 0; border-bottom: 1px solid var(--line-d); }
+.hours li span:last-child { text-align: right; color: var(--pale-2); }
+@media (max-width: 760px) { .visit .grid { grid-template-columns: minmax(0, 1fr); } .hours li { flex-direction: column; gap: 0; } .hours li span:last-child { text-align: left; } }
+
+footer { background: var(--dusk); color: var(--pale-2); padding: 0 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s4); border-top: 1px solid var(--line-d); padding-top: var(--s7); }
+footer .big { font: 600 clamp(3rem, 13vw, 11rem)/0.9 var(--serif); color: var(--meadow); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .nav { transition: none; }
+}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <span class="bar"></span>
+  <div class="wrap">
+    <a class="mark" href="#top">Muchelney Cattery</a>
+    <nav aria-label="Sections"><a href="#day">A day here</a><a href="#prices">Prices</a><a href="#visit">Times</a></nav>
+    <a class="btn pond" href="tel:+441458250080">Call to book</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Muchelney Cattery">
+    <div class="wrap">
+      <div>
+        <h1>A five-star stay in the country.</h1>
+        <p>A family-run cattery in peaceful Somerset surroundings, for one to four cats.</p>
+        <p class="live"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/></svg><span id="live">Drop-off and collection times below</span></p>
+        <div class="acts">
+          <a class="btn pond" href="tel:+441458250080">Call 01458 250080</a>
+          <a class="btn" href="#day">Spend a day here <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+      </div>
+      <figure class="pane" style="margin:0"><div class="ph"><img src="img/stretch.jpg" alt="A ginger cat stretching a paw through a wire fence" fetchpriority="high" id="heroimg"></div></figure>
+    </div>
+  </section>
+
+  <section class="day" id="day" aria-label="A day at the cattery">
+    <div class="scene" id="scene">
+      <div class="sky noon" id="noon"></div><div class="sky dusk" id="dusk"></div>
+      <span class="sunbody" id="sun" aria-hidden="true"></span>
+      <svg class="land" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+        <path class="h1" d="M0 120 C 180 40, 360 150, 520 90 S 820 30, 1000 110 V 400 H 0 Z"/>
+        <path class="h2" d="M0 220 C 200 160, 420 250, 640 190 S 900 170, 1000 210 V 400 H 0 Z"/>
+        <ellipse class="water" cx="620" cy="320" rx="240" ry="46"/>
+        <ellipse class="glint" id="glint" cx="560" cy="312" rx="60" ry="6"/>
+      </svg>
+      <p class="clock" id="clock" aria-hidden="true">9.00</p>
+      <div class="beats" id="beats">
+        <div class="beat"><h2>Morning drop-off.</h2><p>Monday to Saturday, 9 to 11am. Bring their vaccination card and a secure carrier.</p></div>
+        <div class="beat"><h2>Breakfast is served.</h2><p>Fed twice a day, or more if you ask, on high-quality wet and dry food.</p></div>
+        <div class="beat"><h2>A view of the pond.</h2><p>Spacious, heated units that look out over our garden and pond.</p></div>
+        <div class="beat"><h2>Home time, 4 to 6pm.</h2><p>Each unit is deep cleaned after every departure, ready for the next guest.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prices" id="prices" aria-labelledby="p-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="p-h" data-reveal>Simple prices, per day.</h2>
+        <p class="lede" data-reveal>Cats from the same household share a unit. Everything is supplied, though favourite things are welcome.</p>
+      </div>
+      <div data-reveal>
+        <table class="tbl">
+          <thead><tr><th scope="col">Cats in one unit</th><th scope="col" style="text-align:right">Per day</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">One cat</th><td>£16</td></tr>
+            <tr><th scope="row">Two cats sharing</th><td>£23</td></tr>
+            <tr><th scope="row">Three cats sharing</th><td>£29</td></tr>
+            <tr><th scope="row">Four cats sharing</th><td>£33</td></tr>
+          </tbody>
+        </table>
+        <div class="small"><p>Minimum stay two nights, three days, including arrival and departure days.</p><p>5% off stays over 21 nights. Pay on collection by cash or bank transfer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="units" aria-labelledby="u-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="u-h" data-reveal>Five stars, family run.</h2>
+        <p class="lede" data-reveal>Our units take one to four cats from the same home, and viewings are welcome by appointment.</p>
+        <div class="acts" data-reveal><a class="btn sun" href="tel:+441458250080">Arrange a viewing</a></div>
+      </div>
+      <div class="pair"><div data-reveal><img src="img/tabby.jpg" alt="A tabby cat looking at the camera" loading="lazy" data-speed="0.06"></div><div data-reveal><img src="img/nap.jpg" alt="A ginger cat napping in the sun" loading="lazy" data-speed="0.12"></div></div>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="f-h">
+    <div class="wrap grid">
+      <h2 id="f-h" data-reveal>Before you come.</h2>
+      <div data-reveal>
+        <details open><summary>What should I bring?<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.6"/></svg></summary><ul><li>Their vaccination card: all cats must be fully vaccinated</li><li>Vet and emergency contact details</li><li>A secure, safe carrier (cardboard carriers are refused)</li><li>Any prescription medication</li></ul></details>
+        <details><summary>Can I bring anything else?<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.6"/></svg></summary><p>Yes, bring your cat’s favourite things to help them feel at home.</p></details>
+        <details><summary>What will you feed my cat?<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.6"/></svg></summary><p>Dry food from Hills, Royal Canin, Purina, Iams, James Wellbeloved and Harringtons; wet food from Whiskas, Felix, Sheba and gourmet ranges.</p></details>
+        <details><summary>What if I need to cancel?<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.6"/></svg></summary><p>Please give at least seven days’ notice. Cancellations within seven days need full payment, and early collections aren’t refunded.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="v-h" data-reveal>Drop-off and collection.</h2>
+        <p class="lede" data-reveal>Other times by prior arrangement. To book, call or email us.</p>
+        <p class="status" id="status" aria-live="polite"></p>
+        <div class="acts" data-reveal><a class="btn sun" href="tel:+441458250080">Call 01458 250080</a><a class="btn pale" href="mailto:much.cattery@gmail.com">Email us</a></div>
+      </div>
+      <ul class="hours" data-reveal>
+        <li><span>Monday to Saturday</span><span>9 to 11am, 4 to 6pm</span></li>
+        <li><span>Sundays and bank holidays</span><span>10am to 12pm</span></li>
+        <li><span>Christmas Eve, New Year’s Eve</span><span>10am to 12pm</span></li>
+        <li><span>Christmas Day, Boxing Day, New Year’s Day</span><span>Closed</span></li>
+        <li><span>Mobile</span><span><a href="tel:+447521261437">07521 261437</a></span></li>
+        <li><span>Email</span><span><a href="mailto:much.cattery@gmail.com">much.cattery@gmail.com</a></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Muchelney</div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Muchelney Cattery; every fact is taken from their own site. Stand-in photographs.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/cat-face-close-up-view-eyes-1455463/" rel="noopener" target="_blank">stretch</a> by Alexas_Fotos</li><li><a href="https://pixabay.com/photos/cat-animal-mammal-feline-domestic-9389500/" rel="noopener" target="_blank">nap</a> by pfreedom</li><li><a href="https://pixabay.com/photos/cat-pet-animal-tabby-cat-300572/" rel="noopener" target="_blank">tabby</a> by Ben_Kerckx</li></ul></details>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const subs = new Set();
+  let lenis = null;
+  if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+
+  const hi = document.getElementById('heroimg');
+  if (!reduced) subs.add(() => { const y = Math.min(scrollY, innerHeight); hi.style.transform = `scale(${(1.1 + y / innerHeight * 0.08).toFixed(4)}) translate3d(0, ${(y * 0.05).toFixed(1)}px, 0)`; });
+
+  // the day: 9am to 6pm. The sun arcs, the sky turns, the clock reads the hour
+  const day = document.getElementById('day'), scene = document.getElementById('scene'), sun = document.getElementById('sun'), clock = document.getElementById('clock'), glint = document.getElementById('glint');
+  const noon = document.getElementById('noon'), dusk = document.getElementById('dusk'), beats = [...day.querySelectorAll('.beat')];
+  subs.add(() => {
+    const r = day.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
+    const W = scene.clientWidth, H = scene.clientHeight, s = sun.clientWidth;
+    const x = W * (0.08 + p * 0.84) - s / 2, y = H * (0.62 - Math.sin(p * Math.PI) * 0.3) - s / 2;
+    sun.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
+    noon.style.opacity = (Math.sin(clamp(p / 0.8) * Math.PI)).toFixed(3);
+    dusk.style.opacity = clamp((p - 0.78) / 0.2).toFixed(3);
+    glint.setAttribute('cx', (460 + p * 300).toFixed(0));
+    const mins = 540 + Math.round(p * 540 / 15) * 15, h = Math.floor(mins / 60), m = mins % 60;
+    clock.textContent = `${h > 12 ? h - 12 : h}.${String(m).padStart(2, '0')}${h >= 12 ? 'pm' : 'am'}`;
+    clock.classList.toggle('night', p > 0.86);
+    const n = beats.length, q = p * n;
+    beats.forEach((b, i) => { const l = q - i; const v = i === 0 ? clamp(1 - (l - 0.85) / 0.15) : i === n - 1 ? clamp(l / 0.15) : clamp(l / 0.15) * clamp(1 - (l - 0.85) / 0.15); b.style.opacity = v.toFixed(3); b.style.transform = reduced ? 'none' : `translate3d(0, ${((1 - v) * 16).toFixed(1)}px, 0)`; });
+  });
+
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); const c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = `translate3d(0, ${(-c * el.dataset.speed - r.height * 0.06).toFixed(1)}px, 0)`; }));
+
+  // live drop-off status, Europe/London
+  const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23', month: 'numeric', day: 'numeric' }).formatToParts(new Date());
+  const g = k => parts.find(x => x.type === k).value;
+  const wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(g('weekday')), mins = +g('hour') * 60 + +g('minute'), md = `${g('day')}/${g('month')}`;
+  let slots = wd === 0 ? [[600, 720]] : [[540, 660], [960, 1080]];
+  if (md === '24/12' || md === '31/12') slots = [[600, 720]];
+  if (md === '25/12' || md === '26/12' || md === '1/1') slots = [];
+  const fmt = v => { const h = Math.floor(v / 60), m = v % 60; return `${h > 12 ? h - 12 : h}${m ? '.' + String(m).padStart(2, '0') : ''}${h >= 12 ? 'pm' : 'am'}`; };
+  const open = slots.find(([a, b]) => mins >= a && mins < b), next = slots.find(([a]) => mins < a);
+  const msg = !slots.length ? 'Closed today for the holiday.' : open ? `Drop-off and collection open now, until ${fmt(open[1])}.` : next ? `Next drop-off and collection today at ${fmt(next[0])}.` : 'Drop-off and collection have finished for today.';
+  document.getElementById('live').textContent = msg; document.getElementById('status').textContent = msg;
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
+</body>
+</html>

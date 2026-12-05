@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Paw Prints Cattery | Concept preview</title>
+<meta name="description" content="A concept preview for Paw Prints Cattery in Burtle, Somerset: a five-star licensed holiday hotel for cats.">
+<meta name="theme-color" content="#f7efe6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Hotel Corridor · genre: editorial · theme: custom (cream, plum, peach brass) · job: book a stay by phone · draw: manual
+ * hero: "A holiday hotel for cats." beside a sleeping ginger cat under a brass room-number plate · nav: wordmark, three links, one pill to call · footer: plum with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned corridor of five chalet doors that slides sideways as you scroll, each door swinging open in perspective to show its room
+ * axes: light/humanist serif/hospitable · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of their chalets; every fact and quote is from their home, facilities, testimonials and contact pages */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform and opacity only, reduced under prefers-reduced-motion */
+:root {
+  --cream: #f7efe6; --cream-2: #efe2d2; --card: #fffaf4; --plum: #3b2340; --plum-2: #573262; --peach: #f2a477; --brass: #c98a4b; --ink: #2a1d2c; --ink-2: #6a5a6b; --pale: #f3e7ef; --pale-2: #c7b2c6;
+  --line: rgba(42, 29, 44, 0.14); --line-d: rgba(243, 231, 239, 0.2); --shade: rgba(42, 29, 44, 0.25);
+  --serif: "Alegreya", Georgia, serif; --sans: "Rubik", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 22px; --gap: var(--s7);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--cream); }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 700; margin: 0; line-height: 1.02; letter-spacing: -0.015em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 50px; padding: 0 var(--s5); border-radius: 999px; border: 1.5px solid var(--plum); color: var(--plum); text-decoration: none; font: 500 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.plum { background: var(--plum); color: var(--cream); }
+.btn.peach { background: var(--peach); border-color: var(--peach); color: var(--plum); }
+.btn.pale { border-color: var(--pale-2); color: var(--pale); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; transition: none; }
+button:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: var(--plum); color: var(--cream); } .btn.plum:hover { background: var(--plum-2); border-color: var(--plum-2); } .btn.peach:hover { background: var(--cream); border-color: var(--cream); } .btn.pale:hover { background: var(--pale); color: var(--plum); border-color: var(--pale); } }
+
+.nav { position: fixed; inset: 0 0 auto; z-index: 30; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease); }
+.nav.tuck { transform: translateY(-110%); }
+.nav .bar { position: absolute; inset: 0; background: var(--cream); opacity: 0; transition: opacity 300ms ease; z-index: -1; }
+.nav.solid .bar { opacity: 0.95; }
+.nav .wrap { display: flex; align-items: center; gap: var(--s5); min-height: 76px; }
+.mark { font: 700 1.5rem/1 var(--serif); color: var(--plum); text-decoration: none; margin-right: auto; }
+.nav nav { display: flex; gap: var(--s5); }
+.nav nav a { text-decoration: none; color: var(--ink-2); font-size: 0.9375rem; }
+.nav .btn { min-height: 42px; padding: 0 var(--s4); font-size: 0.9375rem; }
+@media (hover: hover) and (pointer: fine) { .nav nav a:hover { color: var(--plum); } }
+@media (max-width: 760px) { .nav nav { display: none; } }
+
+.hero { min-height: 100svh; display: grid; align-items: center; padding: calc(96px + var(--s5)) 0 var(--s8); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); align-items: center; }
+.hero h1 { font-size: clamp(3.5rem, 8.2vw, 8rem); color: var(--plum); }
+.hero p { margin-top: var(--s5); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); max-width: 34ch; color: var(--ink-2); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.suite { position: relative; justify-self: center; width: min(100%, 440px); }
+.suite .ph { aspect-ratio: 4 / 5; border-radius: 220px 220px var(--r) var(--r); overflow: hidden; }
+.suite img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); will-change: transform; }
+.plate { position: absolute; left: 50%; bottom: -26px; transform: translateX(-50%); background: var(--brass); color: var(--card); border-radius: 999px; padding: var(--s3) var(--s5); font: 700 1.125rem/1 var(--serif); white-space: nowrap; box-shadow: 0 10px 24px -12px var(--shade); }
+.motion .suite .ph { animation: up 1300ms var(--ease) both; }
+.motion .plate { animation: up 900ms var(--ease) 500ms both; }
+@keyframes up { from { opacity: 0; transform: translateY(36px); } }
+.motion .plate { animation-name: plateup; }
+@keyframes plateup { from { opacity: 0; transform: translate(-50%, 20px); } }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); } .suite { width: min(64vw, 260px); order: -1; } .hero { padding-top: calc(76px + var(--s4)); } }
+
+/* corridor */
+.corridor { position: relative; background: var(--plum); color: var(--pale); }
+.js .corridor { height: 520svh; }
+.hall { position: relative; overflow: hidden; padding: var(--s9) 0; }
+.js .hall { position: sticky; top: 0; height: 100svh; padding: 0; display: grid; align-content: center; }
+.hall .intro { margin-bottom: var(--s6); }
+.hall h2 { font-size: clamp(2.25rem, 4.6vw, 4rem); max-width: 18ch; }
+.track { display: flex; gap: var(--s6); padding-left: max(var(--gut), calc((100vw - var(--wrap)) / 2)); will-change: transform; }
+.no-js .track, html:not(.js) .track { overflow-x: auto; }
+.room { flex: none; width: min(78vw, 400px); }
+.frame { position: relative; aspect-ratio: 3 / 4; border-radius: var(--r) var(--r) 6px 6px; overflow: hidden; perspective: 1200px; background: var(--plum-2); }
+.frame img { width: 100%; height: 100%; object-fit: cover; }
+.door { position: absolute; inset: 0; background: var(--cream-2); transform-origin: 0 50%; transform-style: preserve-3d; display: grid; place-items: center; border: 10px solid var(--brass); border-radius: inherit; will-change: transform; }
+.door::before { content: ""; position: absolute; inset: var(--s6) var(--s6) 45%; border: 2px solid var(--line); border-radius: 6px; }
+.door::after { content: ""; position: absolute; inset: 60% var(--s6) var(--s6); border: 2px solid var(--line); border-radius: 6px; }
+.door b { position: relative; z-index: 1; font: 700 clamp(3rem, 6vw, 4.5rem)/1 var(--serif); color: var(--plum); }
+.door i { position: absolute; right: var(--s5); top: 52%; width: 14px; height: 14px; border-radius: 50%; background: var(--brass); }
+.room h3 { font-size: 1.75rem; margin-top: var(--s4); color: var(--cream); }
+.room p { margin-top: var(--s1); color: var(--pale-2); font-size: 0.9375rem; max-width: 34ch; }
+.hint { margin-top: var(--s6); color: var(--pale-2); font-size: 0.875rem; }
+@media (max-width: 760px) { .room { width: 70vw; } .hall h2 { font-size: 2rem; } .js .hall .intro { margin-bottom: var(--s4); } .frame { aspect-ratio: 4 / 5; } }
+
+/* care */
+.care { padding: var(--s10) 0; }
+.care .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap); align-items: start; }
+.care h2 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); color: var(--plum); }
+.care .lede { margin-top: var(--s4); color: var(--ink-2); max-width: 38ch; }
+.care .ph { margin-top: var(--s6); border-radius: var(--r); overflow: hidden; aspect-ratio: 4 / 3; }
+.care .ph img { width: 100%; height: 115%; object-fit: cover; will-change: transform; }
+.rows { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--plum); }
+.rows li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 5fr); gap: var(--s5); padding: var(--s5) 0; border-bottom: 1px solid var(--line); }
+.rows b { font: 700 1.375rem/1.2 var(--serif); color: var(--plum); }
+.rows span { color: var(--ink-2); }
+@media (max-width: 760px) { .care .grid { grid-template-columns: minmax(0, 1fr); } .rows li { grid-template-columns: minmax(0, 1fr); gap: var(--s1); } }
+
+/* licence */
+.licence { background: var(--peach); color: var(--plum); padding: var(--s9) 0; }
+.licence .grid { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s8); align-items: center; }
+.stars { display: flex; gap: var(--s2); }
+.stars svg { width: clamp(36px, 5vw, 64px); height: auto; fill: var(--plum); }
+.js.motion .stars svg { transform: scale(0.6) rotate(-30deg); opacity: 0; transition: transform 700ms var(--ease), opacity 400ms ease; }
+.js.motion .stars.in svg { transform: none; opacity: 1; }
+.licence h2 { font-size: clamp(2.25rem, 4.8vw, 4.25rem); }
+.licence p { margin-top: var(--s3); max-width: 48ch; }
+@media (max-width: 760px) { .licence .grid { grid-template-columns: minmax(0, 1fr); gap: var(--s5); } }
+
+/* guestbook */
+.book { padding: var(--s10) 0; }
+.book h2 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); color: var(--plum); max-width: 16ch; }
+.notes { list-style: none; margin: var(--s8) 0 0; padding: 0; column-gap: var(--s5); }
+@media (min-width: 761px) { .notes { columns: 3 260px; } }
+.notes li { break-inside: avoid; margin-bottom: var(--s5); background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: var(--s5); }
+.notes q { display: block; font: 500 1.25rem/1.4 var(--serif); quotes: "“" "”"; }
+.notes span { display: block; margin-top: var(--s3); color: var(--ink-2); font-size: 0.9375rem; }
+
+/* visit */
+.visit { background: var(--plum); color: var(--pale); padding: var(--s10) 0 var(--s9); }
+.visit .grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--gap); }
+.visit h2 { font-size: clamp(3rem, 7vw, 6.5rem); color: var(--cream); }
+.visit .lede { margin-top: var(--s4); color: var(--pale-2); max-width: 38ch; }
+.facts div { padding: var(--s4) 0; border-top: 1px solid var(--line-d); }
+.facts h3 { font: 500 1rem/1.3 var(--sans); color: var(--peach); margin-bottom: var(--s1); }
+.facts p, .facts a { overflow-wrap: anywhere; }
+@media (max-width: 760px) { .visit .grid { grid-template-columns: minmax(0, 1fr); } }
+
+footer { background: var(--plum); color: var(--pale-2); padding: 0 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s4); border-top: 1px solid var(--line-d); padding-top: var(--s7); }
+footer .big { font: 700 clamp(3rem, 13vw, 11rem)/0.9 var(--serif); color: var(--cream); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .nav { transition: none; }
+}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <span class="bar"></span>
+  <div class="wrap">
+    <a class="mark" href="#top">Paw Prints</a>
+    <nav aria-label="Sections"><a href="#rooms">The chalets</a><a href="#care">Care</a><a href="#visit">Find us</a></nav>
+    <a class="btn plum" href="tel:+441278722252">Book a stay</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Paw Prints Cattery">
+    <div class="wrap">
+      <div>
+        <h1>A holiday hotel for cats.</h1>
+        <p>Five-star licensed boarding near Burtle, on the Somerset Levels.</p>
+        <div class="acts">
+          <a class="btn plum" href="tel:+441278722252">Call 01278 722252</a>
+          <a class="btn" href="#rooms">See the chalets <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </div>
+      </div>
+      <figure class="suite" style="margin:0"><div class="ph"><img src="img/ginger.jpg" alt="A ginger cat asleep on a bed" fetchpriority="high" id="heroimg"></div><span class="plate">Home from Home</span></figure>
+    </div>
+  </section>
+
+  <section class="corridor" id="rooms" aria-labelledby="r-h">
+    <div class="hall" id="hall">
+      <div class="wrap intro"><h2 id="r-h">Five kinds of chalet, all heated.</h2></div>
+      <div class="track" id="track">
+        <article class="room"><div class="frame"><img src="img/grey.jpg" alt="A grey cat asleep on soft bedding" loading="lazy"><div class="door"><b>1</b><i></i></div></div><h3>Single</h3><p>For one cat. Full-height run doors open two singles into one.</p></article>
+        <article class="room"><div class="frame"><img src="img/play.jpg" alt="Two kittens playing" loading="lazy"><div class="door"><b>2</b><i></i></div></div><h3>Double</h3><p>Up to two cats from the same home.</p></article>
+        <article class="room"><div class="frame"><img src="img/basket.jpg" alt="A ginger and white cat lounging in a basket" loading="lazy"><div class="door"><b>3</b><i></i></div></div><h3>Large penthouse</h3><p>Up to four cats, with room to exercise and rest.</p></article>
+        <article class="room"><div class="frame"><img src="img/window.jpg" alt="A tabby cat looking out of a window" loading="lazy"><div class="door"><b>4</b><i></i></div></div><h3>The Lucy Suite</h3><p>Our extra-large family chalet, for up to four.</p></article>
+        <article class="room"><div class="frame"><img src="img/eyes.jpg" alt="A close-up of a tabby cat" loading="lazy"><div class="door"><b>5</b><i></i></div></div><h3>The quiet chalet</h3><p>Set apart from the others, for an elderly or poorly cat.</p></article>
+      </div>
+      <p class="wrap hint">Heated, thermostatically controlled and fully insulated, built to licensing guidelines.</p>
+    </div>
+  </section>
+
+  <section class="care" id="care" aria-labelledby="c-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="c-h" data-reveal>Everything is provided.</h2>
+        <p class="lede" data-reveal>Your cat is welcome to bring their own bed, toys and treats too. Run by a cat-loving family, FAB cattery management trained.</p>
+        <div class="ph" data-reveal><img src="img/kitten.jpg" alt="A white kitten peeking round a scratching post" loading="lazy" data-speed="0.08"></div>
+      </div>
+      <ul class="rows">
+        <li data-reveal><b>Meals</b><span>Two a day, or more if needed, from a wide range of wet and dry food, including kitten and senior.</span></li>
+        <li data-reveal><b>Beds</b><span>Snuggle beds, comfy beds and Vetbed, warm and non-allergenic.</span></li>
+        <li data-reveal><b>Play</b><span>Settees, scratch posts with seats and hiding boxes, catnip mice and balls.</span></li>
+        <li data-reveal><b>Cleaning</b><span>Chalets cleaned daily and fully disinfected when a guest leaves.</span></li>
+        <li data-reveal><b>Medication</b><span>Prescribed medicine given orally or by injection.</span></li>
+        <li data-reveal><b>Collection</b><span>A collection and delivery service, booked in advance.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="licence" aria-labelledby="l-h">
+    <div class="wrap grid">
+      <div class="stars" id="stars" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>
+      </div>
+      <div>
+        <h2 id="l-h" data-reveal>A five-star licence, to 2029.</h2>
+        <p data-reveal>Awarded under DEFRA’s Animal Activity Star Rating System. Licence M:041919, valid until 3 March 2029.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" aria-labelledby="b-h">
+    <div class="wrap">
+      <h2 id="b-h" data-reveal>From the guest book.</h2>
+      <ul class="notes">
+        <li data-reveal><q>Exemplary service, communications and care from Paw Prints Cattery, highly recommended.</q><span>Mr W.</span></li>
+        <li data-reveal><q>Thank you for looking after Cherise, who has returned calm and happy. Your cattery knows how to keep the cats happy!</q><span>Miss D. L.</span></li>
+        <li data-reveal><q>Very professionally run along with all the cats getting all of their individual requirements and lots of attention.</q><span>Mrs B.</span></li>
+        <li data-reveal><q>What a wonderful cattery, really pleased to have found it and to have my cats stay there.</q><span>Mrs C.</span></li>
+        <li data-reveal><q>Our cats, Wills and Yola, were really happy when they got home after staying at your lovely cattery.</q><span>Mr and Mrs C.</span></li>
+        <li data-reveal><q>Thank you for taking such good care of Ruby and Trigga, they settled very quickly back at home.</q><span>Mrs T.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="v-h">
+    <div class="wrap grid">
+      <div>
+        <h2 id="v-h" data-reveal>On the edge of Burtle.</h2>
+        <p class="lede" data-reveal>A quiet countryside spot by Edington Heath, close to Street, Glastonbury and Bridgwater, and six miles from junctions 22 and 23 of the M5.</p>
+        <div class="acts" data-reveal><a class="btn peach" href="tel:+441278722252">Call 01278 722252</a><a class="btn pale" href="mailto:pawprintscattery@ymail.com">Email us</a></div>
+      </div>
+      <div class="facts">
+        <div data-reveal><h3>Address</h3><p>Paw Prints Cattery, Edington Road, Burtle, near Bridgwater, Somerset, TA7 8NX</p></div>
+        <div data-reveal><h3>Telephone</h3><p><a href="tel:+441278722252">01278 722252</a></p></div>
+        <div data-reveal><h3>Email</h3><a href="mailto:pawprintscattery@ymail.com">pawprintscattery@ymail.com</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big" aria-hidden="true">Paw Prints</div>
+    <p>Concept preview by LOLCorp PVT LTD, made with help from AI. Not the official website of Paw Prints Cattery; every fact and quote is taken from their own site. Stand-in photographs.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/cat-pet-animal-domestic-feline-7533717/" rel="noopener" target="_blank">grey</a> by yacubee</li><li><a href="https://pixabay.com/photos/tabby-cat-sleeping-cat-bed-6788375/" rel="noopener" target="_blank">ginger</a> by Lili-OK</li><li><a href="https://pixabay.com/photos/cat-pet-animal-nature-domestic-cat-9569386/" rel="noopener" target="_blank">window</a> by Arturo_Anez</li><li><a href="https://pixabay.com/photos/cat-pet-licking-animal-tabby-cat-114782/" rel="noopener" target="_blank">eyes</a> by ArtTower</li><li><a href="https://pixabay.com/photos/cat-battle-young-to-play-cat-baby-4399153/" rel="noopener" target="_blank">play</a> by birgl</li><li><a href="https://pixabay.com/photos/kitten-cat-pet-feline-animal-fur-4557097/" rel="noopener" target="_blank">kitten</a> by Daga_Roszkowska</li><li><a href="https://pixabay.com/photos/cat-fun-scratch-tree-paws-3092650/" rel="noopener" target="_blank">basket</a> by Darkmoon_Art</li></ul></details>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const subs = new Set();
+  let lenis = null;
+  if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+
+  const hi = document.getElementById('heroimg');
+  if (!reduced) subs.add(() => { const y = Math.min(scrollY, innerHeight); hi.style.transform = `scale(${(1.1 + y / innerHeight * 0.08).toFixed(4)}) translate3d(0, ${(y * 0.05).toFixed(1)}px, 0)`; });
+
+  // corridor: slide sideways; each door swings open as it reaches the middle
+  const cor = document.getElementById('rooms'), track = document.getElementById('track');
+  const rooms = [...track.querySelectorAll('.room')], doors = rooms.map(r => r.querySelector('.door'));
+  subs.add(() => {
+    const r = cor.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
+    const max = Math.max(0, track.scrollWidth - innerWidth + 32);
+    if (!reduced) track.style.transform = `translate3d(${(-p * max).toFixed(1)}px, 0, 0)`;
+    const mid = innerWidth / 2;
+    rooms.forEach((rm, i) => {
+      const b = rm.getBoundingClientRect(), c = b.left + b.width / 2;
+      const k = reduced ? 1 : clamp(1 - (c - mid * 0.85) / (innerWidth * 0.55));
+      doors[i].style.transform = `rotateY(${(-k * 82).toFixed(2)}deg)`;
+      doors[i].style.opacity = (1 - clamp((k - 0.75) / 0.25) * 0.85).toFixed(3);
+    });
+  });
+
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); const c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = `translate3d(0, ${(-c * el.dataset.speed - r.height * 0.07).toFixed(1)}px, 0)`; }));
+
+  const stars = document.getElementById('stars');
+  [...stars.children].forEach((s, i) => s.style.transitionDelay = `${i * 90}ms`);
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  io.observe(stars);
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
+  setTimeout(() => { stars.classList.add('in'); document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')); }, 4000);
+})();
+</script>
+</body>
+</html>

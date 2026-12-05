@@ -198,3 +198,17 @@ Subject: A free website concept for Sarah Cox Ceramics
 Hi Sarah, I'm with LOLCorp, a small web studio. I noticed your website has no secure (https) version, so browsers show it as "Not secure" to visitors. I made a free concept of a refreshed site, with help from AI, using only details from yours, starring the Blue Bird: https://outreach.lolcorp.co.uk/previews/sarah-cox-ceramics/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 10 drafts (boarding catteries, Taunton and the Somerset Levels)
+
+## Paw Prints Cattery (phone 01278 722252; or email for you to send: pawprintscattery@ymail.com)
+Subject: A free website concept for Paw Prints Cattery
+
+Hi, I'm with LOLCorp, a small web studio. I noticed your homepage shows some leftover website-builder text near the bottom: "The following text will not be seen after you upload your website". I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/paw-prints-cattery/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Muchelney Cattery (mobile 07521 261437, may be on WhatsApp; or email much.cattery@gmail.com; form without CAPTCHA: only with your go-ahead)
+Subject: A free website concept for Muchelney Cattery
+
+Hi, I'm with LOLCorp, a small web studio. I noticed your website footer still says © 2024, and one of the photos on the page doesn't load. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/muchelney-cattery/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
