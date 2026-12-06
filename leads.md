@@ -595,5 +595,46 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact: not found yet.
 - Preview: pending.
 
+## Run 13: 2026-12-06, Plant nurseries and garden centres, Cheltenham (Gloucestershire)
+
+**Checked:** Dundry Nurseries, Gotherington Nurseries, Malcolm Allison Plants, Dawn Nurseries, Spinneywell Nursery, Miserden Nursery, Old Court Nurseries, Chris Pattison and The Lavender Garden (found through web search, garden centre guides and a local nursery list). Before that I checked 10 York bike shops, but most sites were current or belonged to national brands, so I switched. None of the pages checked said "no solicitations".
+
+**Left out:** Old Court Nurseries (Colwall) is current and in Herefordshire. Chris Pattison's site returned a 502 error and The Lavender Garden's a 404, with no other facts to use. Miserden Nursery wouldn't connect.
+
+### 1. Dundry Nurseries (Bamfurlong Lane, between Cheltenham and Gloucester)
+- Website: https://dundrynurseries.co.uk/
+- Found:
+  - On a phone the page is about 233px wider than the screen.
+  - Older .asp site; the copyright line has no year.
+  - Established 1947 by Robert Palmer; now run by the third generation. Glasshouses still at the heart of the nursery. Home-grown summer bedding and veg plants (nursery manager Vicky, nearly 30 years' experience). Famous for seed potatoes, over 90 varieties sold loose. Mobile tool sharpening visits every 1st Sunday and 3rd Saturday. Open Mon to Sat 9am to 5pm, Sun 10am to 4pm.
+- Contact: 01452 713124. Contact form, no CAPTCHA (only with your go-ahead). No email shown.
+- Preview: https://outreach.lolcorp.co.uk/previews/dundry-nurseries/
+
+### 2. Gotherington Nurseries (Gretton Road, Gotherington)
+- Website: https://gotheringtonnurseries.co.uk/
+- Found:
+  - Footer says © 2021.
+  - Family owned, independent working nursery near Bishops Cleeve, under a mile from Prescott Hill Climb, with the Gloucestershire Warwickshire Steam Railway behind. Retailing from the site since April 1991, mainly selling bedding they grow. HTA members; National Garden Gift Vouchers. Christmas trees (cut and potted), fresh wreaths. Open Mon to Sat 9am to 5pm, Sun 10am to 4pm.
+- Contact: 01242 676722, info@gotheringtonnurseries.co.uk. Contact form, no CAPTCHA (only with your go-ahead).
+- Preview: https://outreach.lolcorp.co.uk/previews/gotherington-nurseries/
+
+### 3. Malcolm Allison Plants (Cheltenham)
+- Website: https://malcolmallisonplants.com/
+- Found: the site returned a 502 error when checked. Hardy perennials and shrubs, drought-tolerant plants a speciality (per search results).
+- Contact: not found yet.
+- Preview: pending.
+
+### 4. Dawn Nurseries & Garden Centre (Shurdington Road)
+- Website: dawn-nurseries.co.uk
+- Found: the site shows an "Error" page (502). Independent, family run (per listings).
+- Contact: not found yet.
+- Preview: pending.
+
+### 5. Spinneywell Nursery (Oakridge, near Stroud)
+- Website: https://spinneywell.co.uk/
+- Found: the site returned a 502 error when checked. Open days and weekend events (per RHS listing).
+- Contact: not found yet.
+- Preview: pending.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.

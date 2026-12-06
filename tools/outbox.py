@@ -35,6 +35,8 @@ EXTRA = {
  'Worcester Dance Centre': dict(mobile='07818 406108', phone='01905 424415', form='http://www.theworcesterdancecentre.co.uk/contactregisterinterest.html', town='Worcester'),
  'Ivy Upholstery': dict(mobile='07725 369731', town='Blofield'),
  'Perkins & Gibbs': dict(phone='01986 896655', town='Earsham'),
+ 'Dundry Nurseries': dict(phone='01452 713124', town='Cheltenham'),
+ 'Gotherington Nurseries': dict(phone='01242 676722', town='Gotherington'),
 }
 leads = []
 for sec in re.split(r'^## ', open('drafts.md').read(), flags=re.M)[1:]:

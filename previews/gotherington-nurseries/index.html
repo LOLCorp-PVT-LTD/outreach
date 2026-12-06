@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Gotherington Nurseries | Concept preview</title>
+<meta name="description" content="A concept preview for Gotherington Nurseries, a family owned retail nursery near Bishops Cleeve, retailing since April 1991.">
+<meta name="theme-color" content="#efe4cc">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Line Journey · genre: editorial · theme: custom (Cotswold stone, railway green, signal red, smoke) · job: visit the nursery · draw: manual
+ * hero: "A working nursery under the Cotswold edge." over a still of the vale with live opening status · nav: wordmark, three links, one call pill · footer: railway green with credits · imagery: one warm grade (Pixabay stand-ins) · signature: a pinned scene where a steam train crosses the vale behind the glasshouses as you scroll, its smoke carrying the nursery's story
+ * axes: light/slab/heritage · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of the nursery itself; every fact is from gotheringtonnurseries.co.uk */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform and opacity only, reduced under prefers-reduced-motion */
+:root {
+  --stone: #efe4cc; --stone-2: #e3d4b3; --card: #faf5ea; --green: #1f4b3a; --green-2: #2d6a52; --green-3: #3f8a6a; --red: #b3322b; --red-2: #d2493f; --brass: #c79a3c;
+  --ink: #22201a; --ink-2: #61594a; --pale: #e9e2d0; --pale-2: #a9b7ad; --smoke: #fbf7ee;
+  --hill-1: #c7cf9f; --hill-2: #9fb27c; --hill-3: #6f9064; --hill-4: #47704f; --sky: #f4ead3; --sky-2: #f0d9b0; --glass: rgba(220, 236, 230, 0.75); --rail: #3a3329;
+  --line: rgba(34, 32, 26, 0.14); --line-d: rgba(233, 226, 208, 0.2); --shade: rgba(20, 30, 24, 0.5);
+  --slab: "Arvo", "Rockwell", Georgia, serif; --sans: "Wix Madefor Text", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1220px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 14px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--stone); }
+body { margin: 0; background: var(--stone); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--slab); font-weight: 700; margin: 0; line-height: 1.02; letter-spacing: -0.015em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 52px; padding: 0 var(--s5); border-radius: 999px; border: 2px solid currentColor; text-decoration: none; font: 600 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.fill { background: var(--red); border-color: var(--red); color: var(--smoke); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--smoke); color: var(--green); border-color: var(--smoke); }
+  .btn.fill:hover { background: var(--red-2); border-color: var(--red-2); color: var(--smoke); }
+  .nav a.l:hover { color: var(--red); }
+  .season button:hover { background: var(--stone-2); }
+}
+
+.nav { position: fixed; inset: 0 0 auto; z-index: 20; padding-top: env(safe-area-inset-top, 0px); color: var(--smoke); transition: transform 400ms var(--ease), background-color 300ms ease, color 300ms ease; }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); min-height: 72px; }
+.nav.solid { background: var(--stone); color: var(--ink); box-shadow: 0 1px 0 var(--line); }
+.nav.tuck { transform: translateY(-110%); }
+.mark { font: 700 1.3rem/1.05 var(--slab); text-decoration: none; }
+.nav ul { display: flex; gap: var(--s5); list-style: none; margin: 0; padding: 0; }
+.nav a.l { text-decoration: none; font-size: 0.95rem; transition: color 200ms ease; }
+.nav .btn { min-height: 44px; padding: 0 var(--s4); font-size: 0.95rem; white-space: nowrap; }
+@media (max-width: 820px) { .nav ul { display: none; } .mark { font-size: 1.1rem; } }
+
+.hero { position: relative; min-height: 100svh; display: grid; align-items: end; color: var(--smoke); overflow: clip; }
+.hero .bg { position: absolute; inset: 0; }
+.hero .bg img { width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 70%; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--shade) 0%, transparent 30%, transparent 40%, var(--green) 96%); }
+.hero .wrap { position: relative; z-index: 1; padding: 120px 0 calc(var(--s8) + env(safe-area-inset-bottom, 0px)); }
+.hero h1 { font-size: clamp(3rem, 7.4vw, 6.8rem); max-width: 14ch; }
+.hero .lede { margin-top: var(--s4); max-width: 40ch; font-size: clamp(1.1rem, 1.5vw, 1.25rem); color: var(--pale); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.status { display: flex; gap: var(--s3); align-items: flex-start; margin-top: var(--s5); font-size: 0.95rem; color: var(--pale); }
+.status i { flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: var(--brass); }
+.status.open i { background: var(--green-3); box-shadow: 0 0 0 4px var(--line-d); }
+
+/* the line */
+.line { background: var(--green); color: var(--pale); }
+.js .lstage { height: 640svh; }
+.lpin { position: sticky; top: 0; height: 100svh; overflow: clip; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+.copy { position: relative; padding: var(--s9) var(--s7) var(--s7) max(var(--gut), calc((100vw - var(--wrap)) / 2)); }
+.beat { position: absolute; left: max(var(--gut), calc((100vw - var(--wrap)) / 2)); right: var(--s7); top: 50%; translate: 0 -50%; }
+.beat .k { font: 700 clamp(1rem, 1.4vw, 1.15rem)/1 var(--slab); color: var(--brass); }
+.beat h2 { margin-top: var(--s3); font-size: clamp(2.2rem, 4.2vw, 3.8rem); color: var(--smoke); }
+.beat p { margin-top: var(--s4); color: var(--pale-2); max-width: 36ch; }
+.js .beat { opacity: 0; visibility: hidden; }
+.js .beat.first { opacity: 1; visibility: visible; }
+.ticks { position: absolute; left: max(var(--gut), calc((100vw - var(--wrap)) / 2)); bottom: var(--s7); display: flex; gap: var(--s2); }
+.ticks i { width: 32px; height: 4px; border-radius: 2px; background: var(--line-d); overflow: hidden; }
+.ticks i b { display: block; height: 100%; background: var(--brass); transform-origin: 0 50%; transform: scaleX(0); }
+.scene { position: relative; overflow: clip; background: linear-gradient(180deg, var(--sky-2), var(--sky) 60%); }
+.scene svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scene .lyr { will-change: transform; }
+html:not(.js) .lpin { position: static; height: auto; grid-template-columns: minmax(0, 1fr); }
+html:not(.js) .beat { position: static; translate: none; margin-bottom: var(--s7); }
+html:not(.js) .copy { padding-block: var(--s8); }
+html:not(.js) .scene { min-height: 60svh; }
+@media (max-width: 820px) {
+  .lpin { grid-template-columns: minmax(0, 1fr); grid-template-rows: 52svh minmax(0, 1fr); }
+  .scene { order: -1; }
+  .copy { padding: var(--s5) var(--gut); }
+  .beat { left: var(--gut); right: var(--gut); top: var(--s5); translate: none; }
+  .beat h2 { font-size: clamp(1.9rem, 8vw, 2.6rem); }
+  .beat p { font-size: 1rem; }
+  .ticks { left: var(--gut); bottom: calc(var(--s5) + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* this season */
+.season { padding: var(--s10) 0; }
+.season .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s7); align-items: end; }
+.season h2 { font-size: clamp(2.6rem, 5.6vw, 4.8rem); color: var(--green); }
+.season .head p { color: var(--ink-2); max-width: 38ch; }
+.tabs { display: flex; gap: var(--s2); margin-top: var(--s7); flex-wrap: wrap; }
+.tabs button { min-height: 48px; padding: 0 var(--s5); border-radius: 999px; border: 2px solid var(--green); background: transparent; color: var(--green); font: 600 1rem/1 var(--sans); cursor: pointer; touch-action: manipulation; transition: background-color 200ms ease, color 200ms ease, transform 160ms var(--ease-out); }
+.tabs button:active { transform: scale(0.97); }
+.tabs button[aria-selected="true"] { background: var(--green); color: var(--smoke); }
+.panel { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--s7); margin-top: var(--s6); align-items: center; }
+.panel[hidden] { display: none; }
+.panel .ph { aspect-ratio: 4 / 3; border-radius: var(--r); overflow: hidden; }
+.panel .ph img { width: 100%; height: 100%; object-fit: cover; }
+.panel h3 { font-size: clamp(1.8rem, 3vw, 2.6rem); color: var(--green); }
+.panel ul { margin: var(--s4) 0 0; padding: 0; list-style: none; display: grid; gap: var(--s3); }
+.panel li { display: flex; gap: var(--s3); align-items: baseline; color: var(--ink-2); }
+.panel li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--red); transform: rotate(45deg) translateY(-2px); }
+.panel.show .ph img { animation: pin 700ms var(--ease) both; }
+@keyframes pin { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: none; } }
+@media (max-width: 820px) { .season .head, .panel { grid-template-columns: minmax(0, 1fr); gap: var(--s5); } }
+
+/* signal box: facts */
+.box-sec { background: var(--stone-2); padding: var(--s10) 0; }
+.box-sec .wrap { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--s8); align-items: center; }
+.box-sec h2 { font-size: clamp(2.6rem, 5.6vw, 4.8rem); color: var(--green); }
+.box-sec .lead { margin-top: var(--s4); color: var(--ink-2); max-width: 36ch; }
+.board { background: var(--card); border-radius: var(--r); padding: var(--s6); display: grid; gap: 0; box-shadow: 0 30px 60px var(--line); }
+.board .row { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: var(--s4); padding: var(--s4) 0; border-top: 1px solid var(--line); }
+.board .row:first-child { border-top: 0; }
+.board b { font: 700 1.1rem/1.4 var(--slab); color: var(--red); }
+.board span { color: var(--ink-2); }
+.board strong { color: var(--ink); font-weight: 600; }
+
+/* visit */
+.visit { background: var(--green); color: var(--pale); padding: var(--s10) 0 var(--s8); }
+.visit .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--s8); align-items: start; }
+.visit h2 { font-size: clamp(3rem, 7vw, 6rem); color: var(--smoke); max-width: 10ch; }
+.visit .addr { margin-top: var(--s5); max-width: 32ch; }
+.hours { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-d); }
+.hours li { display: flex; justify-content: space-between; gap: var(--s4); padding: var(--s4) 0; border-bottom: 1px solid var(--line-d); }
+.hours li.today { color: var(--smoke); font-weight: 600; }
+.hours li.today span:first-child::after { content: " (today)"; color: var(--brass); font-weight: 400; }
+.visit .acts .btn { color: var(--smoke); }
+@media (max-width: 820px) { .box-sec .wrap, .visit .wrap { grid-template-columns: minmax(0, 1fr); gap: var(--s6); } }
+footer { background: var(--green); color: var(--pale-2); padding: 0 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s3); border-top: 1px solid var(--line-d); padding-top: var(--s5); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .panel.show .ph img { animation: none; }
+  .btn, .tabs button { transition: none; }
+}
+</style>
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js" defer></script>
+</head>
+<body>
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Gotherington Nurseries</a>
+    <ul><li><a class="l" href="#line">Our story</a></li><li><a class="l" href="#season">This season</a></li><li><a class="l" href="#visit">Visit</a></li></ul>
+    <a class="btn fill" href="tel:01242676722">01242 676722</a>
+  </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="bg"><img id="heroimg" src="img/vale.jpg" alt="Green fields and hedgerows in a Cotswold vale, stand-in photograph" width="1280" height="932" fetchpriority="high"></div>
+  <div class="wrap">
+    <h1>A working nursery under the Cotswold edge.</h1>
+    <p class="lede">Family owned and independent, between Bishops Cleeve and Gotherington.</p>
+    <div class="acts">
+      <a class="btn fill" href="#visit">Plan a visit<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      <a class="btn" href="#season">Christmas at the nursery</a>
+    </div>
+    <p class="status" id="status"><i aria-hidden="true"></i><span id="statustxt">Open Monday to Saturday 9am to 5pm, Sunday 10am to 4pm.</span></p>
+  </div>
+</section>
+
+<section class="line" id="line" aria-label="Our story">
+  <div class="lstage" id="lstage">
+    <div class="lpin">
+      <div class="copy">
+        <div class="beat first"><span class="k">April 1991</span><h2>The gates open to the public.</h2><p>Gotherington Nurseries began retailing in April 1991, and it has stayed family owned ever since.</p></div>
+        <div class="beat"><span class="k">Still growing</span><h2>A working nursery, not just a shop.</h2><p>Still a working nursery today, growing its own bedding plants on site at Gretton Road.</p></div>
+        <div class="beat"><span class="k">Next door</span><h2>Steam behind the glasshouses.</h2><p>The Gloucestershire Warwickshire Steam Railway runs behind the nursery, and Prescott Hill Climb is less than a mile away.</p></div>
+        <div class="beat"><span class="k">Since 2011</span><h2>Cotswold and Vale Garden Centres.</h2><p>Still independent, still family run, and members of the HTA and the National Garden Gift Voucher scheme.</p></div>
+        <div class="ticks" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <pattern id="pane" width="16" height="20" patternUnits="userSpaceOnUse"><rect width="16" height="20" style="fill:var(--glass)"/><path d="M0 0H16M0 0V20" style="stroke:var(--card)" stroke-width="1.6"/></pattern>
+          </defs>
+          <g class="lyr" data-d="0.15"><circle cx="600" cy="230" r="70" style="fill:var(--card)" opacity="0.8"/></g>
+          <g class="lyr" data-d="0.3"><path d="M-200 470 C 0 380 200 420 380 390 S 760 330 1000 400 V800 H-200Z" style="fill:var(--hill-1)"/></g>
+          <g class="lyr" data-d="0.5"><path d="M-200 520 C 50 460 260 500 460 470 S 860 440 1000 480 V800 H-200Z" style="fill:var(--hill-2)"/>
+            <g style="fill:var(--hill-4)"><circle cx="120" cy="490" r="18"/><circle cx="148" cy="484" r="22"/><circle cx="520" cy="462" r="20"/><circle cx="700" cy="470" r="16"/><circle cx="726" cy="466" r="20"/></g></g>
+          <g id="smoke"></g>
+          <g class="lyr" data-d="0.75">
+            <path d="M-200 560 H1000 V800 H-200Z" style="fill:var(--hill-3)"/>
+            <path d="M-200 572 H1000" style="stroke:var(--rail)" stroke-width="4"/>
+            <path d="M-200 580 H1000" style="stroke:var(--rail)" stroke-width="2" stroke-dasharray="3 10"/>
+          </g>
+          <g id="train" style="fill:var(--green)">
+            <g id="engine"><rect x="0" y="512" width="96" height="50" rx="4"/><rect x="62" y="492" width="34" height="34" rx="3"/><rect x="66" y="498" width="12" height="12" style="fill:var(--sky)"/><rect x="10" y="496" width="12" height="20" style="fill:var(--rail)"/><rect x="2" y="540" width="100" height="6" style="fill:var(--red)"/>
+              <circle cx="22" cy="566" r="10" style="fill:var(--rail)"/><circle cx="52" cy="566" r="12" style="fill:var(--rail)"/><circle cx="82" cy="566" r="12" style="fill:var(--rail)"/></g>
+            <g transform="translate(104 0)"><rect x="0" y="516" width="110" height="46" rx="4" style="fill:var(--red)"/><g style="fill:var(--sky)"><rect x="10" y="526" width="18" height="14"/><rect x="36" y="526" width="18" height="14"/><rect x="62" y="526" width="18" height="14"/><rect x="88" y="526" width="14" height="14"/></g><circle cx="20" cy="566" r="9" style="fill:var(--rail)"/><circle cx="90" cy="566" r="9" style="fill:var(--rail)"/></g>
+            <g transform="translate(222 0)"><rect x="0" y="516" width="110" height="46" rx="4" style="fill:var(--red)"/><g style="fill:var(--sky)"><rect x="10" y="526" width="18" height="14"/><rect x="36" y="526" width="18" height="14"/><rect x="62" y="526" width="18" height="14"/><rect x="88" y="526" width="14" height="14"/></g><circle cx="20" cy="566" r="9" style="fill:var(--rail)"/><circle cx="90" cy="566" r="9" style="fill:var(--rail)"/></g>
+          </g>
+          <g class="lyr" data-d="1">
+            <path d="M-200 640 H1000 V800 H-200Z" style="fill:var(--hill-4)"/>
+            <g transform="translate(60 0)"><path d="M0 700 L 0 640 L 110 590 L 220 640 L 220 700Z" style="fill:url(#pane)"/><path d="M0 640 L110 590 L220 640" fill="none" style="stroke:var(--card)" stroke-width="5"/></g>
+            <g transform="translate(330 0)"><path d="M0 710 L 0 646 L 140 580 L 280 646 L 280 710Z" style="fill:url(#pane)"/><path d="M0 646 L140 580 L280 646" fill="none" style="stroke:var(--card)" stroke-width="5"/></g>
+            <g style="fill:var(--red)"><circle cx="40" cy="712" r="8"/><circle cx="300" cy="716" r="8"/><circle cx="640" cy="712" r="8"/></g>
+            <g style="fill:var(--brass)"><circle cx="56" cy="716" r="7"/><circle cx="318" cy="718" r="7"/><circle cx="660" cy="716" r="7"/></g>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="season" id="season" aria-labelledby="season-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="season-h" data-reveal>Through the year.</h2>
+      <p data-reveal>Bedding grown on site, gift vouchers for gardeners, and a full Christmas yard when the nights draw in.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Seasons">
+      <button role="tab" id="t-xmas" aria-controls="p-xmas" aria-selected="true">Christmas</button>
+      <button role="tab" id="t-spring" aria-controls="p-spring" aria-selected="false" tabindex="-1">Grown here</button>
+      <button role="tab" id="t-summer" aria-controls="p-summer" aria-selected="false" tabindex="-1">Gift vouchers</button>
+    </div>
+    <div class="panel show" role="tabpanel" id="p-xmas" aria-labelledby="t-xmas">
+      <div class="ph"><img src="img/steam.jpg" alt="A steam locomotive in winter light, stand-in photograph" width="1280" height="928" loading="lazy"></div>
+      <div><h3>Christmas is here.</h3><ul><li>Cut and potted Christmas trees</li><li>Stands to keep your tree upright</li><li>Freshly made wreaths</li><li>Lights and decorations</li></ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-spring" aria-labelledby="t-spring" hidden>
+      <div class="ph"><img src="img/asters.jpg" alt="Flowering plants in a nursery bed, stand-in photograph" width="1280" height="853" loading="lazy"></div>
+      <div><h3>Grown here, ready to plant.</h3><ul><li>Bedding plants raised at the nursery itself</li><li>A working nursery since the gates opened in 1991</li></ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-summer" aria-labelledby="t-summer" hidden>
+      <div class="ph"><img src="img/cosmos.jpg" alt="Pink cosmos flowers, stand-in photograph" width="1280" height="855" loading="lazy"></div>
+      <div><h3>A gift for any gardener.</h3><ul><li>Members of the National Garden Gift Voucher scheme</li><li>Members of the HTA, the Horticultural Trades Association</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="box-sec" aria-labelledby="box-h">
+  <div class="wrap">
+    <div>
+      <h2 id="box-h" data-reveal>An old village, a young nursery.</h2>
+      <p class="lead" data-reveal>Gotherington was already a settlement by about 780. The nursery is a little newer.</p>
+    </div>
+    <div class="board" data-reveal>
+      <div class="row"><b>c. 780</b><span><strong>Gotherington</strong> is recorded as a settlement.</span></div>
+      <div class="row"><b>1991</b><span><strong>April:</strong> the nursery starts retailing to the public.</span></div>
+      <div class="row"><b>2011</b><span>The business becomes <strong>Cotswold and Vale Garden Centres Ltd</strong>.</span></div>
+      <div class="row"><b>Today</b><span>Run by directors <strong>M.P. and E.J. Tsakarisianos</strong>.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div>
+      <h2 id="visit-h" data-reveal>Come and see us.</h2>
+      <p class="addr" data-reveal>Gretton Road, Gotherington, Cheltenham GL52 9QY. Under a mile from Prescott Hill Climb.</p>
+      <div class="acts" data-reveal>
+        <a class="btn fill" href="tel:01242676722">Call 01242 676722</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Gotherington+Nurseries+GL52+9QY" rel="noopener">Directions</a>
+      </div>
+    </div>
+    <ul class="hours" id="hours" data-reveal>
+      <li data-d="1"><span>Monday</span><span>9am to 5pm</span></li>
+      <li data-d="2"><span>Tuesday</span><span>9am to 5pm</span></li>
+      <li data-d="3"><span>Wednesday</span><span>9am to 5pm</span></li>
+      <li data-d="4"><span>Thursday</span><span>9am to 5pm</span></li>
+      <li data-d="5"><span>Friday</span><span>9am to 5pm</span></li>
+      <li data-d="6"><span>Saturday</span><span>9am to 5pm</span></li>
+      <li data-d="0"><span>Sunday</span><span>10am to 4pm</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A free concept preview for Gotherington Nurseries, made by LOLCorp. Details are taken from gotheringtonnurseries.co.uk. Photographs are stand-ins.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/train-locomotive-travel-1728537/" rel="noopener" target="_blank">steam</a> by 12019</li><li><a href="https://pixabay.com/photos/cosmos-flower-cosmea-pink-flower-3711568/" rel="noopener" target="_blank">cosmos</a> by Ralphs_Fotos</li><li><a href="https://pixabay.com/photos/asters-flowers-garden-3632294/" rel="noopener" target="_blank">asters</a> by Ralphs_Fotos</li><li><a href="https://pixabay.com/photos/cotswold-countryside-castle-tower-7229969/" rel="noopener" target="_blank">vale</a> by Trek_Jason</li></ul></details>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const subs = new Set();
+  let lenis = null;
+  window.addEventListener('load', () => { if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 }); });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > innerHeight * 0.8); lastY = y; });
+  const hi = document.getElementById('heroimg');
+  if (!reduced) subs.add(() => { const y = Math.min(scrollY, innerHeight); hi.style.transform = `translate3d(0, ${(y * 0.25).toFixed(1)}px, 0) scale(${(1.04 + y / innerHeight * 0.06).toFixed(4)})`; });
+
+  // the line: train crosses, layers drift, smoke carries the story
+  const ls = document.getElementById('lstage'), beats = [...document.querySelectorAll('.beat')], ticks = [...document.querySelectorAll('.ticks b')];
+  const lyrs = [...document.querySelectorAll('.scene .lyr')], train = document.getElementById('train'), smokeG = document.getElementById('smoke');
+  const NS = 'http://www.w3.org/2000/svg', puffs = [];
+  for (let i = 0; i < 14; i++) { const c = document.createElementNS(NS, 'circle'); c.setAttribute('r', 14 + (i % 4) * 5); c.style.fill = 'var(--smoke)'; smokeG.appendChild(c); puffs.push({ c, k: i / 14 }); }
+  const N = beats.length;
+  const render = p => {
+    const tx = -360 + p * 1520;
+    train.setAttribute('transform', `translate(${tx.toFixed(1)} 0)`);
+    lyrs.forEach(l => l.setAttribute('transform', `translate(${(-p * 160 * l.dataset.d).toFixed(1)} 0)`));
+    puffs.forEach(o => {
+      const age = (o.k + p * 9) % 1, x = tx + 16 - age * 220, y = 490 - age * 190 - Math.sin(age * 9 + o.k * 6) * 10;
+      o.c.setAttribute('cx', x.toFixed(1)); o.c.setAttribute('cy', y.toFixed(1));
+      o.c.setAttribute('opacity', (p > 0.001 ? (1 - age) * 0.85 : 0).toFixed(3));
+      o.c.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(0.6 + age * 1.6).toFixed(3)}) translate(${(-x).toFixed(1)} ${(-y).toFixed(1)})`);
+    });
+    beats.forEach((b, i) => {
+      const c = (i + 0.5) / N, w = 0.5 / N, d = Math.abs(p - c);
+      let o = i === 0 && p < c ? 1 : i === N - 1 && p > c ? 1 : clamp(1 - (d - w * 0.55) / (w * 0.45));
+      b.style.opacity = o.toFixed(3); b.style.visibility = o < 0.01 ? 'hidden' : 'visible';
+      b.style.transform = `translate3d(0, ${((1 - o) * (p < c ? 24 : -24)).toFixed(1)}px, 0)`;
+      ticks[i].style.transform = `scaleX(${clamp((p - i / N) * N).toFixed(3)})`;
+    });
+  };
+  render(reduced ? 0.6 : 0);
+  subs.add(() => {
+    const r = ls.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+    const p = clamp(-r.top / (r.height - innerHeight));
+    if (reduced) { beats.forEach((b, i) => { const on = Math.min(N - 1, Math.floor(p * N)) === i; b.style.opacity = on ? 1 : 0; b.style.visibility = on ? 'visible' : 'hidden'; }); return; }
+    render(p);
+  });
+
+  // season tabs
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const pick = t => tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; const p = document.getElementById(x.getAttribute('aria-controls')); p.hidden = !on; p.classList.toggle('show', on); });
+  tabs.forEach((t, i) => { t.addEventListener('click', () => pick(t)); t.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; const n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus(); }); });
+
+  // open now, Europe/London
+  const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+  const g = k => parts.find(x => x.type === k).value, wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(g('weekday')), mins = +g('hour') * 60 + +g('minute');
+  const [o, c] = wd === 0 ? [600, 960] : [540, 1020], fmt = v => `${v / 60 > 12 ? v / 60 - 12 : v / 60}${v >= 720 ? 'pm' : 'am'}`;
+  const open = mins >= o && mins < c, tmr = wd === 6 ? '10am' : '9am';
+  document.getElementById('statustxt').textContent = open ? `Open now, until ${fmt(c)} today.` : mins < o ? `Opens today at ${fmt(o)}.` : `Closed for today. Opens tomorrow at ${tmr}.`;
+  document.getElementById('status').classList.toggle('open', open);
+  const td = document.querySelector(`#hours li[data-d="${wd}"]`); td && td.classList.add('today');
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 3) * 70}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
+</body>
+</html>

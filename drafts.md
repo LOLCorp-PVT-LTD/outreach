@@ -240,3 +240,17 @@ Subject: A free website concept for Perkins & Gibbs
 Hi Libby and Tam, I'm with LOLCorp, a small web studio. Congratulations on the Guild Challenge Trophy. I noticed the "Contact us" link on your site leads to a page that doesn't exist. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/perkins-and-gibbs/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 13 drafts (plant nurseries, Cheltenham)
+
+## Dundry Nurseries (phone 01452 713124; contact form, no CAPTCHA, only with your go-ahead)
+Subject: A free website concept for Dundry Nurseries
+
+Hi Vicky and the Dundry team, I'm with LOLCorp, a small web studio. I noticed your homepage runs past the edge of the screen on a phone, which hides part of your seed potato news. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/dundry-nurseries/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Gotherington Nurseries (phone 01242 676722; or email for you to send: info@gotheringtonnurseries.co.uk; contact form, no CAPTCHA, only with your go-ahead)
+Subject: A free website concept for Gotherington Nurseries
+
+Hi, I'm with LOLCorp, a small web studio. I noticed your website footer still says 2021, while you're now well into the Christmas tree season. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/gotherington-nurseries/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
