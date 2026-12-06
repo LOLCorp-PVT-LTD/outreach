@@ -212,3 +212,17 @@ Subject: A free website concept for Muchelney Cattery
 Hi, I'm with LOLCorp, a small web studio. I noticed your website footer still says © 2024, and one of the photos on the page doesn't load. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/muchelney-cattery/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
 
 Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031
+
+# Run 11 drafts (dance schools, Worcester)
+
+## Dance at 8 (phone 01905 427511; or email for you to send: fun@danceat8.com)
+Subject: A free website concept for Dance at 8
+
+Hi Paul and Tracey, I'm with LOLCorp, a small web studio. I noticed your website runs well past the edge of the screen on a phone, so visitors have to scroll sideways to read your class times. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/dance-at-8-worcester/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+## Worcester Dance Centre (mobile 07818 406108, may be on WhatsApp; or phone 01905 424415; or email info@wdcdance.co.uk)
+Subject: A free website concept for Worcester Dance Centre
+
+Hi Sharon, I'm with LOLCorp, a small web studio. I noticed your homepage still advertises the new beginners classes for January 2026, and the site isn't set up for phones. I made a free concept of a refreshed site, with help from AI, using only details from yours: https://outreach.lolcorp.co.uk/previews/worcester-dance-centre/ You owe us nothing, and I'll take it down if you're not interested. To take it further, reach us at lolcorp.co.uk. If this isn't for you, just reply no thanks and I won't reach out again.
+
+Sign-off for all: LOLCorp PVT LTD · sales@lolcorp.co.uk · WhatsApp +44 7576 280031

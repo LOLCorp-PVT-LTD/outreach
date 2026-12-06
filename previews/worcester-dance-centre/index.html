@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Worcester Dance Centre | Concept preview</title>
+<meta name="description" content="A concept preview for Worcester Dance Centre: ballroom, Latin, salsa, jive and line dancing classes across Worcester.">
+<meta name="theme-color" content="#fbf4e8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Epilogue:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Mirror Ball Week · genre: playful · theme: custom (cream, cherry, jet, mirror gold) · job: register interest by phone or email · draw: manual
+ * hero: "Every night is a dance night." beside a glitter ball in a circle that throws light spots, with a live tonight pill · nav: wordmark, three links, one pill to call · footer: jet with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned stage where a mirror ball turns with scroll, light spots sweep the floor and the week's real timetable plays Monday to Friday
+ * axes: light/fat face/showtime · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of their own classes; every fact is from theworcesterdancecentre.co.uk */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform and opacity only, reduced under prefers-reduced-motion */
+:root {
+  --cream: #fbf4e8; --cream-2: #f3e7d2; --cherry: #d7263d; --cherry-2: #a81a2e; --jet: #151313; --jet-2: #221f1e; --jet-3: #2f2a28; --gold: #d9a441; --gold-2: #f0c96d; --ink: #1b1716; --ink-2: #5e5550; --pale: #efe6d8; --pale-2: #a89c8e; --white: #fffaf2;
+  --line: rgba(27, 23, 22, 0.14); --line-d: rgba(239, 230, 216, 0.16); --shade: rgba(21, 19, 19, 0.28); --spot: rgba(255, 236, 190, 0.55); --spot-2: rgba(255, 210, 120, 0.0); --tile-a: #e9d3a0; --tile-b: #8f7340; --tile-c: #fff4d6;
+  --display: "Abril Fatface", "Bodoni 72", Georgia, serif; --sans: "Epilogue", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1240px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 22px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--cream); }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 0.98; letter-spacing: -0.01em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 52px; padding: 0 var(--s5); border-radius: 999px; border: 2px solid var(--jet); color: var(--jet); background: transparent; text-decoration: none; font: 500 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.red { background: var(--cherry); border-color: var(--cherry); color: var(--white); }
+.btn.light { border-color: var(--pale); color: var(--pale); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--jet); color: var(--cream); }
+  .btn.red:hover { background: var(--cherry-2); border-color: var(--cherry-2); }
+  .btn.light:hover { background: var(--pale); color: var(--jet); }
+  .nav a.l:hover { color: var(--cherry); }
+}
+
+/* nav */
+.nav { position: fixed; inset: 0 0 auto; z-index: 20; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease), background-color 300ms ease; }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); min-height: 72px; }
+.nav.solid { background: var(--cream); box-shadow: 0 1px 0 var(--line); }
+.nav.tuck { transform: translateY(-110%); }
+.mark { font: 400 1.35rem/1 var(--display); text-decoration: none; white-space: nowrap; }
+.mark em { font-style: normal; color: var(--cherry); }
+.nav ul { display: flex; gap: var(--s5); list-style: none; margin: 0; padding: 0; }
+.nav a.l { text-decoration: none; font-size: 0.95rem; transition: color 200ms ease; }
+.nav .btn { min-height: 44px; padding: 0 var(--s4); font-size: 0.95rem; }
+@media (max-width: 860px) { .nav ul { display: none; } .nav .btn { padding: 0 var(--s3); } }
+
+/* hero */
+.hero { position: relative; min-height: 100svh; display: grid; align-items: center; padding: calc(96px + env(safe-area-inset-top, 0px)) 0 var(--s8); overflow: clip; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--s7); align-items: center; }
+.hero h1 { font-size: clamp(3.4rem, 8.6vw, 8rem); }
+.hero .lede { margin-top: var(--s5); max-width: 32ch; font-size: clamp(1.1rem, 1.6vw, 1.3rem); color: var(--ink-2); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.tonight { display: flex; gap: var(--s3); align-items: flex-start; margin-top: var(--s6); max-width: 46ch; padding: var(--s3) var(--s4); background: var(--jet); color: var(--pale); border-radius: var(--r); font-size: 0.95rem; }
+.tonight .dot { flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: var(--gold-2); }
+.js.motion .tonight .dot { animation: blink 1.6s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: 0.3; } }
+.disc { position: relative; justify-self: center; width: min(100%, 480px); aspect-ratio: 1; }
+.disc .ring { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; border: 6px solid var(--jet); box-shadow: 0 40px 80px var(--shade); }
+.disc img { width: 100%; height: 100%; object-fit: cover; }
+.disc .tag { position: absolute; left: -4%; bottom: 10%; padding: var(--s2) var(--s4); background: var(--cherry); color: var(--white); border-radius: 999px; font-weight: 500; transform: rotate(-6deg); }
+.sparkle { position: absolute; width: 28px; height: 28px; color: var(--gold); }
+.sparkle svg { width: 100%; height: 100%; }
+.sp1 { top: 2%; right: 6%; } .sp2 { bottom: 4%; right: -2%; width: 18px; height: 18px; } .sp3 { top: 30%; left: -6%; width: 20px; height: 20px; }
+.js.motion .sparkle { animation: twinkle 2.4s var(--ease) infinite; }
+.js.motion .sp2 { animation-delay: 0.8s; } .js.motion .sp3 { animation-delay: 1.5s; }
+@keyframes twinkle { 0%, 100% { transform: scale(0.7) rotate(0deg); opacity: 0.5; } 50% { transform: scale(1.1) rotate(45deg); opacity: 1; } }
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: var(--s8); }
+  .disc { width: min(76%, 340px); }
+}
+
+/* the week */
+.week { position: relative; background: var(--jet); color: var(--pale); }
+.week .intro { padding: var(--s9) 0 var(--s6); }
+.week .intro h2 { font-size: clamp(2.6rem, 6.4vw, 5.4rem); color: var(--cream); max-width: 13ch; }
+.week .intro p { margin-top: var(--s4); color: var(--pale-2); max-width: 44ch; }
+.js .wstage { height: 720svh; }
+.wpin { position: sticky; top: 0; height: 100svh; overflow: clip; }
+.lights { position: absolute; inset: 0; pointer-events: none; }
+.lights i { position: absolute; left: 0; top: 0; width: 70px; height: 26px; border-radius: 50%; background: radial-gradient(closest-side, var(--spot), var(--spot-2)); }
+.ballwrap { position: absolute; left: 50%; top: calc(64px + env(safe-area-inset-top, 0px)); width: clamp(110px, 16vw, 170px); translate: -50% 0; }
+.ballwrap::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 2px; height: 200px; background: var(--jet-3); }
+.ballwrap svg { width: 100%; height: auto; display: block; }
+.ghost { position: absolute; left: 50%; bottom: 3svh; translate: -50% 0; font: 400 clamp(5rem, 19vw, 17rem)/0.8 var(--display); color: var(--jet-2); white-space: nowrap; pointer-events: none; }
+.days { position: absolute; inset: 0; display: grid; place-items: center; padding: 0 var(--gut); padding-top: clamp(168px, 24svh, 256px); }
+.dayp { grid-area: 1 / 1; width: min(100%, 720px); }
+.dayp h3 { font-size: clamp(2.6rem, 6vw, 4.6rem); color: var(--gold-2); }
+.dayp .today { display: inline-block; margin-top: var(--s3); padding: var(--s1) var(--s3); background: var(--cherry); color: var(--white); border-radius: 999px; font: 500 0.95rem/1.4 var(--sans); vertical-align: middle; }
+.dayp ul { list-style: none; margin: var(--s5) 0 0; padding: 0; border-top: 1px solid var(--line-d); }
+.dayp li { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: var(--s4); padding: var(--s3) 0; border-bottom: 1px solid var(--line-d); }
+.dayp li time { color: var(--gold); font-weight: 500; }
+.dayp li b { display: block; color: var(--cream); font-weight: 700; }
+.dayp li span { color: var(--pale-2); font-size: 0.95rem; }
+.wnav { position: absolute; left: 50%; bottom: calc(var(--s5) + env(safe-area-inset-bottom, 0px)); translate: -50% 0; display: flex; gap: var(--s2); }
+.wnav span { width: 34px; height: 4px; border-radius: 4px; background: var(--jet-3); transition: background-color 300ms ease; }
+.wnav span.on { background: var(--gold); }
+@media (max-width: 860px) {
+  .dayp li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .ballwrap { top: calc(76px + env(safe-area-inset-top, 0px)); width: 84px; }
+  .days { padding-top: calc(168px + env(safe-area-inset-top, 0px)); place-items: start center; }
+  .dayp h3 { font-size: 2.2rem; }
+  .dayp ul { margin-top: var(--s3); }
+  .dayp li { padding: var(--s2) 0; line-height: 1.35; }
+  .dayp li span { font-size: 0.85rem; }
+  .ghost { bottom: 1svh; }
+}
+html:not(.js) .wpin { position: static; height: auto; }
+html:not(.js) .days { position: static; display: block; }
+html:not(.js) .dayp { padding: var(--s5) 0; }
+html:not(.js) .lights, html:not(.js) .ballwrap, html:not(.js) .ghost, html:not(.js) .wnav { display: none; }
+
+/* magician */
+.magic { padding: var(--s10) 0; }
+.magic .wrap { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--s8); align-items: center; }
+.magic .ph { position: relative; aspect-ratio: 4 / 5; border-radius: 999px 999px var(--r) var(--r); overflow: hidden; border: 6px solid var(--jet); }
+.magic .ph img { width: 100%; height: 118%; object-fit: cover; }
+.magic h2 { font-size: clamp(2.6rem, 6vw, 5rem); }
+.magic .body { margin-top: var(--s5); color: var(--ink-2); max-width: 44ch; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); margin-top: var(--s7); }
+.stat { padding: var(--s5) var(--s4); background: var(--cream-2); border-radius: var(--r); }
+.stat b { display: block; font: 400 clamp(2.8rem, 5vw, 4.2rem)/1 var(--display); color: var(--cherry); }
+.stat span { display: block; margin-top: var(--s2); font-size: 0.95rem; color: var(--ink-2); }
+@media (max-width: 860px) {
+  .magic .wrap { grid-template-columns: minmax(0, 1fr); gap: var(--s7); }
+  .magic .ph { width: min(80%, 360px); }
+  .stats { grid-template-columns: minmax(0, 1fr); }
+  .stat { display: flex; align-items: baseline; gap: var(--s4); }
+  .stat span { margin-top: 0; }
+}
+
+/* social */
+.social { background: var(--cherry); color: var(--white); padding: var(--s10) 0; overflow: clip; }
+.social h2 { font-size: clamp(2.8rem, 7.4vw, 6.4rem); max-width: 12ch; }
+.social p.lead { margin-top: var(--s4); max-width: 42ch; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s7); }
+.chips span { padding: var(--s3) var(--s5); border: 2px solid var(--white); border-radius: 999px; font: 400 clamp(1.1rem, 2.2vw, 1.6rem)/1.2 var(--display); }
+.chips span:nth-child(3n+1) { background: var(--white); color: var(--cherry); }
+.js.motion .chips span { transition: transform 700ms var(--ease), opacity 700ms var(--ease); }
+
+/* shop + places */
+.duo { padding: var(--s10) 0; }
+.duo .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); }
+.tile { position: relative; text-decoration: none; min-height: 520px; border-radius: var(--r); overflow: hidden; display: flex; align-items: flex-end; color: var(--white); }
+.tile img { position: absolute; inset: -10% 0; width: 100%; height: 120%; object-fit: cover; }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, var(--shade) 60%, var(--jet)); }
+.tile .in { position: relative; z-index: 1; padding: var(--s6); display: grid; gap: var(--s3); justify-items: start; }
+.tile h3 { font-size: clamp(2rem, 3.6vw, 3rem); }
+.tile p { max-width: 34ch; color: var(--pale); }
+@media (max-width: 860px) { .duo .wrap { grid-template-columns: minmax(0, 1fr); } .tile { min-height: 440px; } .tile .in { padding: var(--s5); } }
+
+/* end */
+.end { padding: var(--s9) 0 var(--s8); }
+.end h2 { font-size: clamp(3rem, 10vw, 8.4rem); }
+.end p.lead { margin-top: var(--s4); color: var(--ink-2); max-width: 40ch; }
+.end .acts { margin-top: var(--s6); }
+footer { background: var(--jet); color: var(--pale-2); padding: var(--s7) 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s3); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .btn { transition: none; }
+}
+</style>
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js" defer></script>
+</head>
+<body>
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Worcester <em>Dance</em> Centre</a>
+    <ul><li><a class="l" href="#week">Timetable</a></li><li><a class="l" href="#magic">Strictly Worcestershire</a></li><li><a class="l" href="#social">Socials</a></li></ul>
+    <a class="btn red" href="tel:01905424415">Call us</a>
+  </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Every night is a dance night.</h1>
+      <p class="lede">Ballroom, Latin, salsa, jive and line dancing across Worcester, from absolute beginners up.</p>
+      <div class="acts">
+        <a class="btn red" href="#week">See the week<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <a class="btn" href="mailto:info@wdcdance.co.uk">Register interest</a>
+      </div>
+      <p class="tonight" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="tonight">Classes run Monday to Friday, day and evening.</span></p>
+    </div>
+    <div class="disc">
+      <div class="ring"><img id="heroimg" src="img/ball.jpg" alt="A glitter ball catching warm light" width="1280" height="853" fetchpriority="high"></div>
+      <span class="tag">All levels welcome</span>
+      <span class="sparkle sp1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span>
+      <span class="sparkle sp2" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span>
+      <span class="sparkle sp3" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" fill="currentColor"/></svg></span>
+    </div>
+  </div>
+</section>
+
+<section class="week" id="week" aria-labelledby="week-h">
+  <div class="wrap intro">
+    <h2 id="week-h" data-reveal>The week, under the ball.</h2>
+    <p data-reveal>Every class, Monday to Friday. Scroll and the ball turns through the week.</p>
+  </div>
+  <div class="wstage" id="wstage">
+    <div class="wpin">
+      <div class="lights" id="lights" aria-hidden="true"></div>
+      <span class="ghost" id="ghost" aria-hidden="true">Monday</span>
+      <div class="ballwrap" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <clipPath id="bc"><circle cx="100" cy="100" r="96"/></clipPath>
+            <pattern id="tiles" width="20" height="16" patternUnits="userSpaceOnUse"><rect width="20" height="16" style="fill:var(--tile-b)"/><rect x="1" y="1" width="18" height="14" style="fill:var(--tile-a)"/><rect x="2" y="2" width="7" height="5" style="fill:var(--tile-c)"/></pattern>
+            <radialGradient id="shade" cx="38%" cy="32%" r="75%"><stop offset="0" style="stop-color:var(--tile-c);stop-opacity:0.5"/><stop offset="0.6" style="stop-color:var(--jet);stop-opacity:0"/><stop offset="1" style="stop-color:var(--jet);stop-opacity:0.75"/></radialGradient>
+          </defs>
+          <g clip-path="url(#bc)"><rect id="tilerect" x="-40" y="0" width="280" height="200" fill="url(#tiles)"/><circle cx="100" cy="100" r="96" fill="url(#shade)"/></g>
+          <circle cx="100" cy="100" r="96" style="fill:none;stroke:var(--tile-b);stroke-width:2"/>
+        </svg>
+      </div>
+      <div class="days" id="days">
+        <article class="dayp" data-d="1">
+          <h3>Monday</h3>
+          <ul>
+            <li><time>6.45pm to 7.45pm</time><div><b>Absolute beginners line dancing</b><span>St Joseph's RC Primary School, Warndon</span></div></li>
+            <li><time>7.45pm to 8.45pm</time><div><b>Ballroom, Latin, salsa and jive, improvers</b><span>St Joseph's RC Primary School</span></div></li>
+          </ul>
+        </article>
+        <article class="dayp" data-d="2">
+          <h3>Tuesday morning</h3>
+          <ul>
+            <li><time>9.30am to 10.30am</time><div><b>Easy going line dancing</b><span>Bromwich Road Methodist Church, for Comer Gardens</span></div></li>
+            <li><time>10am to 11am</time><div><b>Beginners line dancing</b><span>Bromwich Road Methodist Church, for Comer Gardens</span></div></li>
+          </ul>
+        </article>
+        <article class="dayp" data-d="2">
+          <h3>Tuesday evening</h3>
+          <ul>
+            <li><time>6.30pm to 7.30pm</time><div><b>Beginners line dancing</b><span>St Joseph's RC Primary School</span></div></li>
+            <li><time>7.15pm to 8.15pm</time><div><b>Improvers line dancing</b><span>St Joseph's RC Primary School</span></div></li>
+            <li><time>7.15pm to 8.45pm</time><div><b>Ballroom and Latin practice night, all levels</b><span>Hallow Parish Hall</span></div></li>
+            <li><time>8.15pm to 10pm</time><div><b>Improver and intermediate line dancing</b><span>St Joseph's RC Primary School</span></div></li>
+          </ul>
+        </article>
+        <article class="dayp" data-d="4">
+          <h3>Thursday</h3>
+          <ul>
+            <li><time>10am to 11am</time><div><b>Improver Latin in Line</b><span>Comer Gardens</span></div></li>
+            <li><time>6.30pm to 7.30pm</time><div><b>Absolute beginners line dancing</b><span>St Joseph's RC Primary School</span></div></li>
+            <li><time>7.30pm to 8.30pm</time><div><b>High improver and intermediate line dancing</b><span>St Joseph's RC Primary School</span></div></li>
+          </ul>
+        </article>
+        <article class="dayp" data-d="5">
+          <h3>Friday</h3>
+          <ul>
+            <li><time>9.45am to 10.45am</time><div><b>Beginner and improver line dancing</b><span>The Hill Centre, Upton</span></div></li>
+          </ul>
+        </article>
+      </div>
+      <div class="wnav" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="magic" id="magic" aria-labelledby="magic-h">
+  <div class="wrap">
+    <div class="ph" data-reveal><img data-speed="0.06" src="img/latin.jpg" alt="A couple mid-turn in a Latin dance, stand-in photograph" width="1280" height="1180" loading="lazy"></div>
+    <div>
+      <h2 id="magic-h" data-reveal>They call Sharon the Magician.</h2>
+      <p class="body" data-reveal>Sharon Tilki has been part of Strictly Worcestershire, the county's charity dance night, since it began at Chateau Impney in 2013. She can turn anyone into a dancer.</p>
+      <div class="stats">
+        <p class="stat" data-reveal><b data-count="28">28</b><span>couples trained</span></p>
+        <p class="stat" data-reveal><b data-count="56">56</b><span>dances choreographed</span></p>
+        <p class="stat" data-reveal><b data-count="5">5</b><span>winners in a row, 2014 to 2019</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="social" id="social" aria-labelledby="social-h">
+  <div class="wrap">
+    <h2 id="social-h" data-reveal>The dancing doesn't stop at class.</h2>
+    <p class="lead" data-reveal>Several social dances a month, and plenty more besides.</p>
+    <div class="chips" id="chips">
+      <span>Social dances</span><span>Weekends away</span><span>Holidays abroad</span><span>Line dance holidays</span><span>Theatre trips</span><span>Meals out</span><span>A holiday villa in Turkey</span><span>Wedding dance lessons</span>
+    </div>
+  </div>
+</section>
+
+<section class="duo" aria-label="Dance shoes and where we dance">
+  <div class="wrap">
+    <a class="tile" href="https://www.wdcdancewear.co.uk" rel="noopener" data-reveal>
+      <img data-speed="0.05" src="img/shoes.jpg" alt="Ballroom shoes on a wooden dance floor, stand-in photograph" width="1280" height="852" loading="lazy">
+      <div class="in"><h3>Dance shoes</h3><p>Buy online at WDC Dancewear, or from the shoe stall at classes, socials and weekends.</p></div>
+    </a>
+    <div class="tile" data-reveal>
+      <img data-speed="0.05" src="img/cathedral.jpg" alt="Worcester Cathedral above the River Severn" width="1280" height="958" loading="lazy">
+      <div class="in"><h3>Worcester and Hereford</h3><p>Classes at venues across the area, plus private lessons by appointment in every style.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="end wrap" aria-labelledby="end-h">
+  <h2 id="end-h" data-reveal>Come and dance.</h2>
+  <p class="lead" data-reveal>Ring or email to register interest in a class.</p>
+  <div class="acts" data-reveal>
+    <a class="btn red" href="tel:01905424415">01905 424415</a>
+    <a class="btn" href="tel:07818406108">07818 406108</a>
+    <a class="btn" href="mailto:info@wdcdance.co.uk">info@wdcdance.co.uk</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A free concept preview for Worcester Dance Centre, made by LOLCorp. The timetable is taken from theworcesterdancecentre.co.uk. Photographs are stand-ins.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/dancing-dance-ballroom-elegance-929815/" rel="noopener" target="_blank">latin</a> by habanera</li><li><a href="https://pixabay.com/photos/argentinian-tango-feet-dancers-2079964/" rel="noopener" target="_blank">shoes</a> by Bernard-Verougstraete</li><li><a href="https://pixabay.com/photos/worcester-england-cathedral-church-172391/" rel="noopener" target="_blank">cathedral</a> by 12019</li><li><a href="https://pixabay.com/photos/disco-disco-ball-party-to-dance-5663393/" rel="noopener" target="_blank">ball</a> by JUVO_Des</li></ul></details>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const subs = new Set();
+  let lenis = null;
+  window.addEventListener('load', () => { if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 }); });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+
+  const hi = document.getElementById('heroimg');
+  if (!reduced) subs.add(t => { hi.style.transform = `scale(1.08) rotate(${((t / 1000) * 4 + scrollY * 0.04).toFixed(2)}deg)`; });
+
+  // today in Worcester
+  const wdName = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'long' }).format(new Date());
+  const wd = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'].indexOf(wdName);
+  const days = [...document.querySelectorAll('.dayp')];
+  const todayAll = days.filter(d => +d.dataset.d === wd), todays = todayAll[0];
+  if (todays) {
+    const first = todays.querySelector('li'), n = todayAll.reduce((k, d) => k + d.querySelectorAll('li').length, 0);
+    todayAll.forEach(d => d.querySelector('h3').insertAdjacentHTML('afterend', '<p class="today">Today</p>'));
+    document.getElementById('tonight').textContent = `Today is ${wdName}: ${n} ${n === 1 ? 'class' : 'classes'}, starting with ${first.querySelector('b').textContent.toLowerCase()} at ${first.querySelector('time').textContent.split(' to ')[0]}.`;
+  } else document.getElementById('tonight').textContent = `No classes on a ${wdName}. The week starts again on Monday at 6.45pm.`;
+
+  // the week: the ball turns, light spots sweep, the days play through
+  const ws = document.getElementById('wstage'), tile = document.getElementById('tilerect'), ghost = document.getElementById('ghost'), lights = document.getElementById('lights'), ticks = [...document.querySelectorAll('.wnav span')];
+  const spots = Array.from({ length: 14 }, (_, i) => { const el = document.createElement('i'); lights.appendChild(el); return { el, a: i / 14 * Math.PI * 2, r: 0.25 + (i * 37 % 10) / 14, y: 0.3 + (i * 53 % 10) / 14 }; });
+  subs.add(() => {
+    const r = ws.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
+    if (r.bottom < 0 || r.top > innerHeight) return;
+    tile.setAttribute('x', (-40 + (p * 400) % 40).toFixed(2));
+    const W = innerWidth, H = innerHeight;
+    spots.forEach(s => { const a = s.a + p * Math.PI * 3; const x = W / 2 + Math.cos(a) * W * s.r * 0.6 - 35, y = H * s.y + Math.sin(a * 1.3) * H * 0.08; s.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${(0.7 + Math.abs(Math.sin(a)) * 0.6).toFixed(2)})`; s.el.style.opacity = (0.35 + Math.abs(Math.cos(a)) * 0.65).toFixed(2); });
+    const n = days.length, q = p * n, cur = Math.min(n - 1, Math.floor(q));
+    days.forEach((d, i) => { const l = q - i; const v = i === 0 ? clamp(1 - (l - 0.85) / 0.15) : i === n - 1 ? clamp(l / 0.15) : clamp(l / 0.15) * clamp(1 - (l - 0.85) / 0.15); d.style.opacity = v.toFixed(3); d.style.visibility = v < 0.01 ? 'hidden' : 'visible'; d.style.transform = reduced ? 'none' : `translate3d(0, ${((1 - v) * 22).toFixed(1)}px, 0) scale(${(0.97 + v * 0.03).toFixed(3)})`; });
+    const name = days[cur].querySelector('h3').textContent.trim().split(' ')[0]; if (ghost.textContent !== name) ghost.textContent = name;
+    ticks.forEach((t, i) => t.classList.toggle('on', i === cur));
+  });
+
+  // chips drift apart with scroll
+  const chips = [...document.querySelectorAll('#chips span')], social = document.getElementById('social');
+  if (!reduced) subs.add(() => { const r = social.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const c = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; chips.forEach((el, i) => { el.style.transform = `translate3d(0, ${(c * (i % 3 - 1) * 8).toFixed(1)}px, 0) rotate(${(c * (i % 2 ? 5 : -5)).toFixed(2)}deg)`; }); });
+
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return; const c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = `translate3d(0, ${(-c * el.dataset.speed - r.height * 0.06).toFixed(1)}px, 0)`; }));
+
+  // numbers count up once
+  const cio = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; cio.unobserve(e.target); const el = e.target, to = +el.dataset.count; if (reduced) return; const t0 = performance.now(); const step = t => { const k = clamp((t - t0) / 1200); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }), { threshold: 0.6 });
+  document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
+</body>
+</html>

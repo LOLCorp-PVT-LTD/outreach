@@ -509,5 +509,46 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Found: the domain shows a "404 Error" page. Phone 01823 442697 from a directory listing.
 - Preview: pending. Check that the domain is theirs before mentioning it.
 
+## Run 11: 2026-12-06, Dance schools and classes, Worcester (Worcestershire)
+
+**Checked:** Dance at 8, Worcester Dance Centre, Focal Pointe Dance School, Crescents Ballet School, Helena Jane Classes & Coaching and Company Theatre Academy (found through the dtol.dance Worcestershire listing and web search). Before that I looked at New Forest riding stables and Bath picture framers, but most of their sites were in good order, so I switched. None of the pages checked said "no solicitations".
+
+**Left out:** Company Theatre Academy has a current site in good order.
+
+### 1. Dance at 8 (Worcester, Droitwich, Malvern, Pershore)
+- Website: http://www.danceat8.com
+- Found:
+  - No https.
+  - Has a viewport tag, but on a phone the page is about 649px wider than the screen.
+  - Footer says "copyright C 2017". Old .html pages, and the latest handout is a PDF.
+  - Adult Ballroom & Latin classes run by Paul & Tracey. Classes in Malvern (Wednesdays), Droitwich (Thursdays) and Peopleton Village Hall (Fridays), plus social dances, private lessons, wedding first dances and gift vouchers. Paul started dancing at 8 and made Blackpool championship finals.
+- Contact: 01905 427511, fun@danceat8.com. No form, no CAPTCHA. **Phone, or email for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/dance-at-8-worcester/
+
+### 2. Worcester Dance Centre (Worcester)
+- Website: http://www.theworcesterdancecentre.co.uk/ (wdcdance.co.uk redirects here)
+- Found:
+  - No mobile viewport tag and no https.
+  - Older Joomla site; the homepage still advertises "New beginners classes January 2026", and a news item says "New classes in 2020".
+  - Ballroom, Latin, salsa, jive and line dancing across Worcester venues. New absolute beginners line dancing from Monday 12 January 2026 at St Joseph's, Warndon. Sharon Tilki trained the Strictly Worcestershire winner five years running (2014 to 2019). Dance holidays and a dancewear shop.
+- Contact: 01905 424415, 07818 406108 (mobile, may have WhatsApp), info@wdcdance.co.uk. Contact page (only with your go-ahead).
+- Preview: https://outreach.lolcorp.co.uk/previews/worcester-dance-centre/
+
+### 3. Focal Pointe Dance School (St Johns, Worcester)
+- Website: https://focalpointedanceschool.com/
+- Found: footer says © 2021. Established 1999; RAD ballet, tap, contemporary and jazz.
+- Contact: focalpointedance.worcs@gmail.com (email only, for you).
+- Preview: pending.
+
+### 4. Crescents Ballet School (Worcester)
+- Website: Wix site, footer © 2023.
+- Contact: 07971 902952 (mobile), crescentsinfo@mail.com.
+- Preview: pending.
+
+### 5. Helena Jane Classes & Coaching (Worcester)
+- Website: footer © 2023.
+- Contact: not checked yet.
+- Preview: pending.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.
