@@ -254,7 +254,7 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - The footer still reads "© 2025". The contact form has no CAPTCHA.
 - Contact: info@awakenimages.co.uk, 07751 604315.
 - Preview: https://outreach.lolcorp.co.uk/previews/awaken-images-bury/
-- Status: preview built, draft ready (form without CAPTCHA: needs your go-ahead; or email)
+- Status: form tried 2026-12-06 but it returned "Something went wrong, please try again later". Not sent; email info@awakenimages.co.uk is for you.
 
 ### 2. Sharon Cudworth Photography
 - Website: https://sharoncudworthphotography.co.uk/
@@ -319,6 +319,7 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - The menu headings also show the fault ("CrÃªpes").
 - Contact: contact@cafeauchocolat.co.uk, 07825 543538 (may be on WhatsApp). Contact form, no CAPTCHA.
 - Preview: https://outreach.lolcorp.co.uk/previews/cafe-au-chocolat-stamford/
+- Status: sent 2026-12-06 (contact form, confirmation: "Thank you. Your enquiry has been successfully sent. We will contact you shortly.")
 
 ### 3. Mama Liz's & Voodoo Lounge
 - Website: https://mamaliz.co.uk/
@@ -407,6 +408,7 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - Established 1855 in London's West End. Now on the top floor of the Hay Cinema Bookshop (The Old Cinema): four showrooms, over 6,000 volumes. Open every day except Christmas Day and Easter Sunday.
 - Contact: Greg Coombes, 01497 820071. Contact form, no CAPTCHA (only with your go-ahead). No email shown in the page.
 - Preview: https://outreach.lolcorp.co.uk/previews/francis-edwards-hay/
+- Status: sent 2026-12-06 (contact form, confirmation page: "Thank you for contacting us. We shall get back to you shortly.")
 
 ### 3. Addyman Books
 - Website: https://www.hay-on-wyebooks.com/
@@ -491,6 +493,7 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
   - 5-star rated, family run. Heated units for 1 to 4 cats overlooking a garden and pond. Prices, drop-off times and FAQs are on the page. Payment by cash or BACS only.
 - Contact: 01458 250080, 07521 261437 (mobile, may have WhatsApp), much.cattery@gmail.com. Contact form, no CAPTCHA (only with your go-ahead).
 - Preview: https://outreach.lolcorp.co.uk/previews/muchelney-cattery/
+- Status: sent 2026-12-06 (contact form, confirmation: "Thank you for your message, we will get back to you shortly.")
 
 ### 3. Waterside Mill Cattery (Heatherton Park)
 - Website: https://watersidemillcattery.co.uk/
