@@ -553,5 +553,47 @@ Left out: Cumbria Gas (no issues found); C & C Plumbing (site blocked the automa
 - Contact: not checked yet.
 - Preview: pending.
 
+## Run 12: 2026-12-06, Upholsterers, Norwich and south Norfolk (Norfolk)
+
+**Checked:** Ivy Upholstery, Perkins & Gibbs, Bourne & James, Make & Repair Studio, R.A Cullum & Son, Philip Thomerson, The Little Upholsterer and Dee Cee Upholstery (found through web search, Houzz and Restorer listings). None of the pages checked said "no solicitations".
+
+**Left out:** Philip Thomerson sits behind a Cloudflare check. The Little Upholsterer (Suffolk, © 2026) is current. Dee Cee Upholstery turned out to be in Southampton. MAK Upholstery and Norwich & Norfolk Upholstery only have Facebook pages.
+
+### 1. Ivy Upholstery (Blofield, just outside Norwich)
+- Website: https://www.ivyupholstery.com/
+- Found:
+  - On a phone the page is about 649px wider than the screen.
+  - Two images on the homepage are broken. Terms and privacy policy are PDFs.
+  - Thoughtful upholstery for heirlooms and vintage pieces; traditional techniques, natural materials where appropriate; a limited number of commissions. Workshop on Yarmouth Road, Blofield NR13 4LE, visits by appointment. Real client quotes from Prue and Ali.
+- Contact: 07725 369731 (mobile, may have WhatsApp), hello@ivyupholstery.com. No form.
+- Preview: https://outreach.lolcorp.co.uk/previews/ivy-upholstery-norwich/
+
+### 2. Perkins & Gibbs Traditional Upholsterers (Earsham, near Bungay)
+- Website: https://www.perkinsandgibbs.com/
+- Found:
+  - The "Contact us" link goes to a page that doesn't exist (404).
+  - Typos on the homepage ("locate don", "Earhsam").
+  - Libby Eley and Tamsin Driver, Unit 3, Earsham Park Farm, NR35 2AQ. Traditional, fine and French upholstery, antique restoration, Chesterfields, headboards and footstools. Tamsin won the Guild of Traditional Upholsterers Challenge Trophy 2026/27. Real client reviews on the site.
+- Contact: 01986 896655, libby@perkinsandgibbs.com, tam@perkinsandgibbs.com. Contact form has a CAPTCHA. **Phone, or email for you to send.**
+- Preview: https://outreach.lolcorp.co.uk/previews/perkins-and-gibbs/
+
+### 3. Bourne & James (20b Spitalfields, Norwich)
+- Website: https://bourneandjames.co.uk/
+- Found: footer says © 2025. Master upholsterers, established 1978.
+- Contact: 01603 621785, bourneandjames@gmail.com. Contact form on the page.
+- Preview: pending.
+
+### 4. Make & Repair Studio (Norwich)
+- Website: https://www.makeandrepairstudio.co.uk/
+- Found: footer says © 2023. Sewing, upholstery, costumes and furniture repair.
+- Contact: 07527 620030 (mobile), makeandrepairstudio@gmail.com.
+- Preview: pending.
+
+### 5. R.A Cullum & Son (Dereham listing)
+- Website: https://www.racullumandson-upholstery.co.uk/
+- Found: the site is down (502 error) when checked.
+- Contact: not found yet.
+- Preview: pending.
+
 ## Do not contact
 - Ignite Heating Services (igniteheatingservice.co.uk), declined 2026-12-03.

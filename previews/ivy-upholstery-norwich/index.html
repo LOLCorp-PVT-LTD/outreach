@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Ivy Upholstery | Concept preview</title>
+<meta name="description" content="A concept preview for Ivy Upholstery, thoughtful upholstery for treasured furniture from a workshop in Blofield, just outside Norwich.">
+<meta name="theme-color" content="#f1ebe0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Commissioner:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Hallmark · shape: Layered Rebuild · genre: editorial · theme: custom (linen, ivy green, ochre, plum) · job: send photos of a piece by email or WhatsApp · draw: manual
+ * hero: "Another lifetime for a well-loved chair." beside reading chairs in an arched frame with an ivy vine growing round it · nav: wordmark, three links, one pill to message · footer: ivy green with credits · imagery: one warm film grade (Pixabay stand-ins) · signature: a pinned chair built up in six layers, frame to webbing to springs to fillings to calico to fabric, as you scroll
+ * axes: light/high-contrast serif/crafted · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: no photographs of their own work; every fact and both quotes are from ivyupholstery.com */
+/* waive theme-motion: the client brief asks for a high-end motion site; motion is transform, opacity and stroke only, reduced under prefers-reduced-motion */
+:root {
+  --linen: #f1ebe0; --linen-2: #e6ddcd; --paper: #faf6ef; --ivy: #2f4a34; --ivy-2: #3f6146; --ivy-3: #6f8f62; --ochre: #c58b3a; --ochre-2: #e0aa5c; --plum: #5a2a3f; --plum-2: #7b3e58;
+  --wood: #8a5a34; --wood-2: #6b4226; --jute: #c9a877; --jute-2: #a8864f; --steel: #7d7f80; --fill: #b9a68a; --calico: #efe5cf; --ink: #22261f; --ink-2: #5c6157; --pale: #e3e8dc; --pale-2: #a9b6a0;
+  --line: rgba(34, 38, 31, 0.14); --line-d: rgba(227, 232, 220, 0.2); --shade: rgba(34, 38, 31, 0.22); --veil: rgba(47, 74, 52, 0.78);
+  --serif: "Bellefair", "Didot", Georgia, serif; --sans: "Commissioner", ui-sans-serif, system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px; --s9: 112px; --s10: 160px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --wrap: 1200px; --gut: max(16px, env(safe-area-inset-left, 0px)); --r: 16px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; background: var(--linen); }
+body { margin: 0; background: var(--linen); color: var(--ink); font: 400 1.0625rem/1.65 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.02; letter-spacing: -0.005em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.btn { display: inline-flex; align-items: center; gap: var(--s2); min-height: 52px; padding: 0 var(--s5); border-radius: 999px; border: 1.5px solid var(--ivy); color: var(--ivy); text-decoration: none; font: 500 1rem/1 var(--sans); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn.fill { background: var(--ivy); color: var(--linen); }
+.btn.light { border-color: var(--pale); color: var(--pale); }
+.btn:active { transform: scale(0.97); }
+.btn:focus-visible, a:focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { background: var(--ivy-2); border-color: var(--ivy-2); color: var(--linen); }
+  .btn.light:hover { background: var(--pale); color: var(--ivy); }
+  .nav a.l:hover { color: var(--plum); }
+}
+
+.nav { position: fixed; inset: 0 0 auto; z-index: 20; padding-top: env(safe-area-inset-top, 0px); transition: transform 400ms var(--ease), background-color 300ms ease; }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); min-height: 72px; }
+.nav.solid { background: var(--linen); box-shadow: 0 1px 0 var(--line); }
+.nav.tuck { transform: translateY(-110%); }
+.mark { display: inline-flex; align-items: center; gap: var(--s2); font: 400 1.6rem/1 var(--serif); text-decoration: none; color: var(--ivy); white-space: nowrap; }
+.mark svg { width: 22px; height: 22px; }
+.nav ul { display: flex; gap: var(--s5); list-style: none; margin: 0; padding: 0; }
+.nav a.l { text-decoration: none; font-size: 0.95rem; transition: color 200ms ease; }
+.nav .btn { min-height: 44px; padding: 0 var(--s4); font-size: 0.95rem; }
+@media (max-width: 820px) { .nav ul { display: none; } }
+
+.hero { min-height: 100svh; display: grid; align-items: center; padding: calc(96px + env(safe-area-inset-top, 0px)) 0 var(--s8); overflow: clip; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: var(--s8); align-items: center; }
+.hero h1 { font-size: clamp(3.2rem, 7.6vw, 7rem); color: var(--ivy); }
+.hero .lede { margin-top: var(--s5); max-width: 34ch; font-size: clamp(1.1rem, 1.5vw, 1.25rem); color: var(--ink-2); }
+.acts { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.frame { position: relative; justify-self: center; width: min(100%, 420px); aspect-ratio: 4 / 5; }
+.frame .pic { position: absolute; inset: 0; border-radius: 999px 999px var(--r) var(--r); overflow: hidden; box-shadow: 0 40px 80px var(--shade); }
+.frame .pic img { width: 100%; height: 100%; object-fit: cover; }
+.vine { position: absolute; inset: -9% -12% -6% -12%; width: 124%; height: 115%; overflow: visible; pointer-events: none; }
+.vine .stem { fill: none; stroke: var(--ivy-2); stroke-width: 3; stroke-linecap: round; }
+.vine .leaf { fill: var(--ivy-3); }
+.vine .leaf.d { fill: var(--ivy); }
+.js.motion .vine .stem { stroke-dasharray: 2600; stroke-dashoffset: 2600; animation: grow 3s var(--ease) 0.2s forwards; }
+.js.motion .vine .leaf { opacity: 0; animation: leaf 700ms var(--ease) forwards; }
+@keyframes grow { to { stroke-dashoffset: 0; } }
+@keyframes leaf { to { opacity: 1; } }
+.frame .note { position: absolute; left: -8%; bottom: 8%; padding: var(--s3) var(--s4); background: var(--paper); border-radius: var(--r); box-shadow: 0 16px 40px var(--shade); font-size: 0.9rem; max-width: 220px; }
+.frame .note b { display: block; font: 400 1.25rem/1.1 var(--serif); color: var(--plum); }
+@media (max-width: 820px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: var(--s8); }
+  .frame { width: min(74%, 320px); }
+  .frame .note { left: -14%; }
+}
+
+.layers { background: var(--paper); }
+.layers .intro { padding: var(--s9) 0 var(--s6); }
+.layers .intro h2 { font-size: clamp(2.4rem, 5.6vw, 4.6rem); color: var(--ivy); max-width: 14ch; }
+.layers .intro p { margin-top: var(--s4); max-width: 44ch; color: var(--ink-2); }
+.js .lstage { height: 640svh; }
+.lpin { position: sticky; top: 0; height: 100svh; overflow: clip; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--s7); align-items: center; width: min(100% - var(--gut) * 2, var(--wrap)); margin-inline: auto; }
+.chair { position: relative; justify-self: center; width: min(100%, 560px); aspect-ratio: 1; }
+.chair svg { width: 100%; height: 100%; overflow: visible; }
+.chair .lay { transition: opacity 500ms var(--ease), transform 700ms var(--ease); transform-box: fill-box; transform-origin: 50% 100%; }
+.js .chair .lay.off { opacity: 0; transform: translateY(-18px); }
+.c-wood { fill: var(--wood); stroke: var(--wood-2); stroke-width: 3; }
+.c-web { fill: none; stroke: var(--jute); stroke-width: 14; }
+.c-web2 { fill: none; stroke: var(--jute-2); stroke-width: 14; }
+.c-spring { fill: none; stroke: var(--steel); stroke-width: 3.5; }
+.c-fill { fill: var(--fill); }
+.c-calico { fill: var(--calico); stroke: var(--jute-2); stroke-width: 2; }
+.c-fab { fill: var(--plum); }
+.c-fab2 { fill: var(--plum-2); }
+.c-pipe { fill: none; stroke: var(--ochre); stroke-width: 4; stroke-linecap: round; }
+.c-btn { fill: var(--ochre-2); }
+.floorline { stroke: var(--line); stroke-width: 2; }
+.lcount { position: absolute; top: 4%; left: 0; font-size: 0.9rem; color: var(--ink-2); }
+.lcount b { font: 400 2.4rem/1 var(--serif); color: var(--ochre); margin-right: var(--s2); }
+.lbeats { position: relative; height: min(56svh, 420px); }
+.lbeat { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: var(--s3); }
+.lbeat h3 { font-size: clamp(2.2rem, 4.4vw, 3.6rem); color: var(--ivy); }
+.lbeat p { color: var(--ink-2); max-width: 36ch; }
+@media (max-width: 820px) {
+  .lpin { grid-template-columns: minmax(0, 1fr); grid-template-rows: 52svh auto; gap: var(--s3); padding-top: calc(72px + env(safe-area-inset-top, 0px)); align-content: start; }
+  .chair { height: 100%; width: auto; max-width: 100%; }
+  .lbeats { height: 30svh; }
+  .lbeat { justify-content: flex-start; gap: var(--s2); }
+  .lbeat h3 { font-size: 2.2rem; }
+}
+html:not(.js) .lpin { position: static; height: auto; }
+html:not(.js) .lbeats { height: auto; }
+html:not(.js) .lbeat { position: static; padding: var(--s4) 0; }
+
+.approach { padding: var(--s10) 0; }
+.approach .wrap { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: var(--s8); align-items: center; }
+.approach .ph { aspect-ratio: 3 / 4; border-radius: var(--r); overflow: hidden; }
+.approach .ph img { width: 100%; height: 120%; object-fit: cover; }
+.approach .big { font: 400 clamp(2rem, 4.2vw, 3.4rem)/1.12 var(--serif); color: var(--ivy); max-width: 22ch; }
+.stitchline { display: block; width: min(100%, 420px); height: 18px; margin: var(--s6) 0; }
+.stitchline path { fill: none; stroke: var(--ochre); stroke-width: 2.5; stroke-dasharray: 10 8; stroke-linecap: round; }
+.approach .body { color: var(--ink-2); max-width: 46ch; }
+@media (max-width: 820px) { .approach .wrap { grid-template-columns: minmax(0, 1fr); gap: var(--s7); } .approach .ph { aspect-ratio: 4 / 3; } }
+
+.said { background: var(--plum); color: var(--linen); padding: var(--s10) 0; overflow: clip; }
+.said h2 { font-size: clamp(2.4rem, 5.6vw, 4.6rem); max-width: 14ch; }
+.quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); margin-top: var(--s8); }
+.q { position: relative; padding: var(--s7) var(--s6) var(--s6); background: var(--plum-2); border-radius: var(--r); }
+.q::before { content: ""; position: absolute; inset: 10px; border: 2px dashed var(--ochre-2); border-radius: 10px; opacity: 0.5; pointer-events: none; }
+.q p { font: 400 clamp(1.6rem, 2.8vw, 2.3rem)/1.18 var(--serif); }
+.q span { display: block; margin-top: var(--s5); color: var(--ochre-2); }
+.q:nth-child(2) { margin-top: var(--s8); }
+@media (max-width: 820px) { .quotes { grid-template-columns: minmax(0, 1fr); } .q:nth-child(2) { margin-top: 0; } .q { padding: var(--s6) var(--s5) var(--s5); } }
+
+.steps { padding: var(--s10) 0; }
+.steps h2 { font-size: clamp(2.4rem, 5.6vw, 4.6rem); color: var(--ivy); max-width: 14ch; }
+.track-wrap { position: relative; margin-top: var(--s8); }
+.track { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s6); margin: 0; list-style: none; padding: 0; }
+.track-wrap svg { position: absolute; left: 0; right: 0; top: 28px; width: 100%; height: 4px; overflow: visible; }
+.track-wrap svg path { fill: none; stroke: var(--ochre); stroke-width: 2.5; stroke-dasharray: 10 8; }
+.track li { position: relative; }
+.track .n { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--ivy); color: var(--linen); font: 400 1.6rem/1 var(--serif); position: relative; }
+.track h3 { margin-top: var(--s5); font-size: 1.9rem; color: var(--ivy); }
+.track p { margin-top: var(--s2); color: var(--ink-2); max-width: 30ch; }
+@media (max-width: 820px) { .track { grid-template-columns: minmax(0, 1fr); gap: var(--s7); } .track-wrap svg { display: none; } }
+
+.visit { position: relative; min-height: 88svh; display: grid; align-items: end; color: var(--linen); overflow: clip; }
+.visit .bg { position: absolute; inset: -12% 0; }
+.visit .bg img { width: 100%; height: 100%; object-fit: cover; }
+.visit::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 10%, var(--veil) 45%, var(--ivy) 80%); }
+.visit .wrap { position: relative; z-index: 1; padding-bottom: var(--s9); }
+.visit h2 { font-size: clamp(2.8rem, 7vw, 6rem); max-width: 12ch; }
+.visit p { margin-top: var(--s4); max-width: 40ch; color: var(--pale); }
+.visit .acts { margin-top: var(--s6); }
+.visit .btn.fill { background: var(--linen); color: var(--ivy); border-color: var(--linen); }
+footer { background: var(--ivy); color: var(--pale-2); padding: var(--s6) 0 calc(var(--s7) + env(safe-area-inset-bottom, 0px)); font-size: 0.875rem; }
+footer .wrap { display: grid; gap: var(--s3); border-top: 1px solid var(--line-d); padding-top: var(--s5); }
+footer details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+footer ul { margin: 0; padding-left: var(--s5); }
+
+.js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--ease), transform 900ms var(--ease); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { transform: none; transition: opacity 400ms ease; }
+  .chair .lay { transition: opacity 300ms ease; }
+  .js .chair .lay.off { transform: none; }
+  .btn { transition: none; }
+}
+</style>
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js" defer></script>
+</head>
+<body>
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c0-6 0-9 0-12M12 9C8 9 5 6 5 3c4 0 7 3 7 6zm0 4c3 0 6-2 7-5-3 0-6 2-7 5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Ivy Upholstery</a>
+    <ul><li><a class="l" href="#layers">The craft</a></li><li><a class="l" href="#work">How it works</a></li><li><a class="l" href="#visit">Visit</a></li></ul>
+    <a class="btn fill" href="https://wa.me/447725369731">Message Ivy</a>
+  </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Another lifetime for a well&#8209;loved chair.</h1>
+      <p class="lede">Thoughtful upholstery for treasured furniture, from family heirlooms to iconic vintage pieces.</p>
+      <div class="acts">
+        <a class="btn fill" href="mailto:hello@ivyupholstery.com?subject=A%20piece%20I%27d%20like%20restored">Send a few photos<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        <a class="btn" href="tel:+447725369731">07725 369731</a>
+      </div>
+    </div>
+    <div class="frame">
+      <div class="pic"><img id="heroimg" src="img/library.jpg" alt="Two green leather reading chairs by a tall window in a library" width="1280" height="856" fetchpriority="high"></div>
+      <svg class="vine" viewBox="0 0 500 580" aria-hidden="true"><path class="stem" id="stem" d="M40 560 C 10 420, 30 300, 70 210 C 110 110, 190 40, 260 30 C 340 20, 420 70, 450 150 C 480 230, 470 300, 440 360"/><g id="leaves"></g></svg>
+      <p class="note"><b>A limited number</b>of commissions, so every piece gets the time it deserves.</p>
+    </div>
+  </div>
+</section>
+
+<section class="layers" id="layers" aria-labelledby="layers-h">
+  <div class="wrap intro">
+    <h2 id="layers-h" data-reveal>What sits under the fabric.</h2>
+    <p data-reveal>A traditionally upholstered chair is built in layers. Scroll to put one back together.</p>
+  </div>
+  <div class="lstage" id="lstage">
+    <div class="lpin">
+      <div class="chair" aria-hidden="true">
+        <span class="lcount"><b id="lnum">1</b>of 6 layers</span>
+        <svg viewBox="0 0 400 400">
+          <line class="floorline" x1="20" y1="372" x2="380" y2="372"/>
+          <g class="lay" data-l="0">
+            <rect class="c-wood" x="88" y="70" width="22" height="300" rx="6"/><rect class="c-wood" x="290" y="70" width="22" height="300" rx="6"/>
+            <rect class="c-wood" x="96" y="70" width="208" height="18" rx="6"/><rect class="c-wood" x="80" y="230" width="240" height="20" rx="6"/>
+            <rect class="c-wood" x="58" y="180" width="54" height="16" rx="6"/><rect class="c-wood" x="288" y="180" width="54" height="16" rx="6"/>
+            <rect class="c-wood" x="60" y="186" width="14" height="184" rx="5"/><rect class="c-wood" x="326" y="186" width="14" height="184" rx="5"/>
+          </g>
+          <g class="lay" data-l="1">
+            <path class="c-web" d="M140 92 V 232 M180 92 V 232 M220 92 V 232 M260 92 V 232"/>
+            <path class="c-web2" d="M110 120 H 290 M110 160 H 290 M110 200 H 290"/>
+          </g>
+          <g class="lay" data-l="2">
+            <path class="c-spring" d="M130 228 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0"/>
+            <path class="c-spring" d="M180 228 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0"/>
+            <path class="c-spring" d="M230 228 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0"/>
+            <path class="c-spring" d="M270 228 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0 m0-12 c 0-8 20-8 20 0 c 0 8-20 8-20 0"/>
+          </g>
+          <g class="lay" data-l="3">
+            <path class="c-fill" d="M104 236 C 100 200, 120 186, 200 184 C 280 186, 300 200, 296 236 Z"/>
+            <path class="c-fill" d="M112 96 C 150 80, 250 80, 288 96 L 292 190 C 250 178, 150 178, 108 190 Z"/>
+          </g>
+          <g class="lay" data-l="4">
+            <path class="c-calico" d="M100 240 C 96 196, 120 180, 200 178 C 280 180, 304 196, 300 240 Z"/>
+            <path class="c-calico" d="M108 92 C 150 72, 250 72, 292 92 L 296 188 C 250 174, 150 174, 104 188 Z"/>
+            <path class="c-calico" d="M56 190 C 56 172, 112 170, 114 190 L 112 250 L 58 250 Z M286 190 C 288 170, 344 172, 344 190 L 342 250 L 288 250 Z"/>
+          </g>
+          <g class="lay" data-l="5">
+            <path class="c-fab" d="M98 244 C 94 194, 120 176, 200 174 C 280 176, 306 194, 302 244 Z"/>
+            <path class="c-fab2" d="M106 90 C 150 66, 250 66, 294 90 L 298 186 C 250 170, 150 170, 102 186 Z"/>
+            <path class="c-fab" d="M52 192 C 52 168, 114 166, 116 190 L 114 254 L 54 254 Z M284 190 C 286 166, 348 168, 348 192 L 346 254 L 286 254 Z"/>
+            <path class="c-pipe" d="M98 244 C 94 194, 120 176, 200 174 C 280 176, 306 194, 302 244 M106 90 C 150 66, 250 66, 294 90"/>
+            <circle class="c-btn" cx="160" cy="118" r="5"/><circle class="c-btn" cx="200" cy="112" r="5"/><circle class="c-btn" cx="240" cy="118" r="5"/><circle class="c-btn" cx="180" cy="148" r="5"/><circle class="c-btn" cx="220" cy="148" r="5"/>
+          </g>
+        </svg>
+      </div>
+      <div class="lbeats">
+        <article class="lbeat"><h3>The frame</h3><p>Everything rests on the timber. A sound frame is where a chair's next lifetime begins.</p></article>
+        <article class="lbeat"><h3>Webbing</h3><p>Woven jute straps stretched tight across the seat and back.</p></article>
+        <article class="lbeat"><h3>Springs</h3><p>Coil springs set on the webbing give the seat its shape and give.</p></article>
+        <article class="lbeat"><h3>Fillings</h3><p>Natural materials where appropriate, built up and shaped by hand.</p></article>
+        <article class="lbeat"><h3>Calico</h3><p>A plain cotton layer that holds everything firm before the fabric goes on.</p></article>
+        <article class="lbeat"><h3>Your fabric</h3><p>Chosen together, with a considered eye for colour and design.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="approach" aria-labelledby="approach-h">
+  <div class="wrap">
+    <div class="ph" data-reveal><img data-speed="0.06" src="img/stitch.jpg" alt="A curved needle and thread stitching through tan leather, stand-in photograph" width="1280" height="853" loading="lazy"></div>
+    <div>
+      <h2 id="approach-h" class="sr">My approach</h2>
+      <p class="big" data-reveal>“I help people preserve the pieces that make a house feel like home.”</p>
+      <svg class="stitchline" viewBox="0 0 420 18" aria-hidden="true"><path id="stitch" d="M2 9 C 70 0, 140 18, 210 9 S 350 0, 418 9"/></svg>
+      <p class="body" data-reveal>An inherited armchair, a favourite reading chair or a mid-century design classic: the aim is always to keep what makes it special, so it can be enjoyed for many years to come.</p>
+    </div>
+  </div>
+</section>
+
+<section class="said" aria-labelledby="said-h">
+  <div class="wrap">
+    <h2 id="said-h" data-reveal>In clients’ own words.</h2>
+    <div class="quotes">
+      <figure class="q" data-reveal><p>“Attention to detail and finish is second to none.”</p><span>Prue</span></figure>
+      <figure class="q" data-reveal><p>“Carefully curated fabric choices and an all-round excellent experience.”</p><span>Ali</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h" data-reveal>Every project begins with a conversation.</h2>
+    <div class="track-wrap"><svg viewBox="0 0 1000 4" preserveAspectRatio="none" aria-hidden="true"><path id="tline" d="M28 2 H 980"/></svg>
+    <ol class="track">
+      <li data-reveal><span class="n">1</span><h3>Send photos</h3><p>A few photographs of the piece, and what it means to you.</p></li>
+      <li data-reveal><span class="n">2</span><h3>Advice and fabrics</h3><p>Advice on the restoration, fabric options and an indication of cost.</p></li>
+      <li data-reveal><span class="n">3</span><h3>A good fit</h3><p>Then you decide together whether to go ahead.</p></li>
+    </ol></div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="bg"><img data-speed="0.08" src="img/ivy.jpg" alt="Dense ivy leaves, stand-in photograph" width="1280" height="853" loading="lazy"></div>
+  <div class="wrap">
+    <h2 id="visit-h" data-reveal>Visit the workshop.</h2>
+    <p data-reveal>Yarmouth Road, Blofield, Norfolk NR13 4LE, just outside Norwich. Visits are by appointment, so each client has uninterrupted time.</p>
+    <div class="acts" data-reveal>
+      <a class="btn fill" href="mailto:hello@ivyupholstery.com">hello@ivyupholstery.com</a>
+      <a class="btn light" href="https://wa.me/447725369731">WhatsApp 07725 369731</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>A free concept preview for Ivy Upholstery, made by LOLCorp. Words and quotes are taken from ivyupholstery.com. Photographs are stand-ins.</p>
+    <details><summary>Photo credits (Pixabay)</summary><ul id="credits"><li><a href="https://pixabay.com/photos/library-setup-books-read-stately-5219747/" rel="noopener" target="_blank">library</a> by wal_172619</li><li><a href="https://pixabay.com/photos/needle-circular-needle-metal-line-1687388/" rel="noopener" target="_blank">stitch</a> by Couleur</li><li><a href="https://pixabay.com/photos/ivy-plant-vine-creeper-foliage-3194557/" rel="noopener" target="_blank">ivy</a> by MabelAmber</li></ul></details>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add(reduced ? 'no-motion' : 'motion');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const subs = new Set();
+  let lenis = null;
+  window.addEventListener('load', () => { if (!reduced && window.Lenis) lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 0.9 }); });
+  const loop = t => { lenis && lenis.raf(t); subs.forEach(fn => fn(t)); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis ? lenis.scrollTo(t, { duration: 1.6 }) : t.scrollIntoView(); }));
+
+  const nav = document.getElementById('nav'); let lastY = 0;
+  subs.add(() => { const y = scrollY; if (Math.abs(y - lastY) < 6) return; nav.classList.toggle('tuck', y > lastY && y > 400); nav.classList.toggle('solid', y > 40); lastY = y; });
+  const hi = document.getElementById('heroimg');
+  if (!reduced) subs.add(() => { const y = Math.min(scrollY, innerHeight); hi.style.transform = `scale(${(1.06 + y / innerHeight * 0.1).toFixed(4)})`; });
+
+  // ivy leaves along the vine
+  const NS = 'http://www.w3.org/2000/svg', stem = document.getElementById('stem'), lg = document.getElementById('leaves'), SL = stem.getTotalLength();
+  for (let k = 0; k < 15; k++) {
+    const t = (k + 0.6) / 15.5 * SL, a = stem.getPointAtLength(t), b = stem.getPointAtLength(Math.min(SL, t + 2));
+    const ang = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI + (k % 2 ? 60 : -60), s = 0.8 + (k * 7 % 5) / 10;
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', 'M0 0 C 6 -10, 18 -14, 26 -8 C 22 -2, 24 6, 18 12 C 12 8, 4 8, 0 0 Z');
+    p.setAttribute('class', 'leaf' + (k % 3 === 0 ? ' d' : ''));
+    p.setAttribute('transform', `translate(${a.x.toFixed(1)} ${a.y.toFixed(1)}) rotate(${ang.toFixed(1)}) scale(${s.toFixed(2)})`);
+    p.style.animationDelay = `${(0.4 + k / 15 * 2.6).toFixed(2)}s`;
+    lg.appendChild(p);
+  }
+
+  // the chair, built in six layers
+  const ls = document.getElementById('lstage'), lays = [...ls.querySelectorAll('.lay')], beats = [...ls.querySelectorAll('.lbeat')], lnum = document.getElementById('lnum');
+  subs.add(() => {
+    const r = ls.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+    const p = clamp(-r.top / (r.height - innerHeight)), n = beats.length, q = p * n, cur = Math.min(n - 1, Math.floor(q));
+    lays.forEach((l, i) => l.classList.toggle('off', i > cur));
+    lnum.textContent = cur + 1;
+    beats.forEach((b, i) => { const l = q - i; const v = i === 0 ? clamp(1 - (l - 0.85) / 0.15) : i === n - 1 ? clamp(l / 0.15) : clamp(l / 0.15) * clamp(1 - (l - 0.85) / 0.15); b.style.opacity = v.toFixed(3); b.style.visibility = v < 0.01 ? 'hidden' : 'visible'; b.style.transform = reduced ? 'none' : `translate3d(0, ${((1 - v) * 16).toFixed(1)}px, 0)`; });
+  });
+
+  // stitched lines sew themselves in
+  const sewn = [['stitch', 0.9], ['tline', 0.75]].map(([id, k]) => { const el = document.getElementById(id); const L = el.getTotalLength(); return { el, L, k }; });
+  sewn.forEach(s => { if (!reduced) { s.el.style.strokeDasharray = `10 8`; s.el.style.clipPath = 'inset(0 100% 0 0)'; } });
+  if (!reduced) subs.add(() => sewn.forEach(s => { const r = s.el.closest('svg').getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const v = clamp((innerHeight * s.k - r.top) / (innerHeight * 0.5)); s.el.style.clipPath = `inset(0 ${((1 - v) * 100).toFixed(1)}% 0 0)`; }));
+
+  const par = [...document.querySelectorAll('[data-speed]')];
+  if (!reduced) subs.add(() => par.forEach(el => { const r = el.parentElement.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return; const c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = `translate3d(0, ${(-c * el.dataset.speed - r.height * 0.06).toFixed(1)}px, 0)`; }));
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = `${(i % 4) * 60}ms`; io.observe(el); });
+  setTimeout(() => document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
+</body>
+</html>

@@ -33,6 +33,8 @@ EXTRA = {
  'Muchelney Cattery': dict(mobile='07521 261437', phone='01458 250080', form='https://muchelneycattery.co.uk/', town='Muchelney'),
  'Dance at 8': dict(phone='01905 427511', town='Worcester'),
  'Worcester Dance Centre': dict(mobile='07818 406108', phone='01905 424415', form='http://www.theworcesterdancecentre.co.uk/contactregisterinterest.html', town='Worcester'),
+ 'Ivy Upholstery': dict(mobile='07725 369731', town='Blofield'),
+ 'Perkins & Gibbs': dict(phone='01986 896655', town='Earsham'),
 }
 leads = []
 for sec in re.split(r'^## ', open('drafts.md').read(), flags=re.M)[1:]:
