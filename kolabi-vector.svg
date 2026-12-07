@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1199 1312" width="1199" height="1312" role="img" aria-label="Kolabi logo">
+<defs>
+<radialGradient id="y" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#FFE586"/><stop offset=".35" stop-color="#FFC81F"/><stop offset=".8" stop-color="#F7AE08"/><stop offset="1" stop-color="#E89600"/></radialGradient>
+<radialGradient id="c" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#FFFDFB"/><stop offset=".5" stop-color="#F4EBE5"/><stop offset=".85" stop-color="#E5D7CF"/><stop offset="1" stop-color="#CDBAB0"/></radialGradient>
+<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B3C4A"/><stop offset=".45" stop-color="#22232C"/><stop offset="1" stop-color="#2E2F3A"/></linearGradient>
+<linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A9C2FF" stop-opacity=".8"/><stop offset="1" stop-color="#A9C2FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="t" gradientUnits="userSpaceOnUse" x1="0" y1="955" x2="0" y2="1150"><stop offset="0" stop-color="#40414B"/><stop offset=".5" stop-color="#27282F"/><stop offset="1" stop-color="#1B1C21"/></linearGradient>
+<linearGradient id="yo" gradientUnits="userSpaceOnUse" x1="410" y1="1005" x2="500" y2="1130"><stop offset="0" stop-color="#FFDB55"/><stop offset=".5" stop-color="#FFC21A"/><stop offset="1" stop-color="#F2A400"/></linearGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#7A5A40" stop-opacity=".32"/><stop offset="1" stop-color="#7A5A40" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="P" filterUnits="userSpaceOnUse" x="0" y="0" width="1199" height="1312" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="18" result="b"/>
+<feDiffuseLighting in="b" surfaceScale="9" diffuseConstant="1.18" lighting-color="#fff" result="d"><feDistantLight azimuth="240" elevation="58"/></feDiffuseLighting>
+<feSpecularLighting in="b" surfaceScale="9" specularConstant="1" specularExponent="22" lighting-color="#fff" result="s"><feDistantLight azimuth="235" elevation="48"/></feSpecularLighting>
+<feComposite in="SourceGraphic" in2="d" operator="arithmetic" k1="1" result="l"/>
+<feComposite in="s" in2="l" operator="arithmetic" k2=".55" k3="1" result="o"/>
+<feComposite in="o" in2="SourceAlpha" operator="in"/>
+</filter>
+<filter id="S" filterUnits="userSpaceOnUse" x="0" y="0" width="1199" height="1312" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>
+<feDiffuseLighting in="b" surfaceScale="7" diffuseConstant="1.18" lighting-color="#fff" result="d"><feDistantLight azimuth="240" elevation="58"/></feDiffuseLighting>
+<feSpecularLighting in="b" surfaceScale="7" specularConstant="1" specularExponent="26" lighting-color="#fff" result="s"><feDistantLight azimuth="235" elevation="48"/></feSpecularLighting>
+<feComposite in="SourceGraphic" in2="d" operator="arithmetic" k1="1" result="l"/>
+<feComposite in="s" in2="l" operator="arithmetic" k2=".6" k3="1" result="o"/>
+<feComposite in="o" in2="SourceAlpha" operator="in"/>
+</filter>
+<filter id="T" filterUnits="userSpaceOnUse" x="0" y="0" width="1199" height="1312" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="8" result="b"/>
+<feSpecularLighting in="b" surfaceScale="6" specularConstant=".8" specularExponent="30" lighting-color="#fff" result="s"><feDistantLight azimuth="250" elevation="45"/></feSpecularLighting>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="si"/>
+<feComposite in="si" in2="SourceGraphic" operator="arithmetic" k2=".35" k3="1" result="o"/>
+<feComposite in="o" in2="SourceAlpha" operator="in"/>
+</filter>
+<filter id="ds" filterUnits="userSpaceOnUse" x="0" y="0" width="1199" height="1312"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feComponentTransfer result="a"/><feFlood flood-color="#6B4A30"/><feComposite in2="a" operator="in"/></filter>
+</defs>
+
+<ellipse cx="596" cy="900" rx="260" ry="26" fill="url(#sh)"/>
+
+<!-- legs -->
+<path filter="url(#P)" d="M436 770 h130 v62 q0 28 -28 28 h-74 q-28 0 -28 -28z" fill="url(#c)"/>
+<path filter="url(#P)" d="M610 770 h130 v62 q0 28 -28 28 h-74 q-28 0 -28 -28z" fill="url(#c)"/>
+<!-- feet -->
+<path filter="url(#S)" d="M420 880 c0 -38 30 -56 78 -56 c44 0 74 18 74 52 c0 16 -12 24 -36 24 h-86 c-20 0 -30 -7 -30 -20z" fill="url(#y)"/>
+<path filter="url(#S)" d="M612 876 c0 -34 30 -52 74 -52 c48 0 78 18 78 56 c0 13 -10 20 -30 20 h-86 c-24 0 -36 -8 -36 -24z" fill="url(#y)"/>
+
+<!-- arms -->
+<ellipse filter="url(#S)" cx="392" cy="668" rx="44" ry="66" transform="rotate(22 392 668)" fill="url(#c)"/>
+<ellipse filter="url(#S)" cx="800" cy="668" rx="44" ry="66" transform="rotate(-22 800 668)" fill="url(#c)"/>
+<circle filter="url(#S)" cx="384" cy="734" r="36" fill="url(#y)"/>
+<path d="M352 724 c-13 12 -11 33 4 41 c9 -8 11 -27 -4 -41z" fill="#5A4636"/>
+<circle filter="url(#S)" cx="808" cy="734" r="36" fill="url(#y)"/>
+<path d="M840 724 c13 12 11 33 -4 41 c-9 -8 -11 -27 4 -41z" fill="#5A4636"/>
+
+<!-- torso + pelvis -->
+<path filter="url(#P)" d="M466 572 c44 -14 216 -14 260 0 c26 50 28 130 16 200 c-30 24 -96 34 -146 34 c-50 0 -116 -10 -146 -34 c-12 -70 -10 -150 16 -200z" fill="url(#c)"/>
+<path d="M462 722 C520 760 672 770 730 738" stroke="#4A382C" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M496 590 c18 40 44 62 100 72 M696 590 c-18 40 -44 62 -100 72" stroke="#DACCC3" stroke-width="2" fill="none"/>
+<path filter="url(#S)" d="M546 668 h100 c22 0 36 12 44 30 l14 36 c-30 32 -72 44 -108 44 c-36 0 -78 -12 -108 -44 l14 -36 c8 -18 22 -30 44 -30z" fill="url(#y)"/>
+<!-- shoulders -->
+<ellipse filter="url(#S)" cx="458" cy="604" rx="56" ry="44" transform="rotate(-28 458 604)" fill="url(#y)"/>
+<ellipse filter="url(#S)" cx="734" cy="604" rx="56" ry="44" transform="rotate(28 734 604)" fill="url(#y)"/>
+
+<ellipse cx="596" cy="566" rx="140" ry="16" fill="#A89085" opacity=".45" filter="url(#soft)"/>
+
+<!-- ears -->
+<ellipse filter="url(#S)" cx="342" cy="390" rx="44" ry="96" fill="url(#y)"/>
+<ellipse filter="url(#S)" cx="326" cy="390" rx="24" ry="64" fill="url(#c)"/>
+<ellipse filter="url(#S)" cx="850" cy="390" rx="44" ry="96" fill="url(#y)"/>
+<ellipse filter="url(#S)" cx="866" cy="390" rx="24" ry="64" fill="url(#c)"/>
+
+<!-- head -->
+<path filter="url(#P)" d="M596 184 C772 184 864 266 864 382 C864 494 768 566 596 566 C424 566 328 494 328 382 C328 266 420 184 596 184Z" fill="url(#c)"/>
+
+<!-- hair -->
+<path filter="url(#S)" d="M462 98 C520 28 640 18 690 80 C724 125 712 200 652 232 C664 160 628 112 562 102 C530 97 495 96 462 98Z" fill="url(#y)"/>
+<path filter="url(#S)" d="M418 194 C468 128 562 118 614 145 C652 168 656 215 634 258 C604 210 560 194 508 190 C468 188 442 190 418 194Z" fill="url(#y)"/>
+<path filter="url(#S)" d="M508 262 C548 200 630 192 670 222 C686 250 668 282 644 296 C612 266 566 254 508 262Z" fill="url(#y)"/>
+
+<!-- visor -->
+<path d="M460 288 C508 280 548 290 576 308 Q596 318 616 308 C644 290 684 280 732 288 C800 298 822 350 822 410 C822 484 800 520 726 524 L466 524 C392 520 370 484 370 410 C370 350 392 298 460 288Z" fill="url(#v)"/>
+<path d="M460 288 C508 280 548 290 576 308 Q596 318 616 308 C644 290 684 280 732 288 C800 298 822 350 822 410 C822 484 800 520 726 524 L466 524 C392 520 370 484 370 410 C370 350 392 298 460 288Z" fill="none" stroke="#D8CBC3" stroke-width="10" opacity=".9" filter="url(#ds)"/>
+<path d="M392 338 C406 306 440 296 478 300 C436 314 410 336 402 380Z" fill="url(#vg)"/>
+<path d="M760 302 C790 312 806 332 810 360" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+<!-- face -->
+<g filter="url(#glow)" stroke="#FFC23A" stroke-linecap="round" fill="none">
+<path d="M466 412 Q504 358 542 412" stroke-width="15"/>
+<path d="M650 412 Q688 358 726 412" stroke-width="15"/>
+<g stroke-width="5"><path d="M454 436 l-6 11 M467 436 l-6 11 M480 436 l-6 11"/><path d="M718 436 l-6 11 M731 436 l-6 11 M744 436 l-6 11"/></g>
+</g>
+<path d="M566 430 h60 c0 30 -12 48 -30 48 c-18 0 -30 -18 -30 -48z" fill="#FFC23A" filter="url(#glow)"/>
+<path d="M466 412 Q504 358 542 412 M650 412 Q688 358 726 412" stroke="#FFE8A0" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+<!-- wordmark -->
+<g filter="url(#T)" fill="none" stroke="url(#t)" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="56">
+<path d="M248 990 V1118"/>
+<path d="M340 990 L272 1058 L346 1120"/>
+<path d="M572 990 V1118"/>
+<path d="M740 1040 V1118"/>
+<path d="M792 990 V1118"/>
+<path d="M956 1042 V1118"/>
+</g>
+<g stroke-width="50"><circle cx="680" cy="1074" r="41"/><circle cx="854" cy="1074" r="41"/></g>
+</g>
+<circle cx="956" cy="976" r="31" fill="url(#t)" filter="url(#T)"/>
+<circle filter="url(#S)" cx="464" cy="1070" r="39" fill="none" stroke="url(#yo)" stroke-width="50"/>
+<path d="M382 1226 C500 1190 660 1180 790 1192 C800 1193 800 1202 790 1202 C660 1196 512 1206 388 1236 C374 1239 370 1229 382 1226Z" fill="url(#y)"/>
+</svg>
